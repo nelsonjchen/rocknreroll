@@ -1,0 +1,540 @@
+scale 1280x720 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 1280x720 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 1280x720 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	1
+scale 1280x720 on 1280x720 MatchWidthOrHeight 0	~2e-6	1
+scale 1280x720 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	1
+scale 1280x720 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	1
+scale 1280x720 on 1280x720 MatchWidthOrHeight 1	~2e-6	1
+scale 1280x720 on 1280x720 MatchWidthOrHeight 2	~2e-6	1
+scale 1280x720 on 1280x720 Expand -0.5	~2e-6	1
+scale 1280x720 on 1280x720 Expand 0	~2e-6	1
+scale 1280x720 on 1280x720 Expand 0.25	~2e-6	1
+scale 1280x720 on 1280x720 Expand 0.5	~2e-6	1
+scale 1280x720 on 1280x720 Expand 1	~2e-6	1
+scale 1280x720 on 1280x720 Expand 2	~2e-6	1
+scale 1280x720 on 1280x720 Shrink -0.5	~2e-6	1
+scale 1280x720 on 1280x720 Shrink 0	~2e-6	1
+scale 1280x720 on 1280x720 Shrink 0.25	~2e-6	1
+scale 1280x720 on 1280x720 Shrink 0.5	~2e-6	1
+scale 1280x720 on 1280x720 Shrink 1	~2e-6	1
+scale 1280x720 on 1280x720 Shrink 2	~2e-6	1
+scale 1920x1080 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 1920x1080 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 1920x1080 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	1.5
+scale 1920x1080 on 1280x720 MatchWidthOrHeight 0	~2e-6	1.5
+scale 1920x1080 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	1.5
+scale 1920x1080 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	1.5
+scale 1920x1080 on 1280x720 MatchWidthOrHeight 1	~2e-6	1.5
+scale 1920x1080 on 1280x720 MatchWidthOrHeight 2	~2e-6	1.5
+scale 1920x1080 on 1280x720 Expand -0.5	~2e-6	1.5
+scale 1920x1080 on 1280x720 Expand 0	~2e-6	1.5
+scale 1920x1080 on 1280x720 Expand 0.25	~2e-6	1.5
+scale 1920x1080 on 1280x720 Expand 0.5	~2e-6	1.5
+scale 1920x1080 on 1280x720 Expand 1	~2e-6	1.5
+scale 1920x1080 on 1280x720 Expand 2	~2e-6	1.5
+scale 1920x1080 on 1280x720 Shrink -0.5	~2e-6	1.5
+scale 1920x1080 on 1280x720 Shrink 0	~2e-6	1.5
+scale 1920x1080 on 1280x720 Shrink 0.25	~2e-6	1.5
+scale 1920x1080 on 1280x720 Shrink 0.5	~2e-6	1.5
+scale 1920x1080 on 1280x720 Shrink 1	~2e-6	1.5
+scale 1920x1080 on 1280x720 Shrink 2	~2e-6	1.5
+scale 640x480 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 640x480 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 640x480 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	0.5
+scale 640x480 on 1280x720 MatchWidthOrHeight 0	~2e-6	0.5
+scale 640x480 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	0.537285
+scale 640x480 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	0.57735026
+scale 640x480 on 1280x720 MatchWidthOrHeight 1	~2e-6	0.6666667
+scale 640x480 on 1280x720 MatchWidthOrHeight 2	~2e-6	0.6666667
+scale 640x480 on 1280x720 Expand -0.5	~2e-6	0.5
+scale 640x480 on 1280x720 Expand 0	~2e-6	0.5
+scale 640x480 on 1280x720 Expand 0.25	~2e-6	0.5
+scale 640x480 on 1280x720 Expand 0.5	~2e-6	0.5
+scale 640x480 on 1280x720 Expand 1	~2e-6	0.5
+scale 640x480 on 1280x720 Expand 2	~2e-6	0.5
+scale 640x480 on 1280x720 Shrink -0.5	~2e-6	0.6666667
+scale 640x480 on 1280x720 Shrink 0	~2e-6	0.6666667
+scale 640x480 on 1280x720 Shrink 0.25	~2e-6	0.6666667
+scale 640x480 on 1280x720 Shrink 0.5	~2e-6	0.6666667
+scale 640x480 on 1280x720 Shrink 1	~2e-6	0.6666667
+scale 640x480 on 1280x720 Shrink 2	~2e-6	0.6666667
+scale 3440x1440 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 3440x1440 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 3440x1440 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	2.6875
+scale 3440x1440 on 1280x720 MatchWidthOrHeight 0	~2e-6	2.6875
+scale 3440x1440 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	2.4961395
+scale 3440x1440 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	2.3184047
+scale 3440x1440 on 1280x720 MatchWidthOrHeight 1	~2e-6	2
+scale 3440x1440 on 1280x720 MatchWidthOrHeight 2	~2e-6	2
+scale 3440x1440 on 1280x720 Expand -0.5	~2e-6	2
+scale 3440x1440 on 1280x720 Expand 0	~2e-6	2
+scale 3440x1440 on 1280x720 Expand 0.25	~2e-6	2
+scale 3440x1440 on 1280x720 Expand 0.5	~2e-6	2
+scale 3440x1440 on 1280x720 Expand 1	~2e-6	2
+scale 3440x1440 on 1280x720 Expand 2	~2e-6	2
+scale 3440x1440 on 1280x720 Shrink -0.5	~2e-6	2.6875
+scale 3440x1440 on 1280x720 Shrink 0	~2e-6	2.6875
+scale 3440x1440 on 1280x720 Shrink 0.25	~2e-6	2.6875
+scale 3440x1440 on 1280x720 Shrink 0.5	~2e-6	2.6875
+scale 3440x1440 on 1280x720 Shrink 1	~2e-6	2.6875
+scale 3440x1440 on 1280x720 Shrink 2	~2e-6	2.6875
+scale 720x1280 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 720x1280 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 720x1280 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	0.5625
+scale 720x1280 on 1280x720 MatchWidthOrHeight 0	~2e-6	0.5625
+scale 720x1280 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	0.75
+scale 720x1280 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	1
+scale 720x1280 on 1280x720 MatchWidthOrHeight 1	~2e-6	1.7777778
+scale 720x1280 on 1280x720 MatchWidthOrHeight 2	~2e-6	1.7777778
+scale 720x1280 on 1280x720 Expand -0.5	~2e-6	0.5625
+scale 720x1280 on 1280x720 Expand 0	~2e-6	0.5625
+scale 720x1280 on 1280x720 Expand 0.25	~2e-6	0.5625
+scale 720x1280 on 1280x720 Expand 0.5	~2e-6	0.5625
+scale 720x1280 on 1280x720 Expand 1	~2e-6	0.5625
+scale 720x1280 on 1280x720 Expand 2	~2e-6	0.5625
+scale 720x1280 on 1280x720 Shrink -0.5	~2e-6	1.7777778
+scale 720x1280 on 1280x720 Shrink 0	~2e-6	1.7777778
+scale 720x1280 on 1280x720 Shrink 0.25	~2e-6	1.7777778
+scale 720x1280 on 1280x720 Shrink 0.5	~2e-6	1.7777778
+scale 720x1280 on 1280x720 Shrink 1	~2e-6	1.7777778
+scale 720x1280 on 1280x720 Shrink 2	~2e-6	1.7777778
+scale 2208x1840 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 2208x1840 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 2208x1840 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	1.725
+scale 2208x1840 on 1280x720 MatchWidthOrHeight 0	~2e-6	1.725
+scale 2208x1840 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	1.9031068
+scale 2208x1840 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	2.0996032
+scale 2208x1840 on 1280x720 MatchWidthOrHeight 1	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 MatchWidthOrHeight 2	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 Expand -0.5	~2e-6	1.725
+scale 2208x1840 on 1280x720 Expand 0	~2e-6	1.725
+scale 2208x1840 on 1280x720 Expand 0.25	~2e-6	1.725
+scale 2208x1840 on 1280x720 Expand 0.5	~2e-6	1.725
+scale 2208x1840 on 1280x720 Expand 1	~2e-6	1.725
+scale 2208x1840 on 1280x720 Expand 2	~2e-6	1.725
+scale 2208x1840 on 1280x720 Shrink -0.5	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 Shrink 0	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 Shrink 0.25	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 Shrink 0.5	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 Shrink 1	~2e-6	2.5555556
+scale 2208x1840 on 1280x720 Shrink 2	~2e-6	2.5555556
+scale 5120x2880 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 5120x2880 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 5120x2880 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	4
+scale 5120x2880 on 1280x720 MatchWidthOrHeight 0	~2e-6	4
+scale 5120x2880 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	4
+scale 5120x2880 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	4
+scale 5120x2880 on 1280x720 MatchWidthOrHeight 1	~2e-6	4
+scale 5120x2880 on 1280x720 MatchWidthOrHeight 2	~2e-6	4
+scale 5120x2880 on 1280x720 Expand -0.5	~2e-6	4
+scale 5120x2880 on 1280x720 Expand 0	~2e-6	4
+scale 5120x2880 on 1280x720 Expand 0.25	~2e-6	4
+scale 5120x2880 on 1280x720 Expand 0.5	~2e-6	4
+scale 5120x2880 on 1280x720 Expand 1	~2e-6	4
+scale 5120x2880 on 1280x720 Expand 2	~2e-6	4
+scale 5120x2880 on 1280x720 Shrink -0.5	~2e-6	4
+scale 5120x2880 on 1280x720 Shrink 0	~2e-6	4
+scale 5120x2880 on 1280x720 Shrink 0.25	~2e-6	4
+scale 5120x2880 on 1280x720 Shrink 0.5	~2e-6	4
+scale 5120x2880 on 1280x720 Shrink 1	~2e-6	4
+scale 5120x2880 on 1280x720 Shrink 2	~2e-6	4
+scale 1x1 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 1x1 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 1x1 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	0.00078125
+scale 1x1 on 1280x720 MatchWidthOrHeight 0	~2e-6	0.00078125
+scale 1x1 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	0.0009021097
+scale 1x1 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	0.0010416665
+scale 1x1 on 1280x720 MatchWidthOrHeight 1	~2e-6	0.0013888892
+scale 1x1 on 1280x720 MatchWidthOrHeight 2	~2e-6	0.0013888892
+scale 1x1 on 1280x720 Expand -0.5	~2e-6	0.00078125
+scale 1x1 on 1280x720 Expand 0	~2e-6	0.00078125
+scale 1x1 on 1280x720 Expand 0.25	~2e-6	0.00078125
+scale 1x1 on 1280x720 Expand 0.5	~2e-6	0.00078125
+scale 1x1 on 1280x720 Expand 1	~2e-6	0.00078125
+scale 1x1 on 1280x720 Expand 2	~2e-6	0.00078125
+scale 1x1 on 1280x720 Shrink -0.5	~2e-6	0.0013888889
+scale 1x1 on 1280x720 Shrink 0	~2e-6	0.0013888889
+scale 1x1 on 1280x720 Shrink 0.25	~2e-6	0.0013888889
+scale 1x1 on 1280x720 Shrink 0.5	~2e-6	0.0013888889
+scale 1x1 on 1280x720 Shrink 1	~2e-6	0.0013888889
+scale 1x1 on 1280x720 Shrink 2	~2e-6	0.0013888889
+scale 333x777 on 1280x720 ConstantPixelSize	~1e-6	1.5
+scale 333x777 on 1280x720 ConstantPhysicalSize	~1e-6	1.5
+scale 333x777 on 1280x720 MatchWidthOrHeight -0.5	~2e-6	0.26015624
+scale 333x777 on 1280x720 MatchWidthOrHeight 0	~2e-6	0.26015624
+scale 333x777 on 1280x720 MatchWidthOrHeight 0.25	~2e-6	0.37127683
+scale 333x777 on 1280x720 MatchWidthOrHeight 0.5	~2e-6	0.5298603
+scale 333x777 on 1280x720 MatchWidthOrHeight 1	~2e-6	1.0791667
+scale 333x777 on 1280x720 MatchWidthOrHeight 2	~2e-6	1.0791667
+scale 333x777 on 1280x720 Expand -0.5	~2e-6	0.26015624
+scale 333x777 on 1280x720 Expand 0	~2e-6	0.26015624
+scale 333x777 on 1280x720 Expand 0.25	~2e-6	0.26015624
+scale 333x777 on 1280x720 Expand 0.5	~2e-6	0.26015624
+scale 333x777 on 1280x720 Expand 1	~2e-6	0.26015624
+scale 333x777 on 1280x720 Expand 2	~2e-6	0.26015624
+scale 333x777 on 1280x720 Shrink -0.5	~2e-6	1.0791667
+scale 333x777 on 1280x720 Shrink 0	~2e-6	1.0791667
+scale 333x777 on 1280x720 Shrink 0.25	~2e-6	1.0791667
+scale 333x777 on 1280x720 Shrink 0.5	~2e-6	1.0791667
+scale 333x777 on 1280x720 Shrink 1	~2e-6	1.0791667
+scale 333x777 on 1280x720 Shrink 2	~2e-6	1.0791667
+scale 1280x720 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 1280x720 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 1280x720 on 800x600 MatchWidthOrHeight -0.5	~2e-6	1.6
+scale 1280x720 on 800x600 MatchWidthOrHeight 0	~2e-6	1.6
+scale 1280x720 on 800x600 MatchWidthOrHeight 0.25	~2e-6	1.4889678
+scale 1280x720 on 800x600 MatchWidthOrHeight 0.5	~2e-6	1.3856406
+scale 1280x720 on 800x600 MatchWidthOrHeight 1	~2e-6	1.2
+scale 1280x720 on 800x600 MatchWidthOrHeight 2	~2e-6	1.2
+scale 1280x720 on 800x600 Expand -0.5	~2e-6	1.2
+scale 1280x720 on 800x600 Expand 0	~2e-6	1.2
+scale 1280x720 on 800x600 Expand 0.25	~2e-6	1.2
+scale 1280x720 on 800x600 Expand 0.5	~2e-6	1.2
+scale 1280x720 on 800x600 Expand 1	~2e-6	1.2
+scale 1280x720 on 800x600 Expand 2	~2e-6	1.2
+scale 1280x720 on 800x600 Shrink -0.5	~2e-6	1.6
+scale 1280x720 on 800x600 Shrink 0	~2e-6	1.6
+scale 1280x720 on 800x600 Shrink 0.25	~2e-6	1.6
+scale 1280x720 on 800x600 Shrink 0.5	~2e-6	1.6
+scale 1280x720 on 800x600 Shrink 1	~2e-6	1.6
+scale 1280x720 on 800x600 Shrink 2	~2e-6	1.6
+scale 1920x1080 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 1920x1080 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 1920x1080 on 800x600 MatchWidthOrHeight -0.5	~2e-6	2.4
+scale 1920x1080 on 800x600 MatchWidthOrHeight 0	~2e-6	2.4
+scale 1920x1080 on 800x600 MatchWidthOrHeight 0.25	~2e-6	2.2334516
+scale 1920x1080 on 800x600 MatchWidthOrHeight 0.5	~2e-6	2.078461
+scale 1920x1080 on 800x600 MatchWidthOrHeight 1	~2e-6	1.8
+scale 1920x1080 on 800x600 MatchWidthOrHeight 2	~2e-6	1.8
+scale 1920x1080 on 800x600 Expand -0.5	~2e-6	1.8
+scale 1920x1080 on 800x600 Expand 0	~2e-6	1.8
+scale 1920x1080 on 800x600 Expand 0.25	~2e-6	1.8
+scale 1920x1080 on 800x600 Expand 0.5	~2e-6	1.8
+scale 1920x1080 on 800x600 Expand 1	~2e-6	1.8
+scale 1920x1080 on 800x600 Expand 2	~2e-6	1.8
+scale 1920x1080 on 800x600 Shrink -0.5	~2e-6	2.4
+scale 1920x1080 on 800x600 Shrink 0	~2e-6	2.4
+scale 1920x1080 on 800x600 Shrink 0.25	~2e-6	2.4
+scale 1920x1080 on 800x600 Shrink 0.5	~2e-6	2.4
+scale 1920x1080 on 800x600 Shrink 1	~2e-6	2.4
+scale 1920x1080 on 800x600 Shrink 2	~2e-6	2.4
+scale 640x480 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 640x480 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 640x480 on 800x600 MatchWidthOrHeight -0.5	~2e-6	0.8
+scale 640x480 on 800x600 MatchWidthOrHeight 0	~2e-6	0.8
+scale 640x480 on 800x600 MatchWidthOrHeight 0.25	~2e-6	0.8
+scale 640x480 on 800x600 MatchWidthOrHeight 0.5	~2e-6	0.8
+scale 640x480 on 800x600 MatchWidthOrHeight 1	~2e-6	0.8
+scale 640x480 on 800x600 MatchWidthOrHeight 2	~2e-6	0.8
+scale 640x480 on 800x600 Expand -0.5	~2e-6	0.8
+scale 640x480 on 800x600 Expand 0	~2e-6	0.8
+scale 640x480 on 800x600 Expand 0.25	~2e-6	0.8
+scale 640x480 on 800x600 Expand 0.5	~2e-6	0.8
+scale 640x480 on 800x600 Expand 1	~2e-6	0.8
+scale 640x480 on 800x600 Expand 2	~2e-6	0.8
+scale 640x480 on 800x600 Shrink -0.5	~2e-6	0.8
+scale 640x480 on 800x600 Shrink 0	~2e-6	0.8
+scale 640x480 on 800x600 Shrink 0.25	~2e-6	0.8
+scale 640x480 on 800x600 Shrink 0.5	~2e-6	0.8
+scale 640x480 on 800x600 Shrink 1	~2e-6	0.8
+scale 640x480 on 800x600 Shrink 2	~2e-6	0.8
+scale 3440x1440 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 3440x1440 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 3440x1440 on 800x600 MatchWidthOrHeight -0.5	~2e-6	4.3
+scale 3440x1440 on 800x600 MatchWidthOrHeight 0	~2e-6	4.3
+scale 3440x1440 on 800x600 MatchWidthOrHeight 0.25	~2e-6	3.7166715
+scale 3440x1440 on 800x600 MatchWidthOrHeight 0.5	~2e-6	3.2124758
+scale 3440x1440 on 800x600 MatchWidthOrHeight 1	~2e-6	2.4
+scale 3440x1440 on 800x600 MatchWidthOrHeight 2	~2e-6	2.4
+scale 3440x1440 on 800x600 Expand -0.5	~2e-6	2.4
+scale 3440x1440 on 800x600 Expand 0	~2e-6	2.4
+scale 3440x1440 on 800x600 Expand 0.25	~2e-6	2.4
+scale 3440x1440 on 800x600 Expand 0.5	~2e-6	2.4
+scale 3440x1440 on 800x600 Expand 1	~2e-6	2.4
+scale 3440x1440 on 800x600 Expand 2	~2e-6	2.4
+scale 3440x1440 on 800x600 Shrink -0.5	~2e-6	4.3
+scale 3440x1440 on 800x600 Shrink 0	~2e-6	4.3
+scale 3440x1440 on 800x600 Shrink 0.25	~2e-6	4.3
+scale 3440x1440 on 800x600 Shrink 0.5	~2e-6	4.3
+scale 3440x1440 on 800x600 Shrink 1	~2e-6	4.3
+scale 3440x1440 on 800x600 Shrink 2	~2e-6	4.3
+scale 720x1280 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 720x1280 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 720x1280 on 800x600 MatchWidthOrHeight -0.5	~2e-6	0.9
+scale 720x1280 on 800x600 MatchWidthOrHeight 0	~2e-6	0.9
+scale 720x1280 on 800x600 MatchWidthOrHeight 0.25	~2e-6	1.1167258
+scale 720x1280 on 800x600 MatchWidthOrHeight 0.5	~2e-6	1.3856407
+scale 720x1280 on 800x600 MatchWidthOrHeight 1	~2e-6	2.1333334
+scale 720x1280 on 800x600 MatchWidthOrHeight 2	~2e-6	2.1333334
+scale 720x1280 on 800x600 Expand -0.5	~2e-6	0.9
+scale 720x1280 on 800x600 Expand 0	~2e-6	0.9
+scale 720x1280 on 800x600 Expand 0.25	~2e-6	0.9
+scale 720x1280 on 800x600 Expand 0.5	~2e-6	0.9
+scale 720x1280 on 800x600 Expand 1	~2e-6	0.9
+scale 720x1280 on 800x600 Expand 2	~2e-6	0.9
+scale 720x1280 on 800x600 Shrink -0.5	~2e-6	2.1333334
+scale 720x1280 on 800x600 Shrink 0	~2e-6	2.1333334
+scale 720x1280 on 800x600 Shrink 0.25	~2e-6	2.1333334
+scale 720x1280 on 800x600 Shrink 0.5	~2e-6	2.1333334
+scale 720x1280 on 800x600 Shrink 1	~2e-6	2.1333334
+scale 720x1280 on 800x600 Shrink 2	~2e-6	2.1333334
+scale 2208x1840 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 2208x1840 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 2208x1840 on 800x600 MatchWidthOrHeight -0.5	~2e-6	2.76
+scale 2208x1840 on 800x600 MatchWidthOrHeight 0	~2e-6	2.76
+scale 2208x1840 on 800x600 MatchWidthOrHeight 0.25	~2e-6	2.8336647
+scale 2208x1840 on 800x600 MatchWidthOrHeight 0.5	~2e-6	2.9092953
+scale 2208x1840 on 800x600 MatchWidthOrHeight 1	~2e-6	3.0666666
+scale 2208x1840 on 800x600 MatchWidthOrHeight 2	~2e-6	3.0666666
+scale 2208x1840 on 800x600 Expand -0.5	~2e-6	2.76
+scale 2208x1840 on 800x600 Expand 0	~2e-6	2.76
+scale 2208x1840 on 800x600 Expand 0.25	~2e-6	2.76
+scale 2208x1840 on 800x600 Expand 0.5	~2e-6	2.76
+scale 2208x1840 on 800x600 Expand 1	~2e-6	2.76
+scale 2208x1840 on 800x600 Expand 2	~2e-6	2.76
+scale 2208x1840 on 800x600 Shrink -0.5	~2e-6	3.0666666
+scale 2208x1840 on 800x600 Shrink 0	~2e-6	3.0666666
+scale 2208x1840 on 800x600 Shrink 0.25	~2e-6	3.0666666
+scale 2208x1840 on 800x600 Shrink 0.5	~2e-6	3.0666666
+scale 2208x1840 on 800x600 Shrink 1	~2e-6	3.0666666
+scale 2208x1840 on 800x600 Shrink 2	~2e-6	3.0666666
+scale 5120x2880 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 5120x2880 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 5120x2880 on 800x600 MatchWidthOrHeight -0.5	~2e-6	6.4
+scale 5120x2880 on 800x600 MatchWidthOrHeight 0	~2e-6	6.4
+scale 5120x2880 on 800x600 MatchWidthOrHeight 0.25	~2e-6	5.9558716
+scale 5120x2880 on 800x600 MatchWidthOrHeight 0.5	~2e-6	5.5425634
+scale 5120x2880 on 800x600 MatchWidthOrHeight 1	~2e-6	4.8000007
+scale 5120x2880 on 800x600 MatchWidthOrHeight 2	~2e-6	4.8000007
+scale 5120x2880 on 800x600 Expand -0.5	~2e-6	4.8
+scale 5120x2880 on 800x600 Expand 0	~2e-6	4.8
+scale 5120x2880 on 800x600 Expand 0.25	~2e-6	4.8
+scale 5120x2880 on 800x600 Expand 0.5	~2e-6	4.8
+scale 5120x2880 on 800x600 Expand 1	~2e-6	4.8
+scale 5120x2880 on 800x600 Expand 2	~2e-6	4.8
+scale 5120x2880 on 800x600 Shrink -0.5	~2e-6	6.4
+scale 5120x2880 on 800x600 Shrink 0	~2e-6	6.4
+scale 5120x2880 on 800x600 Shrink 0.25	~2e-6	6.4
+scale 5120x2880 on 800x600 Shrink 0.5	~2e-6	6.4
+scale 5120x2880 on 800x600 Shrink 1	~2e-6	6.4
+scale 5120x2880 on 800x600 Shrink 2	~2e-6	6.4
+scale 1x1 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 1x1 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 1x1 on 800x600 MatchWidthOrHeight -0.5	~2e-6	0.0012500001
+scale 1x1 on 800x600 MatchWidthOrHeight 0	~2e-6	0.0012500001
+scale 1x1 on 800x600 MatchWidthOrHeight 0.25	~2e-6	0.0013432129
+scale 1x1 on 800x600 MatchWidthOrHeight 0.5	~2e-6	0.0014433756
+scale 1x1 on 800x600 MatchWidthOrHeight 1	~2e-6	0.0016666665
+scale 1x1 on 800x600 MatchWidthOrHeight 2	~2e-6	0.0016666665
+scale 1x1 on 800x600 Expand -0.5	~2e-6	0.00125
+scale 1x1 on 800x600 Expand 0	~2e-6	0.00125
+scale 1x1 on 800x600 Expand 0.25	~2e-6	0.00125
+scale 1x1 on 800x600 Expand 0.5	~2e-6	0.00125
+scale 1x1 on 800x600 Expand 1	~2e-6	0.00125
+scale 1x1 on 800x600 Expand 2	~2e-6	0.00125
+scale 1x1 on 800x600 Shrink -0.5	~2e-6	0.0016666667
+scale 1x1 on 800x600 Shrink 0	~2e-6	0.0016666667
+scale 1x1 on 800x600 Shrink 0.25	~2e-6	0.0016666667
+scale 1x1 on 800x600 Shrink 0.5	~2e-6	0.0016666667
+scale 1x1 on 800x600 Shrink 1	~2e-6	0.0016666667
+scale 1x1 on 800x600 Shrink 2	~2e-6	0.0016666667
+scale 333x777 on 800x600 ConstantPixelSize	~1e-6	1.5
+scale 333x777 on 800x600 ConstantPhysicalSize	~1e-6	1.5
+scale 333x777 on 800x600 MatchWidthOrHeight -0.5	~2e-6	0.41625
+scale 333x777 on 800x600 MatchWidthOrHeight 0	~2e-6	0.41625
+scale 333x777 on 800x600 MatchWidthOrHeight 0.25	~2e-6	0.5528192
+scale 333x777 on 800x600 MatchWidthOrHeight 0.5	~2e-6	0.734196
+scale 333x777 on 800x600 MatchWidthOrHeight 1	~2e-6	1.295
+scale 333x777 on 800x600 MatchWidthOrHeight 2	~2e-6	1.295
+scale 333x777 on 800x600 Expand -0.5	~2e-6	0.41625
+scale 333x777 on 800x600 Expand 0	~2e-6	0.41625
+scale 333x777 on 800x600 Expand 0.25	~2e-6	0.41625
+scale 333x777 on 800x600 Expand 0.5	~2e-6	0.41625
+scale 333x777 on 800x600 Expand 1	~2e-6	0.41625
+scale 333x777 on 800x600 Expand 2	~2e-6	0.41625
+scale 333x777 on 800x600 Shrink -0.5	~2e-6	1.295
+scale 333x777 on 800x600 Shrink 0	~2e-6	1.295
+scale 333x777 on 800x600 Shrink 0.25	~2e-6	1.295
+scale 333x777 on 800x600 Shrink 0.5	~2e-6	1.295
+scale 333x777 on 800x600 Shrink 1	~2e-6	1.295
+scale 333x777 on 800x600 Shrink 2	~2e-6	1.295
+scale 1280x720 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 1280x720 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 1280x720 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 MatchWidthOrHeight 0	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	0.8888889
+scale 1280x720 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	0.6666667
+scale 1280x720 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.375
+scale 1280x720 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.375
+scale 1280x720 on 1080x1920 Expand -0.5	~2e-6	0.375
+scale 1280x720 on 1080x1920 Expand 0	~2e-6	0.375
+scale 1280x720 on 1080x1920 Expand 0.25	~2e-6	0.375
+scale 1280x720 on 1080x1920 Expand 0.5	~2e-6	0.375
+scale 1280x720 on 1080x1920 Expand 1	~2e-6	0.375
+scale 1280x720 on 1080x1920 Expand 2	~2e-6	0.375
+scale 1280x720 on 1080x1920 Shrink -0.5	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 Shrink 0	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 Shrink 0.25	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 Shrink 0.5	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 Shrink 1	~2e-6	1.1851852
+scale 1280x720 on 1080x1920 Shrink 2	~2e-6	1.1851852
+scale 1920x1080 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 1920x1080 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 1920x1080 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 MatchWidthOrHeight 0	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	1.3333334
+scale 1920x1080 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	1
+scale 1920x1080 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Expand -0.5	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Expand 0	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Expand 0.25	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Expand 0.5	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Expand 1	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Expand 2	~2e-6	0.5625
+scale 1920x1080 on 1080x1920 Shrink -0.5	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 Shrink 0	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 Shrink 0.25	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 Shrink 0.5	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 Shrink 1	~2e-6	1.7777778
+scale 1920x1080 on 1080x1920 Shrink 2	~2e-6	1.7777778
+scale 640x480 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 640x480 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 640x480 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	0.5925926
+scale 640x480 on 1080x1920 MatchWidthOrHeight 0	~2e-6	0.5925926
+scale 640x480 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	0.47758666
+scale 640x480 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	0.38490018
+scale 640x480 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.25
+scale 640x480 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.25
+scale 640x480 on 1080x1920 Expand -0.5	~2e-6	0.25
+scale 640x480 on 1080x1920 Expand 0	~2e-6	0.25
+scale 640x480 on 1080x1920 Expand 0.25	~2e-6	0.25
+scale 640x480 on 1080x1920 Expand 0.5	~2e-6	0.25
+scale 640x480 on 1080x1920 Expand 1	~2e-6	0.25
+scale 640x480 on 1080x1920 Expand 2	~2e-6	0.25
+scale 640x480 on 1080x1920 Shrink -0.5	~2e-6	0.5925926
+scale 640x480 on 1080x1920 Shrink 0	~2e-6	0.5925926
+scale 640x480 on 1080x1920 Shrink 0.25	~2e-6	0.5925926
+scale 640x480 on 1080x1920 Shrink 0.5	~2e-6	0.5925926
+scale 640x480 on 1080x1920 Shrink 1	~2e-6	0.5925926
+scale 640x480 on 1080x1920 Shrink 2	~2e-6	0.5925926
+scale 3440x1440 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 3440x1440 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 3440x1440 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 MatchWidthOrHeight 0	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	2.2187908
+scale 3440x1440 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	1.5456032
+scale 3440x1440 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.75
+scale 3440x1440 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Expand -0.5	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Expand 0	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Expand 0.25	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Expand 0.5	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Expand 1	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Expand 2	~2e-6	0.75
+scale 3440x1440 on 1080x1920 Shrink -0.5	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 Shrink 0	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 Shrink 0.25	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 Shrink 0.5	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 Shrink 1	~2e-6	3.1851852
+scale 3440x1440 on 1080x1920 Shrink 2	~2e-6	3.1851852
+scale 720x1280 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 720x1280 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 720x1280 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 MatchWidthOrHeight 0	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Expand -0.5	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Expand 0	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Expand 0.25	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Expand 0.5	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Expand 1	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Expand 2	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Shrink -0.5	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Shrink 0	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Shrink 0.25	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Shrink 0.5	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Shrink 1	~2e-6	0.6666667
+scale 720x1280 on 1080x1920 Shrink 2	~2e-6	0.6666667
+scale 2208x1840 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 2208x1840 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 2208x1840 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 MatchWidthOrHeight 0	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	1.6916505
+scale 2208x1840 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	1.3997355
+scale 2208x1840 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Expand -0.5	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Expand 0	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Expand 0.25	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Expand 0.5	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Expand 1	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Expand 2	~2e-6	0.9583333
+scale 2208x1840 on 1080x1920 Shrink -0.5	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 Shrink 0	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 Shrink 0.25	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 Shrink 0.5	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 Shrink 1	~2e-6	2.0444446
+scale 2208x1840 on 1080x1920 Shrink 2	~2e-6	2.0444446
+scale 5120x2880 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 5120x2880 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 5120x2880 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	4.7407403
+scale 5120x2880 on 1080x1920 MatchWidthOrHeight 0	~2e-6	4.7407403
+scale 5120x2880 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	3.5555553
+scale 5120x2880 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	2.6666665
+scale 5120x2880 on 1080x1920 MatchWidthOrHeight 1	~2e-6	1.5
+scale 5120x2880 on 1080x1920 MatchWidthOrHeight 2	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Expand -0.5	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Expand 0	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Expand 0.25	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Expand 0.5	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Expand 1	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Expand 2	~2e-6	1.5
+scale 5120x2880 on 1080x1920 Shrink -0.5	~2e-6	4.740741
+scale 5120x2880 on 1080x1920 Shrink 0	~2e-6	4.740741
+scale 5120x2880 on 1080x1920 Shrink 0.25	~2e-6	4.740741
+scale 5120x2880 on 1080x1920 Shrink 0.5	~2e-6	4.740741
+scale 5120x2880 on 1080x1920 Shrink 1	~2e-6	4.740741
+scale 5120x2880 on 1080x1920 Shrink 2	~2e-6	4.740741
+scale 1x1 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 1x1 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 1x1 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 MatchWidthOrHeight 0	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	0.0008018755
+scale 1x1 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	0.00069444417
+scale 1x1 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.00052083324
+scale 1x1 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.00052083324
+scale 1x1 on 1080x1920 Expand -0.5	~2e-6	0.00052083336
+scale 1x1 on 1080x1920 Expand 0	~2e-6	0.00052083336
+scale 1x1 on 1080x1920 Expand 0.25	~2e-6	0.00052083336
+scale 1x1 on 1080x1920 Expand 0.5	~2e-6	0.00052083336
+scale 1x1 on 1080x1920 Expand 1	~2e-6	0.00052083336
+scale 1x1 on 1080x1920 Expand 2	~2e-6	0.00052083336
+scale 1x1 on 1080x1920 Shrink -0.5	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 Shrink 0	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 Shrink 0.25	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 Shrink 0.5	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 Shrink 1	~2e-6	0.0009259259
+scale 1x1 on 1080x1920 Shrink 2	~2e-6	0.0009259259
+scale 333x777 on 1080x1920 ConstantPixelSize	~1e-6	1.5
+scale 333x777 on 1080x1920 ConstantPhysicalSize	~1e-6	1.5
+scale 333x777 on 1080x1920 MatchWidthOrHeight -0.5	~2e-6	0.30833334
+scale 333x777 on 1080x1920 MatchWidthOrHeight 0	~2e-6	0.30833334
+scale 333x777 on 1080x1920 MatchWidthOrHeight 0.25	~2e-6	0.33002385
+scale 333x777 on 1080x1920 MatchWidthOrHeight 0.5	~2e-6	0.35324022
+scale 333x777 on 1080x1920 MatchWidthOrHeight 1	~2e-6	0.4046875
+scale 333x777 on 1080x1920 MatchWidthOrHeight 2	~2e-6	0.4046875
+scale 333x777 on 1080x1920 Expand -0.5	~2e-6	0.30833334
+scale 333x777 on 1080x1920 Expand 0	~2e-6	0.30833334
+scale 333x777 on 1080x1920 Expand 0.25	~2e-6	0.30833334
+scale 333x777 on 1080x1920 Expand 0.5	~2e-6	0.30833334
+scale 333x777 on 1080x1920 Expand 1	~2e-6	0.30833334
+scale 333x777 on 1080x1920 Expand 2	~2e-6	0.30833334
+scale 333x777 on 1080x1920 Shrink -0.5	~2e-6	0.4046875
+scale 333x777 on 1080x1920 Shrink 0	~2e-6	0.4046875
+scale 333x777 on 1080x1920 Shrink 0.25	~2e-6	0.4046875
+scale 333x777 on 1080x1920 Shrink 0.5	~2e-6	0.4046875
+scale 333x777 on 1080x1920 Shrink 1	~2e-6	0.4046875
+scale 333x777 on 1080x1920 Shrink 2	~2e-6	0.4046875

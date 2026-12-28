@@ -1,0 +1,1472 @@
+{
+ "format_version": 1,
+ "source": "FILE_01.BIN sign texture uploads and REROLL Texture2D targets",
+ "ps2": {
+  "PILONSIDE01_A:0": {
+   "payload_offset": 801331216,
+   "tex0": {
+    "offset": 2960,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE01_A:1": {
+   "payload_offset": 801331216,
+   "tex0": {
+    "offset": 2960,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE02_B:0": {
+   "payload_offset": 801345552,
+   "tex0": {
+    "offset": 2960,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE02_B:1": {
+   "payload_offset": 801345552,
+   "tex0": {
+    "offset": 2960,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE03_C:0": {
+   "payload_offset": 801359888,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE03_C:1": {
+   "payload_offset": 801359888,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE04_C:0": {
+   "payload_offset": 801374224,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE04_C:1": {
+   "payload_offset": 801374224,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE05_D:0": {
+   "payload_offset": 801388560,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE05_D:1": {
+   "payload_offset": 801388560,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE06_E:0": {
+   "payload_offset": 801402896,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE06_E:1": {
+   "payload_offset": 801402896,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE07_D:0": {
+   "payload_offset": 783220752,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE07_D:1": {
+   "payload_offset": 783220752,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE08_F:0": {
+   "payload_offset": 783235088,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE08_F:1": {
+   "payload_offset": 783235088,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE09_G:0": {
+   "payload_offset": 783249424,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12128,
+     "length": 64
+    }
+   ]
+  },
+  "PILONSIDE09_G:1": {
+   "payload_offset": 783249424,
+   "tex0": {
+    "offset": 2944,
+    "tex0": "0x200462a5dd40a300",
+    "psm": 20,
+    "w": 128,
+    "h": 128,
+    "tbp": 8960,
+    "tbw": 2,
+    "cbp": 8981,
+    "cpsm": 0,
+    "csm": 0,
+    "csa": 0
+   },
+   "uploads": [
+    {
+     "base": 8960,
+     "bw": 1,
+     "psm": 0,
+     "w": 64,
+     "h": 32,
+     "x": 0,
+     "y": 0,
+     "offset": 3776,
+     "length": 8192
+    },
+    {
+     "base": 8981,
+     "bw": 1,
+     "psm": 0,
+     "w": 8,
+     "h": 2,
+     "x": 0,
+     "y": 0,
+     "offset": 12336,
+     "length": 64
+    }
+   ]
+  }
+ },
+ "targets": [
+  [
+   "PILONSIDE01_A",
+   "bundle__m_02_a/BuildPlayer-m_02_A.sharedAssets.json.zst",
+   "BuildPlayer-m_02_A.sharedAssets",
+   "21",
+   [
+    767,
+    1167,
+    897,
+    1281
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_02_a/BuildPlayer-m_02_A.sharedAssets.json.zst",
+   "BuildPlayer-m_02_A.sharedAssets",
+   "22",
+   [
+    767,
+    1295,
+    897,
+    1409
+   ]
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__m_03_abcd/BuildPlayer-m_03_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_03_ABCD.sharedAssets",
+   "61",
+   [
+    383,
+    1039,
+    513,
+    1153
+   ]
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__m_03_abcd/BuildPlayer-m_03_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_03_ABCD.sharedAssets",
+   "61",
+   [
+    1023,
+    1679,
+    1153,
+    1793
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_03_abcd/BuildPlayer-m_03_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_03_ABCD.sharedAssets",
+   "61",
+   [
+    1791,
+    1679,
+    1921,
+    1793
+   ]
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__m_03_abcd/BuildPlayer-m_03_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_03_ABCD.sharedAssets",
+   "84",
+   [
+    255,
+    1679,
+    385,
+    1793
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_03_abcd/BuildPlayer-m_03_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_03_ABCD.sharedAssets",
+   "84",
+   [
+    1535,
+    2319,
+    1665,
+    2433
+   ]
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__m_03_abcd/BuildPlayer-m_03_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_03_ABCD.sharedAssets",
+   "84",
+   [
+    1791,
+    1039,
+    1921,
+    1153
+   ]
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__m_05_a/BuildPlayer-m_05_A.sharedAssets.json.zst",
+   "BuildPlayer-m_05_A.sharedAssets",
+   "12",
+   [
+    1919,
+    783,
+    2049,
+    897
+   ]
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__m_05_a/BuildPlayer-m_05_A.sharedAssets.json.zst",
+   "BuildPlayer-m_05_A.sharedAssets",
+   "16",
+   [
+    1919,
+    783,
+    2049,
+    897
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_07_ab/BuildPlayer-m_07_AB.sharedAssets.json.zst",
+   "BuildPlayer-m_07_AB.sharedAssets",
+   "28",
+   [
+    2303,
+    911,
+    2433,
+    1025
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_07_ab/BuildPlayer-m_07_AB.sharedAssets.json.zst",
+   "BuildPlayer-m_07_AB.sharedAssets",
+   "91",
+   [
+    895,
+    2319,
+    1025,
+    2433
+   ]
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__m_08_abcd/BuildPlayer-m_08_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_08_ABCD.sharedAssets",
+   "13",
+   [
+    1023,
+    1807,
+    1153,
+    1921
+   ]
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__m_08_abcd/BuildPlayer-m_08_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_08_ABCD.sharedAssets",
+   "13",
+   [
+    1407,
+    1039,
+    1537,
+    1153
+   ]
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__m_08_abcd/BuildPlayer-m_08_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_08_ABCD.sharedAssets",
+   "13",
+   [
+    1919,
+    2831,
+    2049,
+    2945
+   ]
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__m_08_abcd/BuildPlayer-m_08_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_08_ABCD.sharedAssets",
+   "92",
+   [
+    1023,
+    2063,
+    1153,
+    2177
+   ]
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__m_08_abcd/BuildPlayer-m_08_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_08_ABCD.sharedAssets",
+   "92",
+   [
+    1791,
+    1167,
+    1921,
+    1281
+   ]
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__m_08_abcd/BuildPlayer-m_08_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_08_ABCD.sharedAssets",
+   "92",
+   [
+    2047,
+    1999,
+    2177,
+    2113
+   ]
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__m_09_abc/BuildPlayer-m_09_ABC.sharedAssets.json.zst",
+   "BuildPlayer-m_09_ABC.sharedAssets",
+   "18",
+   [
+    1535,
+    2063,
+    1665,
+    2177
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_09_abc/BuildPlayer-m_09_ABC.sharedAssets.json.zst",
+   "BuildPlayer-m_09_ABC.sharedAssets",
+   "18",
+   [
+    2175,
+    1679,
+    2305,
+    1793
+   ]
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__m_09_abc/BuildPlayer-m_09_ABC.sharedAssets.json.zst",
+   "BuildPlayer-m_09_ABC.sharedAssets",
+   "80",
+   [
+    1279,
+    2191,
+    1409,
+    2305
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_09_abc/BuildPlayer-m_09_ABC.sharedAssets.json.zst",
+   "BuildPlayer-m_09_ABC.sharedAssets",
+   "80",
+   [
+    1535,
+    1551,
+    1665,
+    1665
+   ]
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__m_10_abcde/BuildPlayer-m_10_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_10_ABCDE.sharedAssets",
+   "11",
+   [
+    1151,
+    1167,
+    1281,
+    1281
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_10_abcde/BuildPlayer-m_10_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_10_ABCDE.sharedAssets",
+   "11",
+   [
+    1279,
+    2063,
+    1409,
+    2177
+   ]
+  ],
+  [
+   "PILONSIDE09_G",
+   "bundle__m_10_abcde/BuildPlayer-m_10_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_10_ABCDE.sharedAssets",
+   "11",
+   [
+    2303,
+    2063,
+    2433,
+    2177
+   ]
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__m_10_abcde/BuildPlayer-m_10_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_10_ABCDE.sharedAssets",
+   "75",
+   [
+    767,
+    2319,
+    897,
+    2433
+   ]
+  ],
+  [
+   "PILONSIDE09_G",
+   "bundle__m_10_abcde/BuildPlayer-m_10_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_10_ABCDE.sharedAssets",
+   "75",
+   [
+    2175,
+    1743,
+    2305,
+    1857
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_10_abcde/BuildPlayer-m_10_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_10_ABCDE.sharedAssets",
+   "75",
+   [
+    2559,
+    1231,
+    2689,
+    1345
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_13_b/BuildPlayer-m_13_B.sharedAssets.json.zst",
+   "BuildPlayer-m_13_B.sharedAssets",
+   "10",
+   [
+    767,
+    1423,
+    897,
+    1537
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_13_b/BuildPlayer-m_13_B.sharedAssets.json.zst",
+   "BuildPlayer-m_13_B.sharedAssets",
+   "31",
+   [
+    1151,
+    911,
+    1281,
+    1025
+   ]
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__m_22_abcd/BuildPlayer-m_22_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_22_ABCD.sharedAssets",
+   "6",
+   [
+    895,
+    911,
+    1025,
+    1025
+   ]
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__m_22_abcd/BuildPlayer-m_22_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_22_ABCD.sharedAssets",
+   "6",
+   [
+    2047,
+    911,
+    2177,
+    1025
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_22_abcd/BuildPlayer-m_22_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_22_ABCD.sharedAssets",
+   "6",
+   [
+    2047,
+    1487,
+    2177,
+    1601
+   ]
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__m_22_abcd/BuildPlayer-m_22_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_22_ABCD.sharedAssets",
+   "82",
+   [
+    895,
+    1679,
+    1025,
+    1793
+   ]
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__m_22_abcd/BuildPlayer-m_22_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_22_ABCD.sharedAssets",
+   "82",
+   [
+    1279,
+    783,
+    1409,
+    897
+   ]
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__m_22_abcd/BuildPlayer-m_22_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_22_ABCD.sharedAssets",
+   "82",
+   [
+    1407,
+    2511,
+    1537,
+    2625
+   ]
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__m_23_abcd/BuildPlayer-m_23_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_23_ABCD.sharedAssets",
+   "54",
+   [
+    1407,
+    2575,
+    1537,
+    2689
+   ]
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__m_23_abcd/BuildPlayer-m_23_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_23_ABCD.sharedAssets",
+   "54",
+   [
+    1663,
+    2191,
+    1793,
+    2305
+   ]
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__m_23_abcd/BuildPlayer-m_23_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_23_ABCD.sharedAssets",
+   "54",
+   [
+    1791,
+    2063,
+    1921,
+    2177
+   ]
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__m_23_abcd/BuildPlayer-m_23_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_23_ABCD.sharedAssets",
+   "70",
+   [
+    1663,
+    2831,
+    1793,
+    2945
+   ]
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__m_23_abcd/BuildPlayer-m_23_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_23_ABCD.sharedAssets",
+   "70",
+   [
+    2175,
+    1935,
+    2305,
+    2049
+   ]
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__m_23_abcd/BuildPlayer-m_23_ABCD.sharedAssets.json.zst",
+   "BuildPlayer-m_23_ABCD.sharedAssets",
+   "70",
+   [
+    2431,
+    1679,
+    2561,
+    1793
+   ]
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__m_24_abcde/BuildPlayer-m_24_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_24_ABCDE.sharedAssets",
+   "9",
+   [
+    1535,
+    1039,
+    1665,
+    1153
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_24_abcde/BuildPlayer-m_24_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_24_ABCDE.sharedAssets",
+   "9",
+   [
+    1535,
+    1295,
+    1665,
+    1409
+   ]
+  ],
+  [
+   "PILONSIDE09_G",
+   "bundle__m_24_abcde/BuildPlayer-m_24_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_24_ABCDE.sharedAssets",
+   "9",
+   [
+    2047,
+    2063,
+    2177,
+    2177
+   ]
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__m_24_abcde/BuildPlayer-m_24_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_24_ABCDE.sharedAssets",
+   "126",
+   [
+    895,
+    1167,
+    1025,
+    1281
+   ]
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__m_24_abcde/BuildPlayer-m_24_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_24_ABCDE.sharedAssets",
+   "126",
+   [
+    1023,
+    2447,
+    1153,
+    2561
+   ]
+  ],
+  [
+   "PILONSIDE09_G",
+   "bundle__m_24_abcde/BuildPlayer-m_24_ABCDE.sharedAssets.json.zst",
+   "BuildPlayer-m_24_ABCDE.sharedAssets",
+   "126",
+   [
+    1663,
+    2255,
+    1793,
+    2369
+   ]
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-7804687124393761322",
+   null
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-5883975325689347042",
+   null
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-4675893714751267843",
+   null
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-3918049860001673063",
+   null
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-2630194424976171625",
+   null
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-1876904893533912427",
+   null
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-1424269892767641342",
+   null
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-400956824364680311",
+   null
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "-299397856323857810",
+   null
+  ],
+  [
+   "PILONSIDE09_G",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "1054935501092225143",
+   null
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "2573012041584809394",
+   null
+  ],
+  [
+   "PILONSIDE08_F",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "2761551973738914136",
+   null
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "2866038062160402234",
+   null
+  ],
+  [
+   "PILONSIDE07_D",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "2947577221142235803",
+   null
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "3194152021761586868",
+   null
+  ],
+  [
+   "PILONSIDE09_G",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "6057514957092217323",
+   null
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "7042486567008997548",
+   null
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__nicecollection/CAB-93a490bedee0f1ee8268cacb25542e62.json.zst",
+   "CAB-93a490bedee0f1ee8268cacb25542e62",
+   "7242590482132298889",
+   null
+  ],
+  [
+   "PILONSIDE06_E",
+   "bundle__result2/BuildPlayer-Result2.sharedAssets.json.zst",
+   "BuildPlayer-Result2.sharedAssets",
+   "1249",
+   null
+  ],
+  [
+   "PILONSIDE03_C",
+   "bundle__result2/BuildPlayer-Result2.sharedAssets.json.zst",
+   "BuildPlayer-Result2.sharedAssets",
+   "1299",
+   null
+  ],
+  [
+   "PILONSIDE01_A",
+   "bundle__result2/BuildPlayer-Result2.sharedAssets.json.zst",
+   "BuildPlayer-Result2.sharedAssets",
+   "1477",
+   null
+  ],
+  [
+   "PILONSIDE04_C",
+   "bundle__result2/BuildPlayer-Result2.sharedAssets.json.zst",
+   "BuildPlayer-Result2.sharedAssets",
+   "1623",
+   null
+  ],
+  [
+   "PILONSIDE02_B",
+   "bundle__result2/BuildPlayer-Result2.sharedAssets.json.zst",
+   "BuildPlayer-Result2.sharedAssets",
+   "1995",
+   null
+  ],
+  [
+   "PILONSIDE05_D",
+   "bundle__result2/BuildPlayer-Result2.sharedAssets.json.zst",
+   "BuildPlayer-Result2.sharedAssets",
+   "2011",
+   null
+  ]
+ ]
+}

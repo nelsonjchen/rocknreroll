@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Proof tool for the release plan's riskiest step: rebuild Recovered.dll
+       from the player's own Assembly-CSharp.dll with no external tools
+       (no ilspycmd, git or .NET SDK at run time). The rebuild code itself is
+       Rebuild/*.cs, so the Godot host can compile the same files in-process
+       (csgame/KatamariReroll.csproj with -p:RecoveredMode=alc). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <LangVersion>13.0</LangVersion>
+    <RootNamespace>KatamariReroll.Rebuild</RootNamespace>
+    <AssemblyName>recovered-rebuild</AssemblyName>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Pinned: the reference decompile came from ilspycmd 8.2.0.7535,
+         whose ICSharpCode.Decompiler.dll is this version. -->
+    <PackageReference Include="ICSharpCode.Decompiler" Version="8.2.0.7535" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.11.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../csgame/Import/RecoveredBuild.cs" Link="RecoveredBuild.cs" />
+    <Compile Include="../../csgame/Platform/FileRetry.cs" Link="FileRetry.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,1158 @@
+step3 known by 0	~1e-6	1 2 3
+step2 known by 0	~1e-6	1 2
+step3 known by 1	~1e-6	1.6 2.8 3
+step2 known by 1	~1e-6	1.6 2.8
+step3 known by 4.9999	~1e-6	3.99994 5.99992 3
+step2 known by 4.9999	~1e-6	3.99994 5.99992
+step3 known by 5	~1e-6	4 6 3
+step2 known by 5	~1e-6	4 6
+step3 known by 5.0001	~1e-6	4 6 3
+step2 known by 5.0001	~1e-6	4 6
+step3 known by 100	~1e-6	4 6 3
+step2 known by 100	~1e-6	4 6
+step3 known by -1	~1e-6	0.39999998 1.2 3
+step2 known by -1	~1e-6	0.39999998 1.2
+step3 known by -7.5	~1e-6	-3.5 -4 3
+step2 known by -7.5	~1e-6	-3.5 -4
+step3 equal points by 0	~1e-6	1 2 3
+step2 equal points by 0	~1e-6	1 2
+step3 equal points by 1	~1e-6	1 2 3
+step2 equal points by 1	~1e-6	1 2
+step3 equal points by -1	~1e-6	1 2 3
+step2 equal points by -1	~1e-6	1 2
+step3 tiny gap by 0	~1e-6	0 0 0
+step2 tiny gap by 0	~1e-6	0 0
+step3 tiny gap by 1E-09	~1e-6	2.6726124E-10 -5.345225E-10 8.017837E-10
+step2 tiny gap by 1E-09	~1e-6	4.472136E-10 -8.944272E-10
+step3 tiny gap by 0.001	~1e-6	1E-07 -2E-07 3E-07
+step2 tiny gap by 0.001	~1e-6	1E-07 -2E-07
+step3 tiny gap by -0.001	~1e-6	-0.00026726126 0.0005345225 -0.00080178375
+step2 tiny gap by -0.001	~1e-6	-0.00044721365 0.0008944273
+step3 a gap whose square is zero	~1e-6	1E-30 0 0
+step2 a gap whose square is zero	~1e-6	1E-30 0
+step3 random 0	~1e-6	0.5988246 -0.27257526 0.29417396
+step2 random 0	~1e-6	0.5988246 -0.27257526
+step3 random 1	~1e-6	-23.761711 8.919159 -22.544006
+step2 random 1	~1e-6	-23.7482 8.900621
+step3 random 2	~1e-6	1075.6763 1074.1417 236.93526
+step2 random 2	~1e-6	1075.7252 1074.1937
+step3 random 3	~1e-6	0.023886561 -0.5650486 -0.37507915
+step2 random 3	~1e-6	0.023886561 -0.5650486
+step3 random 4	~1e-6	-20.935205 27.14366 -0.91008747
+step2 random 4	~1e-6	-20.919739 27.087357
+step3 random 5	~1e-6	-2203.0938 682.7724 -1265.352
+step2 random 5	~1e-6	-2305.6804 656.56757
+step3 random 6	~1e-6	-0.42920533 -0.018244252 0.3547259
+step2 random 6	~1e-6	-0.4292053 -0.018244252
+step3 random 7	~1e-6	-2.8644848 -9.175585 -11.879585
+step2 random 7	~1e-6	-5.8228836 -16.735811
+step3 random 8	~1e-6	-517.27783 -796.6904 -254.55273
+step2 random 8	~1e-6	-595.5691 -784.9005
+step3 random 9	~1e-6	0.5555559 0.48754668 0.64373684
+step2 random 9	~1e-6	0.47350013 0.4804583
+step3 random 10	~1e-6	31.177124 8.23805 -2.5296326
+step2 random 10	~1e-6	38.17933 21.437233
+step3 random 11	~1e-6	1496.3628 539.7041 400.32007
+step2 random 11	~1e-6	1496.3628 539.7041
+step3 random 12	~1e-6	-0.48346004 -0.08826943 0.84502554
+step2 random 12	~1e-6	-0.4823078 -0.08349318
+step3 random 13	~1e-6	-1.2889272 37.320007 11.69279
+step2 random 13	~1e-6	-1.2647147 37.086994
+step3 random 14	~1e-6	652.4407 -239.29248 1969.6567
+step2 random 14	~1e-6	652.4407 -239.29248
+step3 random 15	~1e-6	0.045673966 0.5230956 0.83983016
+step2 random 15	~1e-6	0.045673966 0.5230956
+step3 random 16	~1e-6	12.257097 26.424313 -24.471504
+step2 random 16	~1e-6	12.564491 26.870064
+step3 random 17	~1e-6	-676.9863 -1722.8978 1303.229
+step2 random 17	~1e-6	-642.5339 -1651.4124
+step3 random 18	~1e-6	-0.35580373 -0.18572335 -0.1365853
+step2 random 18	~1e-6	-0.35034287 -0.18286353
+step3 random 19	~1e-6	-25.534721 4.3856735 15.341436
+step2 random 19	~1e-6	-24.420067 8.613266
+step3 random 20	~1e-6	4.062584 -274.19623 835.59216
+step2 random 20	~1e-6	81.44672 -387.95013
+step3 random 21	~1e-6	-0.10314186 -0.6436677 0.32589492
+step2 random 21	~1e-6	-0.14976798 -0.7803669
+step3 random 22	~1e-6	15.962662 21.625055 -40.131203
+step2 random 22	~1e-6	11.497018 21.700245
+step3 random 23	~1e-6	75.76082 -1686.6989 -1346.7642
+step2 random 23	~1e-6	-102.27985 -1495.4645
+step3 random 24	~1e-6	-0.41990274 -0.1596176 0.6352985
+step2 random 24	~1e-6	-0.41990274 -0.1596176
+step3 random 25	~1e-6	34.146584 -39.53256 -27.110083
+step2 random 25	~1e-6	34.146584 -39.53256
+step3 random 26	~1e-6	-1565.8795 -129.53854 -1185.8269
+step2 random 26	~1e-6	-1440.8547 -270.78326
+step3 random 27	~1e-6	0.6786959 -0.7142752 0.5248437
+step2 random 27	~1e-6	0.6786959 -0.7142752
+step3 random 28	~1e-6	-5.4686728 6.9473014 -31.315207
+step2 random 28	~1e-6	-7.5560446 3.6336389
+step3 random 29	~1e-6	-728.1996 -626.3628 -1619.0471
+step2 random 29	~1e-6	-739.2659 -640.2866
+step3 random 30	~1e-6	0.29405978 0.26039937 0.2126435
+step2 random 30	~1e-6	0.46131358 0.0074688196
+step3 random 31	~1e-6	-13.120932 -11.974083 32.24086
+step2 random 31	~1e-6	-13.234662 -12.549873
+step3 random 32	~1e-6	1798.453 -1471.7058 -295.84702
+step2 random 32	~1e-6	1830.4541 -1468.0479
+step3 random 33	~1e-6	0.08489752 -0.20770162 0.11720753
+step2 random 33	~1e-6	0.08489752 -0.20770162
+step3 random 34	~1e-6	-16.09603 -3.1328163 0.8191891
+step2 random 34	~1e-6	-14.758345 -11.860611
+step3 random 35	~1e-6	748.98047 -132.37256 -549.974
+step2 random 35	~1e-6	748.98047 -132.37256
+step3 random 36	~1e-6	0.118835464 -0.1551424 -0.6680531
+step2 random 36	~1e-6	0.10382266 -0.11767441
+step3 random 37	~1e-6	11.458481 18.900139 -37.348194
+step2 random 37	~1e-6	11.458481 18.900139
+step3 random 38	~1e-6	106.67549 -609.03394 -941.7956
+step2 random 38	~1e-6	51.357773 -562.9553
+step3 random 39	~1e-6	0.46955526 0.76942086 0.34793797
+step2 random 39	~1e-6	0.2849198 0.7295985
+step3 random 40	~1e-6	7.0656433 4.649788 -28.881773
+step2 random 40	~1e-6	7.0656433 4.649788
+step3 random 41	~1e-6	316.98022 -1221.1217 -841.6847
+step2 random 41	~1e-6	316.98022 -1221.1217
+step3 random 42	~1e-6	-0.4006192 -0.63387597 0.9166459
+step2 random 42	~1e-6	-0.4006192 -0.63387597
+step3 random 43	~1e-6	2.1234264 10.84881 16.127537
+step2 random 43	~1e-6	2.559969 10.580009
+step3 random 44	~1e-6	-1372.5471 -824.688 756.21204
+step2 random 44	~1e-6	-1659.8273 -557.56335
+step3 random 45	~1e-6	-0.5251584 0.60043657 -0.17330092
+step2 random 45	~1e-6	-0.6437413 0.7883395
+step3 random 46	~1e-6	9.137325 -5.019146 -15.870592
+step2 random 46	~1e-6	7.6647835 -2.4567108
+step3 random 47	~1e-6	195.1958 -1820.1918 1073.8108
+step2 random 47	~1e-6	195.1958 -1820.1918
+step3 random 48	~1e-6	-0.45855656 0.32971537 0.18908101
+step2 random 48	~1e-6	-0.5624982 0.20416737
+step3 random 49	~1e-6	-20.359892 26.087513 0.6427326
+step2 random 49	~1e-6	-20.417648 26.124977
+step3 random 50	~1e-6	830.38184 170.0155 -1436.9452
+step2 random 50	~1e-6	827.444 166.53192
+step3 random 51	~1e-6	0.8121433 -0.16653287 0.56478536
+step2 random 51	~1e-6	0.89547706 0.008496404
+step3 random 52	~1e-6	8.407053 -13.464045 -16.325823
+step2 random 52	~1e-6	4.996353 -16.46728
+step3 random 53	~1e-6	732.1522 -750.82227 -503.93597
+step2 random 53	~1e-6	398.15692 -308.5404
+step3 random 54	~1e-6	-0.7633713 0.6374892 0.2484982
+step2 random 54	~1e-6	-0.7633713 0.6374892
+step3 random 55	~1e-6	39.913673 4.028343 -29.730019
+step2 random 55	~1e-6	39.913673 4.028343
+step3 random 56	~1e-6	1335.5312 391.83865 -919.8349
+step2 random 56	~1e-6	1448.4927 -36.625305
+step3 random 57	~1e-6	-0.8438085 1.1146848 0.111036636
+step2 random 57	~1e-6	-0.84836423 1.1263326
+step3 random 58	~1e-6	-1.8105904 17.978647 25.644289
+step2 random 58	~1e-6	-1.8063966 17.841894
+step3 random 59	~1e-6	-666.3383 -249.41734 651.74115
+step2 random 59	~1e-6	-409.87738 -312.1994
+angle axes 0 0	~1e-6	0 0
+angle axes 0 1	~1e-6	90 90
+angle axes 0 2	~1e-6	90 0
+angle axes 0 3	~1e-6	180 180
+angle axes 0 4	~1e-6	45 45
+angle axes 0 5	~1e-6	135 135
+angle axes 1 0	~1e-6	90 90
+angle axes 1 1	~1e-6	0 0
+angle axes 1 2	~1e-6	90 0
+angle axes 1 3	~1e-6	90 90
+angle axes 1 4	~1e-6	45 45
+angle axes 1 5	~1e-6	135 135
+angle axes 2 0	~1e-6	90 0
+angle axes 2 1	~1e-6	90 0
+angle axes 2 2	~1e-6	0 0
+angle axes 2 3	~1e-6	90 0
+angle axes 2 4	~1e-6	90 0
+angle axes 2 5	~1e-6	90 0
+angle axes 3 0	~1e-6	180 180
+angle axes 3 1	~1e-6	90 90
+angle axes 3 2	~1e-6	90 0
+angle axes 3 3	~1e-6	0 0
+angle axes 3 4	~1e-6	135 135
+angle axes 3 5	~1e-6	45 45
+angle axes 4 0	~1e-6	45 45
+angle axes 4 1	~1e-6	45 45
+angle axes 4 2	~1e-6	90 0
+angle axes 4 3	~1e-6	135 135
+angle axes 4 4	~1e-6	0 0
+angle axes 4 5	~1e-6	180 180
+angle axes 5 0	~1e-6	135 135
+angle axes 5 1	~1e-6	135 135
+angle axes 5 2	~1e-6	90 0
+angle axes 5 3	~1e-6	45 45
+angle axes 5 4	~1e-6	180 180
+angle axes 5 5	~1e-6	0 0
+angle nothing	~1e-6	0 0
+angle nothing twice	~1e-6	0 0
+angle both sides 1E-10	~1e-6	0 0
+angle both sides 3E-08	~1e-6	0 0
+angle both sides 3.1E-08	~1e-6	0 0
+angle both sides 4E-08	~1e-6	90 90
+angle both sides 1E-06	~1e-6	90 90
+angle both sides 0.001	~1e-6	90 90
+angle both sides 1000000	~1e-6	90 90
+angle random 0	~1e-6	94.88971 119.32413
+angle parallel 0	~1e-6	0 0
+angle opposite 0	~1e-6	180 180
+angle random 1	~1e-6	49.013954 57.806427
+angle parallel 1	~1e-6	0 0
+angle opposite 1	~1e-6	180 179.98021
+angle random 2	~1e-6	93.171646 84.73289
+angle parallel 2	~1e-6	0 0
+angle opposite 2	~1e-6	180 180
+angle random 3	~1e-6	62.524685 76.04597
+angle parallel 3	~1e-6	0 0
+angle opposite 3	~1e-6	179.98021 180
+angle random 4	~1e-6	161.51472 154.07217
+angle parallel 4	~1e-6	0 0
+angle opposite 4	~1e-6	179.97203 180
+angle random 5	~1e-6	103.10529 77.455475
+angle parallel 5	~1e-6	0.01978234 0
+angle opposite 5	~1e-6	180 180
+angle random 6	~1e-6	74.79184 27.579014
+angle parallel 6	~1e-6	0 0
+angle opposite 6	~1e-6	179.98021 180
+angle random 7	~1e-6	8.161086 4.6877184
+angle parallel 7	~1e-6	0 0
+angle opposite 7	~1e-6	180 180
+angle random 8	~1e-6	46.483707 25.387842
+angle parallel 8	~1e-6	0 0
+angle opposite 8	~1e-6	179.98021 179.98021
+angle random 9	~1e-6	71.87248 71.941826
+angle parallel 9	~1e-6	0 0
+angle opposite 9	~1e-6	179.98021 180
+angle random 10	~1e-6	65.051 51.742817
+angle parallel 10	~1e-6	0 0
+angle opposite 10	~1e-6	180 180
+angle random 11	~1e-6	46.508698 94.201385
+angle parallel 11	~1e-6	0.01978234 0
+angle opposite 11	~1e-6	180 180
+angle random 12	~1e-6	103.10851 122.09873
+angle parallel 12	~1e-6	0 0
+angle opposite 12	~1e-6	180 180
+angle random 13	~1e-6	73.40025 97.7642
+angle parallel 13	~1e-6	0 0
+angle opposite 13	~1e-6	179.98021 180
+angle random 14	~1e-6	93.36121 109.31891
+angle parallel 14	~1e-6	0 0
+angle opposite 14	~1e-6	180 180
+angle random 15	~1e-6	85.83056 107.23146
+angle parallel 15	~1e-6	0 0
+angle opposite 15	~1e-6	180 180
+angle random 16	~1e-6	94.50252 109.71695
+angle parallel 16	~1e-6	0 0.027976455
+angle opposite 16	~1e-6	180 180
+angle random 17	~1e-6	105.86374 101.0282
+angle parallel 17	~1e-6	0 0
+angle opposite 17	~1e-6	180 180
+angle random 18	~1e-6	94.38841 143.138
+angle parallel 18	~1e-6	0 0
+angle opposite 18	~1e-6	180 180
+angle random 19	~1e-6	115.74003 114.01248
+angle parallel 19	~1e-6	0 0
+angle opposite 19	~1e-6	180 180
+angle random 20	~1e-6	51.027008 59.646336
+angle parallel 20	~1e-6	0 0
+angle opposite 20	~1e-6	180 180
+angle random 21	~1e-6	133.80441 172.82874
+angle parallel 21	~1e-6	0.027976455 0
+angle opposite 21	~1e-6	180 179.98021
+angle random 22	~1e-6	161.5534 160.12682
+angle parallel 22	~1e-6	0.01978234 0
+angle opposite 22	~1e-6	179.98021 180
+angle random 23	~1e-6	99.675606 172.33755
+angle parallel 23	~1e-6	0 0
+angle opposite 23	~1e-6	180 180
+angle random 24	~1e-6	72.7811 10.968568
+angle parallel 24	~1e-6	0 0
+angle opposite 24	~1e-6	180 180
+angle random 25	~1e-6	118.97993 108.09876
+angle parallel 25	~1e-6	0 0
+angle opposite 25	~1e-6	180 180
+angle random 26	~1e-6	90.72988 64.245544
+angle parallel 26	~1e-6	0 0
+angle opposite 26	~1e-6	180 180
+angle random 27	~1e-6	0.7219925 1.9227465
+angle parallel 27	~1e-6	0.027976455 0
+angle opposite 27	~1e-6	180 180
+angle random 28	~1e-6	108.96195 153.88315
+angle parallel 28	~1e-6	0.01978234 0
+angle opposite 28	~1e-6	180 180
+angle random 29	~1e-6	84.855064 128.17407
+angle parallel 29	~1e-6	0.01978234 0.027976455
+angle opposite 29	~1e-6	180 180
+angle random 30	~1e-6	19.548864 10.312823
+angle parallel 30	~1e-6	0.027976455 0.01978234
+angle opposite 30	~1e-6	180 180
+angle random 31	~1e-6	81.176384 126.54096
+angle parallel 31	~1e-6	0 0
+angle opposite 31	~1e-6	180 180
+angle random 32	~1e-6	102.39918 88.70883
+angle parallel 32	~1e-6	0 0
+angle opposite 32	~1e-6	180 180
+angle random 33	~1e-6	76.48339 47.928066
+angle parallel 33	~1e-6	0 0
+angle opposite 33	~1e-6	180 180
+angle random 34	~1e-6	125.77837 123.50888
+angle parallel 34	~1e-6	0 0
+angle opposite 34	~1e-6	180 180
+angle random 35	~1e-6	43.220417 115.49749
+angle parallel 35	~1e-6	0 0
+angle opposite 35	~1e-6	180 180
+angle random 36	~1e-6	54.457096 73.374756
+angle parallel 36	~1e-6	0 0
+angle opposite 36	~1e-6	180 180
+angle random 37	~1e-6	57.32298 67.1139
+angle parallel 37	~1e-6	0 0
+angle opposite 37	~1e-6	179.97203 179.97203
+angle random 38	~1e-6	99.348854 61.140854
+angle parallel 38	~1e-6	0 0
+angle opposite 38	~1e-6	180 180
+angle random 39	~1e-6	142.99689 157.64607
+angle parallel 39	~1e-6	0 0
+angle opposite 39	~1e-6	180 180
+smoothstep -2	~1e-6	0 -3 5 2
+smoothstep -0.001	~1e-6	0 -3 5 2
+smoothstep 0	~1e-6	0 -3 5 2
+smoothstep 0.001	~1e-6	2.9980001E-06 -2.9999669 4.9999704 2
+smoothstep 0.25	~1e-6	0.15625 -1.28125 3.4375 2
+smoothstep 0.5	~1e-6	0.5 2.5 0 2
+smoothstep 0.75	~1e-6	0.84375 6.28125 -3.4375 2
+smoothstep 0.999	~1e-6	0.9999969 7.9999657 -4.9999695 2
+smoothstep 1	~1e-6	1 8 -5 2
+smoothstep 1.001	~1e-6	1 8 -5 2
+smoothstep 7	~1e-6	1 8 -5 2
+turn 0 to 0 by 0	~1e-6	0
+turn 0 to 0 by 3	~1e-6	0
+turn 0 to 0 by 45	~1e-6	0
+turn 0 to 0 by 179.99	~1e-6	0
+turn 0 to 0 by 180	~1e-6	0
+turn 0 to 0 by 400	~1e-6	0
+turn 0 to 0 by -5	~1e-6	-5
+turn 0 to 5 by 0	~1e-6	0
+turn 0 to 5 by 3	~1e-6	3
+turn 0 to 5 by 45	~1e-6	5
+turn 0 to 5 by 179.99	~1e-6	5
+turn 0 to 5 by 180	~1e-6	5
+turn 0 to 5 by 400	~1e-6	5
+turn 0 to 5 by -5	~1e-6	-5
+turn 0 to 90 by 0	~1e-6	0
+turn 0 to 90 by 3	~1e-6	3
+turn 0 to 90 by 45	~1e-6	45
+turn 0 to 90 by 179.99	~1e-6	90
+turn 0 to 90 by 180	~1e-6	90
+turn 0 to 90 by 400	~1e-6	90
+turn 0 to 90 by -5	~1e-6	-5
+turn 0 to 180 by 0	~1e-6	0
+turn 0 to 180 by 3	~1e-6	3
+turn 0 to 180 by 45	~1e-6	45
+turn 0 to 180 by 179.99	~1e-6	179.99
+turn 0 to 180 by 180	~1e-6	180
+turn 0 to 180 by 400	~1e-6	180
+turn 0 to 180 by -5	~1e-6	-5
+turn 0 to 190 by 0	~1e-6	0
+turn 0 to 190 by 3	~1e-6	-3
+turn 0 to 190 by 45	~1e-6	-45
+turn 0 to 190 by 179.99	~1e-6	190
+turn 0 to 190 by 180	~1e-6	190
+turn 0 to 190 by 400	~1e-6	190
+turn 0 to 190 by -5	~1e-6	5
+turn 0 to 350 by 0	~1e-6	0
+turn 0 to 350 by 3	~1e-6	-3
+turn 0 to 350 by 45	~1e-6	350
+turn 0 to 350 by 179.99	~1e-6	350
+turn 0 to 350 by 180	~1e-6	350
+turn 0 to 350 by 400	~1e-6	350
+turn 0 to 350 by -5	~1e-6	5
+turn 0 to 360 by 0	~1e-6	0
+turn 0 to 360 by 3	~1e-6	360
+turn 0 to 360 by 45	~1e-6	360
+turn 0 to 360 by 179.99	~1e-6	360
+turn 0 to 360 by 180	~1e-6	360
+turn 0 to 360 by 400	~1e-6	360
+turn 0 to 360 by -5	~1e-6	-5
+turn 0 to -170 by 0	~1e-6	0
+turn 0 to -170 by 3	~1e-6	-3
+turn 0 to -170 by 45	~1e-6	-45
+turn 0 to -170 by 179.99	~1e-6	-170
+turn 0 to -170 by 180	~1e-6	-170
+turn 0 to -170 by 400	~1e-6	-170
+turn 0 to -170 by -5	~1e-6	5
+turn 0 to 1090 by 0	~1e-6	0
+turn 0 to 1090 by 3	~1e-6	3
+turn 0 to 1090 by 45	~1e-6	1090
+turn 0 to 1090 by 179.99	~1e-6	1090
+turn 0 to 1090 by 180	~1e-6	1090
+turn 0 to 1090 by 400	~1e-6	1090
+turn 0 to 1090 by -5	~1e-6	-5
+turn 10 to 0 by 0	~1e-6	10
+turn 10 to 0 by 3	~1e-6	7
+turn 10 to 0 by 45	~1e-6	0
+turn 10 to 0 by 179.99	~1e-6	0
+turn 10 to 0 by 180	~1e-6	0
+turn 10 to 0 by 400	~1e-6	0
+turn 10 to 0 by -5	~1e-6	15
+turn 10 to 5 by 0	~1e-6	10
+turn 10 to 5 by 3	~1e-6	7
+turn 10 to 5 by 45	~1e-6	5
+turn 10 to 5 by 179.99	~1e-6	5
+turn 10 to 5 by 180	~1e-6	5
+turn 10 to 5 by 400	~1e-6	5
+turn 10 to 5 by -5	~1e-6	15
+turn 10 to 90 by 0	~1e-6	10
+turn 10 to 90 by 3	~1e-6	13
+turn 10 to 90 by 45	~1e-6	55
+turn 10 to 90 by 179.99	~1e-6	90
+turn 10 to 90 by 180	~1e-6	90
+turn 10 to 90 by 400	~1e-6	90
+turn 10 to 90 by -5	~1e-6	5
+turn 10 to 180 by 0	~1e-6	10
+turn 10 to 180 by 3	~1e-6	13
+turn 10 to 180 by 45	~1e-6	55
+turn 10 to 180 by 179.99	~1e-6	180
+turn 10 to 180 by 180	~1e-6	180
+turn 10 to 180 by 400	~1e-6	180
+turn 10 to 180 by -5	~1e-6	5
+turn 10 to 190 by 0	~1e-6	10
+turn 10 to 190 by 3	~1e-6	13
+turn 10 to 190 by 45	~1e-6	55
+turn 10 to 190 by 179.99	~1e-6	189.99
+turn 10 to 190 by 180	~1e-6	190
+turn 10 to 190 by 400	~1e-6	190
+turn 10 to 190 by -5	~1e-6	5
+turn 10 to 350 by 0	~1e-6	10
+turn 10 to 350 by 3	~1e-6	7
+turn 10 to 350 by 45	~1e-6	350
+turn 10 to 350 by 179.99	~1e-6	350
+turn 10 to 350 by 180	~1e-6	350
+turn 10 to 350 by 400	~1e-6	350
+turn 10 to 350 by -5	~1e-6	15
+turn 10 to 360 by 0	~1e-6	10
+turn 10 to 360 by 3	~1e-6	7
+turn 10 to 360 by 45	~1e-6	360
+turn 10 to 360 by 179.99	~1e-6	360
+turn 10 to 360 by 180	~1e-6	360
+turn 10 to 360 by 400	~1e-6	360
+turn 10 to 360 by -5	~1e-6	15
+turn 10 to -170 by 0	~1e-6	10
+turn 10 to -170 by 3	~1e-6	13
+turn 10 to -170 by 45	~1e-6	55
+turn 10 to -170 by 179.99	~1e-6	189.99
+turn 10 to -170 by 180	~1e-6	190
+turn 10 to -170 by 400	~1e-6	-170
+turn 10 to -170 by -5	~1e-6	5
+turn 10 to 1090 by 0	~1e-6	10
+turn 10 to 1090 by 3	~1e-6	1090
+turn 10 to 1090 by 45	~1e-6	1090
+turn 10 to 1090 by 179.99	~1e-6	1090
+turn 10 to 1090 by 180	~1e-6	1090
+turn 10 to 1090 by 400	~1e-6	1090
+turn 10 to 1090 by -5	~1e-6	5
+turn 170 to 0 by 0	~1e-6	170
+turn 170 to 0 by 3	~1e-6	167
+turn 170 to 0 by 45	~1e-6	125
+turn 170 to 0 by 179.99	~1e-6	0
+turn 170 to 0 by 180	~1e-6	0
+turn 170 to 0 by 400	~1e-6	0
+turn 170 to 0 by -5	~1e-6	175
+turn 170 to 5 by 0	~1e-6	170
+turn 170 to 5 by 3	~1e-6	167
+turn 170 to 5 by 45	~1e-6	125
+turn 170 to 5 by 179.99	~1e-6	5
+turn 170 to 5 by 180	~1e-6	5
+turn 170 to 5 by 400	~1e-6	5
+turn 170 to 5 by -5	~1e-6	175
+turn 170 to 90 by 0	~1e-6	170
+turn 170 to 90 by 3	~1e-6	167
+turn 170 to 90 by 45	~1e-6	125
+turn 170 to 90 by 179.99	~1e-6	90
+turn 170 to 90 by 180	~1e-6	90
+turn 170 to 90 by 400	~1e-6	90
+turn 170 to 90 by -5	~1e-6	175
+turn 170 to 180 by 0	~1e-6	170
+turn 170 to 180 by 3	~1e-6	173
+turn 170 to 180 by 45	~1e-6	180
+turn 170 to 180 by 179.99	~1e-6	180
+turn 170 to 180 by 180	~1e-6	180
+turn 170 to 180 by 400	~1e-6	180
+turn 170 to 180 by -5	~1e-6	165
+turn 170 to 190 by 0	~1e-6	170
+turn 170 to 190 by 3	~1e-6	173
+turn 170 to 190 by 45	~1e-6	190
+turn 170 to 190 by 179.99	~1e-6	190
+turn 170 to 190 by 180	~1e-6	190
+turn 170 to 190 by 400	~1e-6	190
+turn 170 to 190 by -5	~1e-6	165
+turn 170 to 350 by 0	~1e-6	170
+turn 170 to 350 by 3	~1e-6	173
+turn 170 to 350 by 45	~1e-6	215
+turn 170 to 350 by 179.99	~1e-6	349.99
+turn 170 to 350 by 180	~1e-6	350
+turn 170 to 350 by 400	~1e-6	350
+turn 170 to 350 by -5	~1e-6	165
+turn 170 to 360 by 0	~1e-6	170
+turn 170 to 360 by 3	~1e-6	167
+turn 170 to 360 by 45	~1e-6	125
+turn 170 to 360 by 179.99	~1e-6	360
+turn 170 to 360 by 180	~1e-6	360
+turn 170 to 360 by 400	~1e-6	360
+turn 170 to 360 by -5	~1e-6	175
+turn 170 to -170 by 0	~1e-6	170
+turn 170 to -170 by 3	~1e-6	173
+turn 170 to -170 by 45	~1e-6	-170
+turn 170 to -170 by 179.99	~1e-6	-170
+turn 170 to -170 by 180	~1e-6	-170
+turn 170 to -170 by 400	~1e-6	-170
+turn 170 to -170 by -5	~1e-6	165
+turn 170 to 1090 by 0	~1e-6	170
+turn 170 to 1090 by 3	~1e-6	167
+turn 170 to 1090 by 45	~1e-6	125
+turn 170 to 1090 by 179.99	~1e-6	1090
+turn 170 to 1090 by 180	~1e-6	1090
+turn 170 to 1090 by 400	~1e-6	1090
+turn 170 to 1090 by -5	~1e-6	175
+turn 180 to 0 by 0	~1e-6	180
+turn 180 to 0 by 3	~1e-6	183
+turn 180 to 0 by 45	~1e-6	225
+turn 180 to 0 by 179.99	~1e-6	359.99
+turn 180 to 0 by 180	~1e-6	360
+turn 180 to 0 by 400	~1e-6	0
+turn 180 to 0 by -5	~1e-6	175
+turn 180 to 5 by 0	~1e-6	180
+turn 180 to 5 by 3	~1e-6	177
+turn 180 to 5 by 45	~1e-6	135
+turn 180 to 5 by 179.99	~1e-6	5
+turn 180 to 5 by 180	~1e-6	5
+turn 180 to 5 by 400	~1e-6	5
+turn 180 to 5 by -5	~1e-6	185
+turn 180 to 90 by 0	~1e-6	180
+turn 180 to 90 by 3	~1e-6	177
+turn 180 to 90 by 45	~1e-6	135
+turn 180 to 90 by 179.99	~1e-6	90
+turn 180 to 90 by 180	~1e-6	90
+turn 180 to 90 by 400	~1e-6	90
+turn 180 to 90 by -5	~1e-6	185
+turn 180 to 180 by 0	~1e-6	180
+turn 180 to 180 by 3	~1e-6	180
+turn 180 to 180 by 45	~1e-6	180
+turn 180 to 180 by 179.99	~1e-6	180
+turn 180 to 180 by 180	~1e-6	180
+turn 180 to 180 by 400	~1e-6	180
+turn 180 to 180 by -5	~1e-6	175
+turn 180 to 190 by 0	~1e-6	180
+turn 180 to 190 by 3	~1e-6	183
+turn 180 to 190 by 45	~1e-6	190
+turn 180 to 190 by 179.99	~1e-6	190
+turn 180 to 190 by 180	~1e-6	190
+turn 180 to 190 by 400	~1e-6	190
+turn 180 to 190 by -5	~1e-6	175
+turn 180 to 350 by 0	~1e-6	180
+turn 180 to 350 by 3	~1e-6	183
+turn 180 to 350 by 45	~1e-6	225
+turn 180 to 350 by 179.99	~1e-6	350
+turn 180 to 350 by 180	~1e-6	350
+turn 180 to 350 by 400	~1e-6	350
+turn 180 to 350 by -5	~1e-6	175
+turn 180 to 360 by 0	~1e-6	180
+turn 180 to 360 by 3	~1e-6	183
+turn 180 to 360 by 45	~1e-6	225
+turn 180 to 360 by 179.99	~1e-6	359.99
+turn 180 to 360 by 180	~1e-6	360
+turn 180 to 360 by 400	~1e-6	360
+turn 180 to 360 by -5	~1e-6	175
+turn 180 to -170 by 0	~1e-6	180
+turn 180 to -170 by 3	~1e-6	183
+turn 180 to -170 by 45	~1e-6	-170
+turn 180 to -170 by 179.99	~1e-6	-170
+turn 180 to -170 by 180	~1e-6	-170
+turn 180 to -170 by 400	~1e-6	-170
+turn 180 to -170 by -5	~1e-6	175
+turn 180 to 1090 by 0	~1e-6	180
+turn 180 to 1090 by 3	~1e-6	177
+turn 180 to 1090 by 45	~1e-6	135
+turn 180 to 1090 by 179.99	~1e-6	1090
+turn 180 to 1090 by 180	~1e-6	1090
+turn 180 to 1090 by 400	~1e-6	1090
+turn 180 to 1090 by -5	~1e-6	185
+turn 350 to 0 by 0	~1e-6	350
+turn 350 to 0 by 3	~1e-6	353
+turn 350 to 0 by 45	~1e-6	0
+turn 350 to 0 by 179.99	~1e-6	0
+turn 350 to 0 by 180	~1e-6	0
+turn 350 to 0 by 400	~1e-6	0
+turn 350 to 0 by -5	~1e-6	345
+turn 350 to 5 by 0	~1e-6	350
+turn 350 to 5 by 3	~1e-6	353
+turn 350 to 5 by 45	~1e-6	5
+turn 350 to 5 by 179.99	~1e-6	5
+turn 350 to 5 by 180	~1e-6	5
+turn 350 to 5 by 400	~1e-6	5
+turn 350 to 5 by -5	~1e-6	345
+turn 350 to 90 by 0	~1e-6	350
+turn 350 to 90 by 3	~1e-6	353
+turn 350 to 90 by 45	~1e-6	395
+turn 350 to 90 by 179.99	~1e-6	90
+turn 350 to 90 by 180	~1e-6	90
+turn 350 to 90 by 400	~1e-6	90
+turn 350 to 90 by -5	~1e-6	345
+turn 350 to 180 by 0	~1e-6	350
+turn 350 to 180 by 3	~1e-6	347
+turn 350 to 180 by 45	~1e-6	305
+turn 350 to 180 by 179.99	~1e-6	180
+turn 350 to 180 by 180	~1e-6	180
+turn 350 to 180 by 400	~1e-6	180
+turn 350 to 180 by -5	~1e-6	355
+turn 350 to 190 by 0	~1e-6	350
+turn 350 to 190 by 3	~1e-6	347
+turn 350 to 190 by 45	~1e-6	305
+turn 350 to 190 by 179.99	~1e-6	190
+turn 350 to 190 by 180	~1e-6	190
+turn 350 to 190 by 400	~1e-6	190
+turn 350 to 190 by -5	~1e-6	355
+turn 350 to 350 by 0	~1e-6	350
+turn 350 to 350 by 3	~1e-6	350
+turn 350 to 350 by 45	~1e-6	350
+turn 350 to 350 by 179.99	~1e-6	350
+turn 350 to 350 by 180	~1e-6	350
+turn 350 to 350 by 400	~1e-6	350
+turn 350 to 350 by -5	~1e-6	345
+turn 350 to 360 by 0	~1e-6	350
+turn 350 to 360 by 3	~1e-6	353
+turn 350 to 360 by 45	~1e-6	360
+turn 350 to 360 by 179.99	~1e-6	360
+turn 350 to 360 by 180	~1e-6	360
+turn 350 to 360 by 400	~1e-6	360
+turn 350 to 360 by -5	~1e-6	345
+turn 350 to -170 by 0	~1e-6	350
+turn 350 to -170 by 3	~1e-6	347
+turn 350 to -170 by 45	~1e-6	305
+turn 350 to -170 by 179.99	~1e-6	-170
+turn 350 to -170 by 180	~1e-6	-170
+turn 350 to -170 by 400	~1e-6	-170
+turn 350 to -170 by -5	~1e-6	355
+turn 350 to 1090 by 0	~1e-6	350
+turn 350 to 1090 by 3	~1e-6	353
+turn 350 to 1090 by 45	~1e-6	1090
+turn 350 to 1090 by 179.99	~1e-6	1090
+turn 350 to 1090 by 180	~1e-6	1090
+turn 350 to 1090 by 400	~1e-6	1090
+turn 350 to 1090 by -5	~1e-6	345
+turn 359.5 to 0 by 0	~1e-6	359.5
+turn 359.5 to 0 by 3	~1e-6	0
+turn 359.5 to 0 by 45	~1e-6	0
+turn 359.5 to 0 by 179.99	~1e-6	0
+turn 359.5 to 0 by 180	~1e-6	0
+turn 359.5 to 0 by 400	~1e-6	0
+turn 359.5 to 0 by -5	~1e-6	354.5
+turn 359.5 to 5 by 0	~1e-6	359.5
+turn 359.5 to 5 by 3	~1e-6	362.5
+turn 359.5 to 5 by 45	~1e-6	5
+turn 359.5 to 5 by 179.99	~1e-6	5
+turn 359.5 to 5 by 180	~1e-6	5
+turn 359.5 to 5 by 400	~1e-6	5
+turn 359.5 to 5 by -5	~1e-6	354.5
+turn 359.5 to 90 by 0	~1e-6	359.5
+turn 359.5 to 90 by 3	~1e-6	362.5
+turn 359.5 to 90 by 45	~1e-6	404.5
+turn 359.5 to 90 by 179.99	~1e-6	90
+turn 359.5 to 90 by 180	~1e-6	90
+turn 359.5 to 90 by 400	~1e-6	90
+turn 359.5 to 90 by -5	~1e-6	354.5
+turn 359.5 to 180 by 0	~1e-6	359.5
+turn 359.5 to 180 by 3	~1e-6	356.5
+turn 359.5 to 180 by 45	~1e-6	314.5
+turn 359.5 to 180 by 179.99	~1e-6	180
+turn 359.5 to 180 by 180	~1e-6	180
+turn 359.5 to 180 by 400	~1e-6	180
+turn 359.5 to 180 by -5	~1e-6	364.5
+turn 359.5 to 190 by 0	~1e-6	359.5
+turn 359.5 to 190 by 3	~1e-6	356.5
+turn 359.5 to 190 by 45	~1e-6	314.5
+turn 359.5 to 190 by 179.99	~1e-6	190
+turn 359.5 to 190 by 180	~1e-6	190
+turn 359.5 to 190 by 400	~1e-6	190
+turn 359.5 to 190 by -5	~1e-6	364.5
+turn 359.5 to 350 by 0	~1e-6	359.5
+turn 359.5 to 350 by 3	~1e-6	356.5
+turn 359.5 to 350 by 45	~1e-6	350
+turn 359.5 to 350 by 179.99	~1e-6	350
+turn 359.5 to 350 by 180	~1e-6	350
+turn 359.5 to 350 by 400	~1e-6	350
+turn 359.5 to 350 by -5	~1e-6	364.5
+turn 359.5 to 360 by 0	~1e-6	359.5
+turn 359.5 to 360 by 3	~1e-6	360
+turn 359.5 to 360 by 45	~1e-6	360
+turn 359.5 to 360 by 179.99	~1e-6	360
+turn 359.5 to 360 by 180	~1e-6	360
+turn 359.5 to 360 by 400	~1e-6	360
+turn 359.5 to 360 by -5	~1e-6	354.5
+turn 359.5 to -170 by 0	~1e-6	359.5
+turn 359.5 to -170 by 3	~1e-6	356.5
+turn 359.5 to -170 by 45	~1e-6	314.5
+turn 359.5 to -170 by 179.99	~1e-6	-170
+turn 359.5 to -170 by 180	~1e-6	-170
+turn 359.5 to -170 by 400	~1e-6	-170
+turn 359.5 to -170 by -5	~1e-6	364.5
+turn 359.5 to 1090 by 0	~1e-6	359.5
+turn 359.5 to 1090 by 3	~1e-6	362.5
+turn 359.5 to 1090 by 45	~1e-6	1090
+turn 359.5 to 1090 by 179.99	~1e-6	1090
+turn 359.5 to 1090 by 180	~1e-6	1090
+turn 359.5 to 1090 by 400	~1e-6	1090
+turn 359.5 to 1090 by -5	~1e-6	354.5
+turn 725 to 0 by 0	~1e-6	725
+turn 725 to 0 by 3	~1e-6	722
+turn 725 to 0 by 45	~1e-6	0
+turn 725 to 0 by 179.99	~1e-6	0
+turn 725 to 0 by 180	~1e-6	0
+turn 725 to 0 by 400	~1e-6	0
+turn 725 to 0 by -5	~1e-6	730
+turn 725 to 5 by 0	~1e-6	725
+turn 725 to 5 by 3	~1e-6	5
+turn 725 to 5 by 45	~1e-6	5
+turn 725 to 5 by 179.99	~1e-6	5
+turn 725 to 5 by 180	~1e-6	5
+turn 725 to 5 by 400	~1e-6	5
+turn 725 to 5 by -5	~1e-6	720
+turn 725 to 90 by 0	~1e-6	725
+turn 725 to 90 by 3	~1e-6	728
+turn 725 to 90 by 45	~1e-6	770
+turn 725 to 90 by 179.99	~1e-6	90
+turn 725 to 90 by 180	~1e-6	90
+turn 725 to 90 by 400	~1e-6	90
+turn 725 to 90 by -5	~1e-6	720
+turn 725 to 180 by 0	~1e-6	725
+turn 725 to 180 by 3	~1e-6	728
+turn 725 to 180 by 45	~1e-6	770
+turn 725 to 180 by 179.99	~1e-6	180
+turn 725 to 180 by 180	~1e-6	180
+turn 725 to 180 by 400	~1e-6	180
+turn 725 to 180 by -5	~1e-6	720
+turn 725 to 190 by 0	~1e-6	725
+turn 725 to 190 by 3	~1e-6	722
+turn 725 to 190 by 45	~1e-6	680
+turn 725 to 190 by 179.99	~1e-6	190
+turn 725 to 190 by 180	~1e-6	190
+turn 725 to 190 by 400	~1e-6	190
+turn 725 to 190 by -5	~1e-6	730
+turn 725 to 350 by 0	~1e-6	725
+turn 725 to 350 by 3	~1e-6	722
+turn 725 to 350 by 45	~1e-6	350
+turn 725 to 350 by 179.99	~1e-6	350
+turn 725 to 350 by 180	~1e-6	350
+turn 725 to 350 by 400	~1e-6	350
+turn 725 to 350 by -5	~1e-6	730
+turn 725 to 360 by 0	~1e-6	725
+turn 725 to 360 by 3	~1e-6	722
+turn 725 to 360 by 45	~1e-6	360
+turn 725 to 360 by 179.99	~1e-6	360
+turn 725 to 360 by 180	~1e-6	360
+turn 725 to 360 by 400	~1e-6	360
+turn 725 to 360 by -5	~1e-6	730
+turn 725 to -170 by 0	~1e-6	725
+turn 725 to -170 by 3	~1e-6	722
+turn 725 to -170 by 45	~1e-6	680
+turn 725 to -170 by 179.99	~1e-6	-170
+turn 725 to -170 by 180	~1e-6	-170
+turn 725 to -170 by 400	~1e-6	-170
+turn 725 to -170 by -5	~1e-6	730
+turn 725 to 1090 by 0	~1e-6	725
+turn 725 to 1090 by 3	~1e-6	728
+turn 725 to 1090 by 45	~1e-6	1090
+turn 725 to 1090 by 179.99	~1e-6	1090
+turn 725 to 1090 by 180	~1e-6	1090
+turn 725 to 1090 by 400	~1e-6	1090
+turn 725 to 1090 by -5	~1e-6	720
+turn -10 to 0 by 0	~1e-6	-10
+turn -10 to 0 by 3	~1e-6	-7
+turn -10 to 0 by 45	~1e-6	0
+turn -10 to 0 by 179.99	~1e-6	0
+turn -10 to 0 by 180	~1e-6	0
+turn -10 to 0 by 400	~1e-6	0
+turn -10 to 0 by -5	~1e-6	-15
+turn -10 to 5 by 0	~1e-6	-10
+turn -10 to 5 by 3	~1e-6	-7
+turn -10 to 5 by 45	~1e-6	5
+turn -10 to 5 by 179.99	~1e-6	5
+turn -10 to 5 by 180	~1e-6	5
+turn -10 to 5 by 400	~1e-6	5
+turn -10 to 5 by -5	~1e-6	-15
+turn -10 to 90 by 0	~1e-6	-10
+turn -10 to 90 by 3	~1e-6	-7
+turn -10 to 90 by 45	~1e-6	35
+turn -10 to 90 by 179.99	~1e-6	90
+turn -10 to 90 by 180	~1e-6	90
+turn -10 to 90 by 400	~1e-6	90
+turn -10 to 90 by -5	~1e-6	-15
+turn -10 to 180 by 0	~1e-6	-10
+turn -10 to 180 by 3	~1e-6	-13
+turn -10 to 180 by 45	~1e-6	-55
+turn -10 to 180 by 179.99	~1e-6	180
+turn -10 to 180 by 180	~1e-6	180
+turn -10 to 180 by 400	~1e-6	180
+turn -10 to 180 by -5	~1e-6	-5
+turn -10 to 190 by 0	~1e-6	-10
+turn -10 to 190 by 3	~1e-6	-13
+turn -10 to 190 by 45	~1e-6	-55
+turn -10 to 190 by 179.99	~1e-6	190
+turn -10 to 190 by 180	~1e-6	190
+turn -10 to 190 by 400	~1e-6	190
+turn -10 to 190 by -5	~1e-6	-5
+turn -10 to 350 by 0	~1e-6	-10
+turn -10 to 350 by 3	~1e-6	350
+turn -10 to 350 by 45	~1e-6	350
+turn -10 to 350 by 179.99	~1e-6	350
+turn -10 to 350 by 180	~1e-6	350
+turn -10 to 350 by 400	~1e-6	350
+turn -10 to 350 by -5	~1e-6	-15
+turn -10 to 360 by 0	~1e-6	-10
+turn -10 to 360 by 3	~1e-6	-7
+turn -10 to 360 by 45	~1e-6	360
+turn -10 to 360 by 179.99	~1e-6	360
+turn -10 to 360 by 180	~1e-6	360
+turn -10 to 360 by 400	~1e-6	360
+turn -10 to 360 by -5	~1e-6	-15
+turn -10 to -170 by 0	~1e-6	-10
+turn -10 to -170 by 3	~1e-6	-13
+turn -10 to -170 by 45	~1e-6	-55
+turn -10 to -170 by 179.99	~1e-6	-170
+turn -10 to -170 by 180	~1e-6	-170
+turn -10 to -170 by 400	~1e-6	-170
+turn -10 to -170 by -5	~1e-6	-5
+turn -10 to 1090 by 0	~1e-6	-10
+turn -10 to 1090 by 3	~1e-6	-7
+turn -10 to 1090 by 45	~1e-6	1090
+turn -10 to 1090 by 179.99	~1e-6	1090
+turn -10 to 1090 by 180	~1e-6	1090
+turn -10 to 1090 by 400	~1e-6	1090
+turn -10 to 1090 by -5	~1e-6	-15
+turn -190 to 0 by 0	~1e-6	-190
+turn -190 to 0 by 3	~1e-6	-193
+turn -190 to 0 by 45	~1e-6	-235
+turn -190 to 0 by 179.99	~1e-6	0
+turn -190 to 0 by 180	~1e-6	0
+turn -190 to 0 by 400	~1e-6	0
+turn -190 to 0 by -5	~1e-6	-185
+turn -190 to 5 by 0	~1e-6	-190
+turn -190 to 5 by 3	~1e-6	-193
+turn -190 to 5 by 45	~1e-6	-235
+turn -190 to 5 by 179.99	~1e-6	5
+turn -190 to 5 by 180	~1e-6	5
+turn -190 to 5 by 400	~1e-6	5
+turn -190 to 5 by -5	~1e-6	-185
+turn -190 to 90 by 0	~1e-6	-190
+turn -190 to 90 by 3	~1e-6	-193
+turn -190 to 90 by 45	~1e-6	-235
+turn -190 to 90 by 179.99	~1e-6	90
+turn -190 to 90 by 180	~1e-6	90
+turn -190 to 90 by 400	~1e-6	90
+turn -190 to 90 by -5	~1e-6	-185
+turn -190 to 180 by 0	~1e-6	-190
+turn -190 to 180 by 3	~1e-6	-187
+turn -190 to 180 by 45	~1e-6	180
+turn -190 to 180 by 179.99	~1e-6	180
+turn -190 to 180 by 180	~1e-6	180
+turn -190 to 180 by 400	~1e-6	180
+turn -190 to 180 by -5	~1e-6	-195
+turn -190 to 190 by 0	~1e-6	-190
+turn -190 to 190 by 3	~1e-6	-187
+turn -190 to 190 by 45	~1e-6	190
+turn -190 to 190 by 179.99	~1e-6	190
+turn -190 to 190 by 180	~1e-6	190
+turn -190 to 190 by 400	~1e-6	190
+turn -190 to 190 by -5	~1e-6	-195
+turn -190 to 350 by 0	~1e-6	-190
+turn -190 to 350 by 3	~1e-6	-187
+turn -190 to 350 by 45	~1e-6	-145
+turn -190 to 350 by 179.99	~1e-6	-10.0099945
+turn -190 to 350 by 180	~1e-6	-10
+turn -190 to 350 by 400	~1e-6	350
+turn -190 to 350 by -5	~1e-6	-195
+turn -190 to 360 by 0	~1e-6	-190
+turn -190 to 360 by 3	~1e-6	-193
+turn -190 to 360 by 45	~1e-6	-235
+turn -190 to 360 by 179.99	~1e-6	360
+turn -190 to 360 by 180	~1e-6	360
+turn -190 to 360 by 400	~1e-6	360
+turn -190 to 360 by -5	~1e-6	-185
+turn -190 to -170 by 0	~1e-6	-190
+turn -190 to -170 by 3	~1e-6	-187
+turn -190 to -170 by 45	~1e-6	-170
+turn -190 to -170 by 179.99	~1e-6	-170
+turn -190 to -170 by 180	~1e-6	-170
+turn -190 to -170 by 400	~1e-6	-170
+turn -190 to -170 by -5	~1e-6	-195
+turn -190 to 1090 by 0	~1e-6	-190
+turn -190 to 1090 by 3	~1e-6	-193
+turn -190 to 1090 by 45	~1e-6	-235
+turn -190 to 1090 by 179.99	~1e-6	1090
+turn -190 to 1090 by 180	~1e-6	1090
+turn -190 to 1090 by 400	~1e-6	1090
+turn -190 to 1090 by -5	~1e-6	-185
+ray from above hits	=	True
+ray from above at	~1e-6	8
+ray away hits	=	False
+ray away at	~1e-6	-8
+ray from below hits	=	True
+ray from below at	~1e-6	16.970564
+ray along hits	=	False
+ray along at	~1e-6	0
+ray on it, along hits	=	False
+ray on it, along at	~1e-6	0
+ray on it, down hits	=	False
+ray on it, down at	~1e-6	0
+ray nearly along, 0.001 hits	=	True
+ray nearly along, 0.001 at	~1e-6	1000.0004
+ray nearly along, 1E-05 hits	=	True
+ray nearly along, 1E-05 at	~1e-6	100000
+ray nearly along, 1E-06 hits	=	True
+ray nearly along, 1E-06 at	~1e-6	1000000
+ray nearly along, 1E-07 hits	=	True
+ray nearly along, 1E-07 at	~1e-6	10000000
+ray nearly along, 1E-20 hits	=	True
+ray nearly along, 1E-20 at	~1e-6	1E+20
+ray nearly along, 1E-37 hits	=	True
+ray nearly along, 1E-37 at	~1e-6	1E+37
+ray nearly along, 1E-38 hits	=	True
+ray nearly along, 1E-38 at	~1e-6	1.0000001E+38
+ray nearly along, 1E-44 hits	=	False
+ray nearly along, 1E-44 at	~1e-6	0
+ray nearly along, -1E-05 hits	=	False
+ray nearly along, -1E-05 at	~1e-6	-100000
+ray nearly along, -1E-20 hits	=	False
+ray nearly along, -1E-20 at	~1e-6	-1E+20
+ray nearly along, -1E-44 hits	=	False
+ray nearly along, -1E-44 at	~1e-6	0
+ray random 0 hits	=	False
+ray random 0 at	~1e-6	-48.109573
+ray random 1 hits	=	False
+ray random 1 at	~1e-6	-51.81589
+ray random 2 hits	=	True
+ray random 2 at	~1e-6	121.12063
+ray random 3 hits	=	True
+ray random 3 at	~1e-6	347.82065
+ray random 4 hits	=	False
+ray random 4 at	~1e-6	-142.71906
+ray random 5 hits	=	False
+ray random 5 at	~1e-6	-235.5748
+ray random 6 hits	=	True
+ray random 6 at	~1e-6	24.489248
+ray random 7 hits	=	True
+ray random 7 at	~1e-6	10.372184
+ray random 8 hits	=	True
+ray random 8 at	~1e-6	41.212822
+ray random 9 hits	=	False
+ray random 9 at	~1e-6	-19.157553
+ray random 10 hits	=	True
+ray random 10 at	~1e-6	87.739685
+ray random 11 hits	=	False
+ray random 11 at	~1e-6	-4.1023974
+ray random 12 hits	=	True
+ray random 12 at	~1e-6	16.073994
+ray random 13 hits	=	False
+ray random 13 at	~1e-6	-706.061
+ray random 14 hits	=	True
+ray random 14 at	~1e-6	69.98799
+ray random 15 hits	=	True
+ray random 15 at	~1e-6	132.80957
+ray random 16 hits	=	True
+ray random 16 at	~1e-6	88.47205
+ray random 17 hits	=	False
+ray random 17 at	~1e-6	-121.789276
+ray random 18 hits	=	True
+ray random 18 at	~1e-6	236.32208
+ray random 19 hits	=	False
+ray random 19 at	~1e-6	-55.4616
+ray random 20 hits	=	True
+ray random 20 at	~1e-6	174.68805
+ray random 21 hits	=	True
+ray random 21 at	~1e-6	21.440279
+ray random 22 hits	=	True
+ray random 22 at	~1e-6	956.5935
+ray random 23 hits	=	False
+ray random 23 at	~1e-6	-52.873207
+ray random 24 hits	=	True
+ray random 24 at	~1e-6	593.15753
+ray random 25 hits	=	False
+ray random 25 at	~1e-6	-34.50549
+ray random 26 hits	=	True
+ray random 26 at	~1e-6	98.67054
+ray random 27 hits	=	True
+ray random 27 at	~1e-6	105.61851
+ray random 28 hits	=	False
+ray random 28 at	~1e-6	-105.032455
+ray random 29 hits	=	True
+ray random 29 at	~1e-6	84.32881
+ray random 30 hits	=	True
+ray random 30 at	~1e-6	190.52888
+ray random 31 hits	=	False
+ray random 31 at	~1e-6	-57.335155
+ray random 32 hits	=	False
+ray random 32 at	~1e-6	-370.48486
+ray random 33 hits	=	False
+ray random 33 at	~1e-6	-158.5904
+ray random 34 hits	=	False
+ray random 34 at	~1e-6	-35.639244
+ray random 35 hits	=	True
+ray random 35 at	~1e-6	171.78497
+ray random 36 hits	=	True
+ray random 36 at	~1e-6	129.66988
+ray random 37 hits	=	True
+ray random 37 at	~1e-6	85.25832
+ray random 38 hits	=	True
+ray random 38 at	~1e-6	3335.158
+ray random 39 hits	=	True
+ray random 39 at	~1e-6	72.07923
+ray random 40 hits	=	True
+ray random 40 at	~1e-6	57.3396
+ray random 41 hits	=	True
+ray random 41 at	~1e-6	11.142249
+ray random 42 hits	=	True
+ray random 42 at	~1e-6	16.694944
+ray random 43 hits	=	False
+ray random 43 at	~1e-6	-136.51721
+ray random 44 hits	=	True
+ray random 44 at	~1e-6	580.0291
+ray random 45 hits	=	True
+ray random 45 at	~1e-6	36.525173
+ray random 46 hits	=	True
+ray random 46 at	~1e-6	73.44143
+ray random 47 hits	=	True
+ray random 47 at	~1e-6	217.03537
+ray random 48 hits	=	False
+ray random 48 at	~1e-6	-23.055454
+ray random 49 hits	=	True
+ray random 49 at	~1e-6	267.96555
+ray random 50 hits	=	False
+ray random 50 at	~1e-6	-6.1244745
+ray random 51 hits	=	True
+ray random 51 at	~1e-6	49.028324
+ray random 52 hits	=	False
+ray random 52 at	~1e-6	-1142.9232
+ray random 53 hits	=	False
+ray random 53 at	~1e-6	-157.31068
+ray random 54 hits	=	False
+ray random 54 at	~1e-6	-34.228794
+ray random 55 hits	=	True
+ray random 55 at	~1e-6	25.48964
+ray random 56 hits	=	True
+ray random 56 at	~1e-6	10.077068
+ray random 57 hits	=	True
+ray random 57 at	~1e-6	8.411502
+ray random 58 hits	=	False
+ray random 58 at	~1e-6	-207.68138
+ray random 59 hits	=	True
+ray random 59 at	~1e-6	220.58632
+inverse identity	~1e-4	1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1
+inverse rigid 0	~1e-4	0.86791813 0.45700014 -0.19459924 0 -0.117643744 0.56976247 0.8133453 0 0.4825743 -0.6830238 0.54827034 0 -2.3279397 -5.0661206 -0.27466306 1
+inverse rigid 1	~1e-4	-0.91094947 -0.38594887 -0.14565249 0 0.14017282 0.04247028 -0.9892158 0 0.38797262 -0.92154205 0.015411207 0 641.4059 -502.98483 -805.121 1
+inverse rigid 2	~1e-4	0.06489081 -0.9944843 0.08240044 0 -0.07561054 -0.087237045 -0.99331385 0 0.99502367 0.05822648 -0.08085428 0 -3.5981057 0.99393016 5.1518674 1
+inverse rigid 3	~1e-4	-0.31055233 0.81224066 0.493784 0 0.035881396 -0.50908136 0.8599704 0 0.94987905 0.28478336 0.1289519 0 -257.0893 597.0501 40.18868 1
+inverse rigid 4	~1e-4	-0.46236694 0.67684597 0.5727971 0 -0.88381684 -0.40375185 -0.23633118 0 0.0713081 -0.6155194 0.7848893 0 0.08525182 -2.6884844 1.7652057 1.0000001
+inverse rigid 5	~1e-4	-0.6514366 0.7285227 0.21186101 0 -0.12822527 0.16950701 -0.9771519 0 -0.7477892 -0.6637184 -0.01700806 0 289.73544 467.43512 171.37482 1.0000001
+inverse rigid 6	~1e-4	0.73350966 0.38063195 0.56310135 0 0.48461255 0.28801405 -0.8259533 0 -0.4765653 0.8787306 0.026802102 0 -3.8180032 0.6765555 -2.309704 1
+inverse rigid 7	~1e-4	-0.31569225 0.9481803 0.035950057 0 -0.11982961 -0.07742361 0.9897709 0 0.9412647 0.30815518 0.13806221 0 -855.55994 446.32794 36.96871 1.0000001
+inverse rigid 8	~1e-4	-0.109719716 -0.9917906 -0.06567485 0 0.21994473 0.04021002 -0.97468334 0 0.9693225 -0.12138674 0.2137272 0 4.2593484 -0.79424316 -0.46262473 1
+inverse rigid 9	~1e-4	0.11820535 0.9574521 0.2632742 0 -0.008325564 -0.2641682 0.96444094 0 0.99295443 -0.116194084 -0.023254953 0 755.0482 -103.82918 -195.46031 1
+inverse rigid 10	~1e-4	0.047085967 0.77773887 0.6268217 0 0.8536536 0.29452932 -0.42956728 0 -0.5187085 0.55531526 -0.65005136 0 2.9859135 3.3585577 -0.7577799 1.0000001
+inverse rigid 11	~1e-4	0.60767734 0.43318155 -0.6656442 0 -0.59414405 0.804132 -0.019098433 0 0.5269927 0.4070942 0.7460249 0 197.30154 -525.7283 -408.53903 1
+inverse rigid 12	~1e-4	0.67737997 -0.25590083 0.6896892 0 0.6969827 -0.076642334 -0.71298045 0 0.23531178 0.96366 0.12644248 0 -0.08963012 -4.344699 0.66726685 1.0000001
+inverse rigid 13	~1e-4	0.1799791 -0.8840562 -0.43133748 0 -0.9697806 -0.08604011 -0.22830363 0 0.16472092 0.45939264 -0.87282604 0 -96.10615 -543.15485 -509.9075 1
+inverse rigid 14	~1e-4	-0.38873413 -0.2133991 -0.8962962 0 0.7847988 0.43294144 -0.4434555 0 0.48267674 -0.87579834 -0.0008237214 0 -3.0020728 -0.3144748 -3.1481485 1
+inverse rigid 15	~1e-4	0.99658704 -0.07146805 -0.04131336 0 0.044413358 0.04234431 0.99811554 0 -0.069583975 -0.99654377 0.045373943 0 -559.76715 412.54636 -158.13072 1.0000001
+inverse rigid 16	~1e-4	-0.78566587 -0.44202933 0.43282747 0 -0.47585756 -0.015290787 -0.8793897 0 0.39533424 -0.89687043 -0.19832957 0 -1.7756892 -5.0831823 -2.5354435 1.0000001
+inverse rigid 17	~1e-4	0.6918901 0.7073078 0.14492683 0 0.15573181 -0.34220314 0.92663085 0 0.70500755 -0.618557 -0.3469173 0 -499.44257 -586.8136 -70.53843 1
+inverse rigid 18	~1e-4	0.06625794 -0.94898474 0.3082823 0 0.1938333 -0.290834 -0.9369335 0 0.97879446 0.12183465 0.16467471 0 1.0698436 -1.1907042 2.3046243 1.0000001
+inverse rigid 19	~1e-4	-0.7228098 0.59534645 -0.3508683 0 -0.40481538 0.046712235 0.91320443 0 0.5600629 0.8021101 0.20724139 0 771.21466 531.132 -149.62881 0.99999994
+inverse scaled 0	~1e-4	-0.34056655 -0.4954157 -0.82443404 0 0.6941514 -0.33982542 -0.37184864 0 0.053342316 1.2591916 -0.42471775 0 -12.493394 5.7632666 12.615455 0.99999994
+inverse scaled 1	~1e-4	0.90343267 0.015365074 0.02421032 0 -0.06392495 -0.0750497 0.25811088 0 0.07267802 -0.25700834 -0.07392423 0 14.245597 -6.3727913 -3.7263203 0.99999994
+inverse scaled 2	~1e-4	0.29159382 2.4888709 0.14994107 0 -0.10948538 -1.1507536 0.3483275 0 0.41474372 -2.0536294 -0.01346649 0 6.3419867 -50.48795 -11.043959 1
+inverse scaled 3	~1e-4	-0.19837072 -1.1901193 0.055022337 0 -0.3594129 0.68583614 0.08920963 0 0.32262012 0.032278243 0.13321522 0 -1.8314593 -20.633167 -1.3571544 0.9999999
+inverse scaled 4	~1e-4	-0.30467427 -2.3481805 0.0041579106 0 0.16253921 -0.63103455 2.3843577 0 -0.3953834 1.5500454 0.97698814 0 -4.8398037 61.154827 -40.53772 1
+inverse scaled 5	~1e-4	-0.18246052 0.31410372 0.03744621 0 0.17661229 0.17480473 -0.13253443 0 -0.2647583 -0.09986032 -0.11421612 0 0.63404477 3.3481374 2.7153602 1
+inverse scaled 6	~1e-4	-0.034626942 -0.04010518 0.35309803 0 0.15360071 0.098373875 0.099285305 0 0.10655195 -0.1548448 -0.028376667 0 0.7101671 1.5141748 -1.2798756 0.99999994
+inverse scaled 7	~1e-4	-0.26824307 -0.116127804 0.047331333 0 -0.087913916 0.086071745 -0.20491736 0 0.073635116 -0.32027626 -0.0722316 0 0.5980713 0.19413961 2.7119641 0.99999994
+inverse scaled 8	~1e-4	-0.14827852 -0.1404674 -0.1102376 0 0.13150732 0.0054264246 -0.3441018 0 0.21383907 -0.1007389 0.1351766 0 -7.407377 0.837124 -3.140465 0.9999999
+inverse scaled 9	~1e-4	-0.1727819 0.085133195 0.19178917 0 0.28145584 0.15438099 0.029165536 0 0.18546532 -0.15497218 0.1344127 0 6.3899655 -3.1661947 0.21277821 1.0000001
+inverse scaled 10	~1e-4	-0.13801795 -0.049645726 0.28609374 0 0.080519825 0.100843094 0.3553187 0 -0.086768284 0.17255001 -0.12534393 0 -3.964621 2.3594103 -6.619864 0.99999994
+inverse scaled 11	~1e-4	-0.14047907 -0.7787115 -0.11714832 0 0.011142118 -0.7115679 0.14561717 0 -0.38475272 0.26371303 0.04698962 0 4.137762 1.7029464 -2.0876677 1
+inverse scaled 12	~1e-4	0.05207337 -0.7635787 0.104700774 0 0.10403579 -0.12687068 -0.3113013 0 -0.18778494 -0.28203124 -0.1434319 0 -0.16157484 -19.677334 8.085072 0.99999994
+inverse scaled 13	~1e-4	0.09315709 0.19707625 0.20818128 0 0.21662465 0.2289862 -0.09668004 0 -0.0746715 0.9101618 -0.020753693 0 -4.42134 -5.599769 6.175147 0.99999994
+inverse scaled 14	~1e-4	0.0819185 -1.2235107 -0.06233579 0 0.022827407 0.27842316 -0.48132032 0 0.16175257 0.5803464 0.09949612 0 2.1842945 24.043703 -7.36045 1
+inverse scaled 15	~1e-4	0.1126834 -0.33206004 -0.031504877 0 0.009028349 0.09316753 -0.17385611 0 -0.18068007 -0.202438 -0.028335774 0 -5.425692 0.7074552 -1.9580388 1.0000001
+inverse scaled 16	~1e-4	-0.23317523 0.05075648 -0.042870816 0 -0.06357423 -0.050930332 0.18758786 0 0.03760442 0.22862469 0.05130625 0 -5.5585294 1.8044584 4.4335055 1
+inverse scaled 17	~1e-4	-0.05042535 0.06522285 0.16681646 0 -0.47161838 -0.111047655 0.013113856 0 0.27572352 -0.17801607 0.052938942 0 3.808187 -2.1359823 -2.5325358 0.99999994
+inverse scaled 18	~1e-4	0.034862395 2.462211 0.07850355 0 -0.26555592 0.84985745 -0.0997607 0 0.194087 0.72053313 -0.15059672 0 -8.62717 -18.132195 1.1624483 1.0000001
+inverse scaled 19	~1e-4	0.17796993 0.15553021 -1.4151095 0 0.40183315 -0.23157728 -0.14999464 0 -0.3317909 -0.19703892 -0.9407122 0 20.297388 -1.0385882 -0.53015333 0.9999999
+inverse sheared 0	~1e-4	0.4746661 -1.449265 -0.046042643 0 0.23475944 -2.8813803 0.8204737 0 0.4010803 -2.2315102 -0.45770597 0 -1.6553006 -4.9030404 2.5181682 0.99999976
+inverse sheared 1	~1e-4	-0.56491226 -2.010555 0.64196163 0 -0.29863483 -2.62641 -0.23459935 0 -0.17046666 -1.0039992 0.9913363 0 2.3230731 17.223896 -4.6656365 1
+inverse sheared 2	~1e-4	-0.73705554 0.53046805 1.307052 0 -0.21748765 -0.7880451 -0.5014752 0 -0.057334777 -1.7454967 -0.37950593 0 -1.6335319 -0.80501544 4.875193 0.9999999
+inverse sheared 3	~1e-4	-0.010905476 -3.038771 0.038389936 0 0.5619057 -2.88564 0.18805043 0 -0.15870658 -2.0674076 0.46525186 0 0.83695304 -18.755903 1.0795691 1
+inverse sheared 4	~1e-4	0.09739194 -2.1227596 -0.64880246 0 -0.28772628 -4.12488 0.8601511 0 -0.18454285 -0.09762377 -0.012389538 0 1.0417284 -2.4197633 1.4767649 1
+inverse sheared 5	~1e-4	0.11067074 -1.357211 0.8398645 0 -0.4346465 1.3861954 1.4675114 0 0.10888925 -1.789035 -0.53459036 0 -0.8511705 16.405497 7.4023056 1.0000001
+inverse sheared 6	~1e-4	-0.12983084 1.7819465 -1.1985105 0 0.5601547 1.0821569 1.2079898 0 0.13214754 -0.8781648 0.06529321 0 -0.0716489 5.7542257 -8.852373 1
+inverse sheared 7	~1e-4	0.27434185 -3.5385313 -1.0572098 0 0.23243378 0.9093011 0.3624796 0 -0.30941054 -2.2695208 -0.04614901 0 -0.98705447 6.984131 -1.486211 1
+inverse sheared 8	~1e-4	0.2763182 -0.5681842 0.055108666 0 0.2899992 -4.521966 -0.49063626 0 0.34742442 1.2105231 -0.43001005 0 -0.5282903 2.5719094 0.4679479 0.9999999
+inverse sheared 9	~1e-4	0.02658268 -0.5306607 0.8450418 0 -0.7395188 3.1700401 0.45146042 0 -0.13833483 -0.43604806 -0.49287742 0 -0.89608574 11.660712 4.25538 1
+inverse sheared 10	~1e-4	0.34504884 0.037931375 0.41354913 0 -0.42645904 -1.6224142 -0.04171161 0 0.7792411 -2.331449 0.12119573 0 3.3677561 -9.627163 3.0184083 1.0000001
+inverse sheared 11	~1e-4	-0.47370142 0.695117 0.022089977 0 -0.12728426 0.32681265 -0.33712885 0 -0.4693571 -4.3085933 -0.29794398 0 -2.3424566 -14.8216095 3.346359 0.9999999
+inverse sheared 12	~1e-4	-0.43289015 -0.9042108 -0.7172057 0 -0.09705198 -1.178376 0.5543337 0 -0.81599164 -1.4132714 0.4077496 0 1.7366147 1.5565693 0.9017876 1
+inverse sheared 13	~1e-4	0.3462493 1.3418348 0.31714725 0 -0.7612838 -0.17684929 -0.9103504 0 -0.36854503 1.7023631 0.28973675 0 -0.38497236 -0.33581123 0.8596657 1
+inverse sheared 14	~1e-4	-0.41252336 -1.9470117 -0.36290208 0 -0.027679682 1.5179844 1.7440302 0 -0.20233361 0.037428197 -0.33883086 0 0.1112501 -4.1859274 2.7645555 1
+inverse sheared 15	~1e-4	0.38217118 -0.9512875 -0.51827216 0 -0.5407732 -3.998106 -0.5145009 0 -0.096160956 0.2788101 -0.26840064 0 -4.2915483 -19.963425 -3.600797 1
+inverse sheared 16	~1e-4	0.4955892 1.8787357 -0.005462176 0 -0.8321295 0.9488102 -0.41067475 0 -0.19287518 1.3537245 0.19859104 0 3.5056255 -7.7128825 -1.417572 1
+inverse sheared 17	~1e-4	-0.25219837 -1.9199861 0.678646 0 0.12785003 0.29068848 0.87348163 0 -0.09273993 1.2285066 1.6396848 0 -0.32028255 2.5713954 -5.9047785 1
+inverse sheared 18	~1e-4	-0.2689599 1.74544 -0.09821318 0 0.091708176 2.31453 1.6709038 0 -0.021909801 0.7231529 -0.7459072 0 1.6188651 6.3723583 1.753908 1
+inverse sheared 19	~1e-4	-0.29608387 0.47013387 -0.32424736 0 0.18296275 -4.400589 -0.7459725 0 -0.44359806 0.4095437 0.13111068 0 4.619733 -9.343806 0.7734125 1
+inverse perspective 20	~1e-4	0.3134702 0 0 0 0 0.17632699 0 0 0 0 0 -1.6616665 0 0 -0.99999994 1.6716669
+inverse perspective 45	~1e-4	0.73637974 0 0 0 0 0.4142136 0 0 0 0 0 -1.6616666 0 0 -1 1.6716669
+inverse perspective 60	~1e-4	1.0264004 0 0 0 0 0.57735026 0 0 0 0 0 -1.6616665 0 0 -1 1.6716667
+inverse perspective 100	~1e-4	2.118673 0 0 0 0 1.1917535 0 0 0 0 0 -1.6616665 0 0 -1 1.6716667
+inverse orthographic	~1e-4	7.9999995 0 0 0 0 4.4999995 0 0 0 0 -24.949999 0 0 0 -25.049997 0.99999994
+inverse camera 0	~1e-4	0.40700442 0.79727143 -1.1335524 -4.867385E-08 0.2989221 0.4433954 0.4191858 -2.4336925E-08 4.8301587 -28.974028 -21.611216 -1.6641644 -5.6973453 29.580189 21.735104 1.6691644
+inverse camera 1	~1e-4	-0.23234072 -1.3330901 -0.14391163 0 -0.012041083 0.10826214 -0.9834188 0 -10.137101 15.728878 -8.180273 -1.6641654 9.182318 -15.607725 8.235455 1.6691655
+inverse camera 2	~1e-4	0.21967052 0.8999439 0.39027864 3.430208E-08 -0.6018196 0.0022836952 0.33347136 3.430208E-08 16.27991 -17.139389 -24.538502 -1.6641693 -16.761442 17.6364 23.828417 1.6691694
+inverse camera 3	~1e-4	0.66895556 0.07193651 0.8616388 -4.6412637E-08 -0.18626691 -0.93426144 0.22261368 -2.6521507E-08 -15.252098 -16.950989 30.392796 -1.6641662 14.530264 17.291224 -29.912273 1.6691661
+inverse camera 4	~1e-4	0.22151227 -0.16809988 1.0542518 3.0285932E-08 -0.5402969 -0.11233585 0.09561196 1.5142966E-08 -19.279148 35.477257 -23.867388 -1.6641701 19.169453 -34.61638 24.128578 1.6691701
+inverse camera 5	~1e-4	-0.13323951 -0.5442012 0.03877208 0 -0.18132564 0.067411155 0.32305345 0 -34.25023 -5.511192 -10.366409 -1.664177 35.19683 5.357453 10.906651 1.669177
+inverse camera 6	~1e-4	0.26532006 -0.21471533 0.37103468 0 0.14446662 0.17296904 -0.0032093453 -5.6354925E-09 -13.452694 -29.07342 23.850235 -1.664166 14.051853 28.681545 -24.59876 1.6691662
+inverse camera 7	~1e-4	1.501906 0.066520005 -0.22933552 1.4102065E-08 0.07475313 0.42297566 0.61223316 -1.7627582E-09 -26.611645 -9.439599 14.764135 -1.6641657 26.570505 10.291504 -15.362672 1.669166
+inverse camera 8	~1e-4	-0.3419939 0.5509341 -0.07269183 9.027691E-09 -0.4111551 -0.21427953 0.3103385 2.0312303E-08 17.263817 -18.204319 19.943815 -1.6641643 -17.742552 17.885382 -20.827257 1.6691644
+inverse camera 9	~1e-4	-0.056918673 -0.03906842 0.41595897 -5.9331686E-09 0.22243544 0.16990136 0.0463951 0 26.076368 10.830072 25.013964 -1.6641644 -25.54881 -11.6581 -25.080925 1.6691645
+inverse whole numbers	~1e-4	0.07017544 -0.14035088 0.31578946 0.33333334 -0.05263158 0.10526316 0.2631579 0 0.15204678 0.029239766 0.01754386 -0.11111111 0.046783626 0.23976609 -0.45614034 -0.11111111
+inverse full 0	~1e-4	0.2685206 -0.01992658 0.039849553 -0.041009486 0.008155675 0.21183252 0.008013322 -0.018906364 -0.02997337 0.020954408 0.21433364 0.045113515 0.027298016 0.03922165 0.030295348 0.20075627
+inverse full 1	~1e-4	0.33557305 0.061543997 -0.05879042 -0.052190635 0.073707625 0.2809347 0.021862088 -0.030788803 0.055915967 -0.0043566823 0.20436026 0.025913242 -0.051794067 -0.08421637 0.0375022 0.298454
+inverse full 2	~1e-4	0.32461044 0.0014851762 -0.06023111 0.04834326 0.016942903 0.28145114 0.05730287 -0.04150023 0.02657728 -0.05389827 0.2341206 -0.014846551 0.03418029 -0.036794327 0.0045493087 0.26556915
+inverse full 3	~1e-4	0.2582059 0.024759194 -0.055481996 -0.0613969 -0.036539104 0.30977097 -0.048179414 0.05259732 -0.06374673 0.0044797175 0.28905866 0.038370952 0.041965708 -0.05541536 0.008729955 0.240505
+inverse full 4	~1e-4	0.303202 0.020600025 0.023012154 -0.07578187 -0.004075831 0.21990323 0.021277297 0.03792074 0.040577434 0.013627477 0.21452387 -0.038020432 0.00066636683 -0.035269763 0.036477115 0.28836736
+inverse full 5	~1e-4	0.25531185 -0.042909775 0.06866901 -0.05805427 0.007118987 0.19859086 0.009247878 0.001358492 -0.028595185 -0.039937187 0.25041485 -0.026347227 -0.036917992 0.05555121 -0.032277726 0.24048524
+inverse full 6	~1e-4	0.223764 -0.010332417 0.010153095 0.02821695 0.06723995 0.30574977 0.048534777 0.038358327 0.045840364 0.060841773 0.20715153 -0.029153494 -0.018045636 -0.01689767 0.0332667 0.22118421
+inverse full 7	~1e-4	0.32746884 0.017203616 -0.03566958 0.035244513 0.04283601 0.24292934 0.040426303 -0.025477191 -0.0875404 -0.038945593 0.25900945 -0.04577612 0.019158129 0.04163046 -0.05009861 0.22334561
+inverse full 8	~1e-4	0.2509579 0.08078186 0.032402966 0.037962314 0.06592865 0.33455485 0.08367457 -0.0375373 0.0050183325 -0.018224893 0.2556087 -0.031340428 -0.035334274 0.017904228 -0.0012070126 0.20970039
+inverse full 9	~1e-4	0.25231203 0.0071261707 0.027786369 -0.01308884 -0.04695529 0.28391233 -0.093649074 0.061130982 -0.028362777 0.051225122 0.3127965 0.023560137 -0.039262813 0.03914508 -0.00044360477 0.2376625
+inverse full 10	~1e-4	0.2821982 -0.030665312 -0.0018994511 0.046693098 0.07160213 0.32327765 -0.03947082 0.04797283 0.0006752242 -0.012182055 0.30731127 0.04239087 0.06549382 0.053697556 0.0035402072 0.22633596
+inverse full 11	~1e-4	0.25893658 0.06955395 -0.025777824 0.07799059 -0.04211189 0.31374228 0.05104249 0.035279922 -0.0062438897 0.021863487 0.24209493 -0.017820021 -0.002497912 0.036091022 0.06496334 0.26713046
+inverse full 12	~1e-4	0.22666982 0.03647917 0.032055043 0.05810771 -0.015326532 0.21727918 -0.002506173 -0.047901254 0.021136533 0.06294149 0.28275776 0.055231016 -0.054276932 -0.005044812 -0.052926496 0.28439292
+inverse full 13	~1e-4	0.2074916 0.0003465803 -0.04264997 -0.012356627 0.04092464 0.20299724 0.025801208 -0.0034930822 0.04771902 -0.0026933777 0.29466558 0.076173045 -0.036575444 0.030492606 0.016965251 0.27402616
+inverse full 14	~1e-4	0.338103 -0.07818781 -0.05384159 -0.08208179 -0.062608235 0.2866086 0.067238025 0.0123098 -0.043107048 -0.020759715 0.27703702 0.056446012 0.040143467 -0.028461456 -0.020080255 0.30452165
+inverse full 15	~1e-4	0.33231387 0.03554494 0.081632644 -0.033614755 0.02589611 0.21433946 0.06998721 -0.020945212 0.07340732 -0.03675854 0.31488138 -0.061545487 -0.053864412 -0.033646874 0.051838577 0.2334426
+inverse full 16	~1e-4	0.23438385 0.05035456 0.014834399 -0.0053816237 -0.035750575 0.21128982 0.015057983 0.05932087 -0.035125997 0.038969256 0.3019043 0.036682263 0.023855498 0.0040756906 0.022423916 0.2840166
+inverse full 17	~1e-4	0.2010429 0.004718991 -0.04970521 0.011435187 0.060412772 0.33086166 0.061234847 -0.009717446 0.04387323 0.0725373 0.27572247 0.08001283 0.04802275 0.023583772 -0.08429264 0.2819749
+inverse full 18	~1e-4	0.3050803 -0.0395799 0.034397908 -0.007539883 -0.029225525 0.20623301 -0.019144543 -0.0034144605 0.04162359 0.042338476 0.23827237 0.069170125 -0.10193961 0.02684586 -0.05477373 0.3038445
+inverse full 19	~1e-4	0.22590108 0.024159739 -0.023532463 -0.008304051 -0.025096318 0.21350256 0.004201736 0.03305452 0.050942134 0.0396532 0.25175592 0.03149951 -0.01452916 -0.002529457 -0.045099195 0.21914041
+inverse nearly flat 0	report	-0.7229585 -0.6836456 99.79738 0 0.6101271 -0.6995219 -372.0401 0 0.32415405 -0.20808046 922.8361 0 2.6109152 -3.8438697 1294.1602 1.0000001
+inverse nearly flat 1	report	-0.13387096 0.08920104 -98697.62 0 -0.9826898 -0.14064807 12057.797 0 -0.12806055 0.98603326 10648.563 0 -4.12781 3.4525905 9542.77 1.0000001
+inverse nearly flat 2	report	0.37298927 -0.78280205 -4980959 0 -0.57535326 -0.6162968 5377234 0 -0.7279061 0.0860161 -6802599 0 0.36870563 -0.3196678 18259382 0.9999999
+inverse nearly flat 3	report	-0.7086675 -0.5741153 410099680 0 -0.5285868 0.81702334 230366430 0 -0.4673179 -0.053520072 -882467700 0 -0.2269111 -0.8637298 1.60189E+09 1
+inverse nearly flat 4	report	-0.5198387 0.8376808 1.6750744E+10 0 -0.74347293 -0.5402097 3.9423558E+10 0 0.4207327 0.08040166 9.036146E+10 0 1.3220328 0.4125659 1.5135959E+11 0.99999994
+inverse nearly flat 5	report	0.4568248 -0.8765471 1.5157879E+12 0 -0.099188805 -0.21952833 -9.705508E+12 0 0.8840094 0.42833683 -1.8722961E+12 0 -0.51418537 1.3030329 -3.288457E+13 0.9999999
+inverse tiny	report	-41893.812 -90794.18 -1151.3446 0 271.01553 -1393.0043 99989.93 0 -90801.08 41886.48 829.65674 0 -89709.85 7337.7153 83653.02 1.0000001
+singular zero	~0	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+singular flat	~0	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+singular equal rows	~0	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+singular equal columns	~0	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+singular no last row	~0	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

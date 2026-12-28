@@ -1,0 +1,72 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+  <PropertyGroup>
+    <!-- One .NET everywhere: exports once bundled another version than development
+         ran on, and the two behaved differently (2026-11-18). Godot 4.8 needs .NET 10. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Godot runs the Debug configuration on desktop; unoptimized IL keeps the
+         JIT at MinOpts and the per-frame game code ~3x slower (large Moon: 20 ms
+         vs 7 ms of host time). The DEBUG constant and its checks stay. -->
+    <Optimize>true</Optimize>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <!-- C# 13, as under .NET 9. C# 14 binds some calls on arrays to other overloads
+         (spans), and the recovered code is written for the old ones. -->
+    <LangVersion>13.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Exports otherwise switch off reflection-based System.Text.Json, which
+         saves, settings and the importers use (JsonSerializer, JsonNode). -->
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+    <RootNamespace>KatamariReroll</RootNamespace>
+    <!-- Shim fields filled by the host; decompiled code warnings. -->
+    <NoWarn>$(NoWarn);CS0649;CS0067;CS0169;CS0414;CS0108;CS0114;CS0162;CS0168;CS0219;CS0618;CS0612;CS0672;SYSLIB0050;SYSLIB0022</NoWarn>
+    <!-- The recovered game scripts live in ignored storage.
+         A build without them needs
+         RecoveredMode=alc (below): the host names the game's types. -->
+    <RecoveredSourceDir>$(MSBuildProjectDirectory)/../local/cs-src</RecoveredSourceDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ZstdSharp.Port" Version="0.8.1" />
+    <!-- The in-app importer (csgame/Import): REROLL's Unity files, script
+         layouts from its Managed DLLs, and its Vorbis sound banks. -->
+    <PackageReference Include="AssetsTools.NET" Version="3.0.5" />
+    <PackageReference Include="AssetsTools.NET.MonoCecil" Version="3.0.4" />
+    <PackageReference Include="NVorbis" Version="0.10.5" />
+    <!-- Rebuilding REROLL's game code (Import/RecoveredBuild.cs). The decompiler
+         is pinned: the edit list hashes its output. -->
+    <PackageReference Include="ICSharpCode.Decompiler" Version="8.2.0.7535" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.11.0" />
+    <!-- Unity 2018.1.9f2 class layouts for REROLL's data files without type trees. -->
+    <EmbeddedResource Include="Licenses/THIRD-PARTY-NOTICES.txt" LogicalName="THIRD-PARTY-NOTICES.txt" />
+    <EmbeddedResource Include="Import/unity-2018.1.9f2-classes.json" LogicalName="unity-2018.1.9f2-classes.json" />
+    <!-- US PS2 disc stages: fact tables (disc locations, hashes and records). -->
+    <EmbeddedResource Include="Import/reroll-files.txt" LogicalName="reroll-files.txt" />
+    <EmbeddedResource Include="Import/us-*.json" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(GodotTargetPlatform)' == 'android'">
+    <!-- The simulation library, Cleanroll. -->
+    <Content Include="../build/android/arm64-v8a/libcleanroll.so" Link="libcleanroll.so" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('../build/android/arm64-v8a/libcleanroll.so')" />
+    <!-- The port's native gameplay core (tools/build_rerollcore.py). -->
+    <Content Include="../build/android/arm64-v8a/librerollcore.so" Link="librerollcore.so" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('../build/android/arm64-v8a/librerollcore.so')" />
+  </ItemGroup>
+  <ItemGroup Condition="Exists('$(RecoveredSourceDir)') And '$(RecoveredMode)' != 'alc'">
+    <Compile Include="$(RecoveredSourceDir)/**/*.cs" Link="Recovered/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+  <!-- Opt-in release-plan proof (-p:RecoveredMode=alc, never the default):
+       the recovered code is not compiled in. The host compiles against a
+       metadata-only Recovered.dll (RecoveredReference, made by
+       tools/recovered-rebuild with metadata-only output) and loads the
+       player's rebuilt Recovered.dll at run time (Host/RecoveredAssembly.cs),
+       which can also rebuild it in-process. -->
+  <PropertyGroup Condition="'$(RecoveredMode)' == 'alc'">
+    <DefineConstants>$(DefineConstants);RECOVERED_ALC</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(RecoveredMode)' == 'alc'">
+    <Reference Include="Recovered">
+      <HintPath>$(RecoveredReference)</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <!-- GodotSharp.dll frees engine values through addresses a collection can make stale;
+       builds and exports use a corrected copy (docs/godotsharp-pin.md). -->
+  <Import Project="../tools/godotsharp-pin/GodotSharpPin.targets" />
+</Project>

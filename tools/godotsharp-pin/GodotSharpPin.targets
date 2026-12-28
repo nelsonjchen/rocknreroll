@@ -1,0 +1,35 @@
+<Project>
+  <!-- Imported by csgame/KatamariReroll.csproj: the build copies and exports a corrected
+       GodotSharp.dll in place of the NuGet package's (docs/godotsharp-pin.md). The package
+       cache is not touched. An unknown GodotSharp.dll stops the build. -->
+  <PropertyGroup>
+    <GodotSharpPinTool>$(MSBuildThisFileDirectory)bin/Release/net10.0/godotsharp-pin.dll</GodotSharpPinTool>
+  </PropertyGroup>
+
+  <Target Name="FindGodotSharp" AfterTargets="ResolvePackageAssets" Condition="'$(DesignTimeBuild)' != 'true'">
+    <ItemGroup>
+      <_PackagedGodotSharp Include="@(RuntimeCopyLocalItems)" Condition="'%(Filename)%(Extension)' == 'GodotSharp.dll'" />
+    </ItemGroup>
+    <PropertyGroup>
+      <_PackagedGodotSharpPath>@(_PackagedGodotSharp->'%(FullPath)')</_PackagedGodotSharpPath>
+      <_PinnedGodotSharpPath>$([System.IO.Path]::GetFullPath('$(BaseIntermediateOutputPath)godotsharp-pin/$(PackageVersion_GodotSharp)/GodotSharp.dll', '$(MSBuildProjectDirectory)'))</_PinnedGodotSharpPath>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(_PackagedGodotSharpPath)')" Text="No single GodotSharp.dll among the packages ('$(_PackagedGodotSharpPath)'); see docs/godotsharp-pin.md." />
+  </Target>
+
+  <Target Name="WritePinnedGodotSharp" AfterTargets="FindGodotSharp" Condition="'$(DesignTimeBuild)' != 'true'"
+          Inputs="$(_PackagedGodotSharpPath);$(MSBuildThisFileDirectory)Program.cs;$(MSBuildThisFileDirectory)known.txt;$(MSBuildThisFileDirectory)GodotSharpPin.csproj"
+          Outputs="$(_PinnedGodotSharpPath)">
+    <!-- Its own process: an export's platform and output settings must not reach the tool. -->
+    <Exec Command="&quot;$(DOTNET_HOST_PATH)&quot; build &quot;$(MSBuildThisFileDirectory)GodotSharpPin.csproj&quot; -c Release -nologo -v q -p:UseSharedCompilation=false -nodeReuse:false"
+          EnvironmentVariables="RuntimeIdentifier=;GodotTargetPlatform=;MSBUILDDISABLENODEREUSE=1" />
+    <Exec Command="&quot;$(DOTNET_HOST_PATH)&quot; &quot;$(GodotSharpPinTool)&quot; &quot;$(_PackagedGodotSharpPath)&quot; &quot;$(_PinnedGodotSharpPath)&quot;" />
+  </Target>
+
+  <Target Name="UsePinnedGodotSharp" AfterTargets="WritePinnedGodotSharp" Condition="'$(DesignTimeBuild)' != 'true'">
+    <ItemGroup>
+      <RuntimeCopyLocalItems Remove="@(_PackagedGodotSharp)" />
+      <RuntimeCopyLocalItems Include="@(_PackagedGodotSharp->'$(_PinnedGodotSharpPath)')" />
+    </ItemGroup>
+  </Target>
+</Project>

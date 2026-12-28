@@ -1,0 +1,6 @@
+/.godot/
+/bin/
+/obj/
+*.csproj.user
+/android/
+/addons/godotopenxrvendors/

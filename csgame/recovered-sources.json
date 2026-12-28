@@ -1,0 +1,21 @@
+{
+  "comment": "Recovered Assembly-CSharp sources compiled by the C# port. Paths are relative to the root of the decompiled project. Third-party libraries are replaced by csgame/Compat; Windows-only input backends are dropped.",
+  "include": [
+    {"dir": "."},
+    {"dir": "DefineEnum"},
+    {"dir": "MyGame"},
+    {"dir": "MyGame.InputStatus"},
+    {"dir": "UnityEngine.PostProcessing", "only": [
+      "PostProcessingProfile.cs", "PostProcessingModel.cs", "GetSetAttribute.cs", "MinAttribute.cs",
+      "TrackballAttribute.cs", "TrackballGroupAttribute.cs", "ColorGradingCurve.cs",
+      "AmbientOcclusionModel.cs", "AntialiasingModel.cs", "BloomModel.cs", "BuiltinDebugViewsModel.cs",
+      "ChromaticAberrationModel.cs", "ColorGradingModel.cs", "DepthOfFieldModel.cs", "DitheringModel.cs",
+      "EyeAdaptationModel.cs", "FogModel.cs", "GrainModel.cs", "MotionBlurModel.cs",
+      "ScreenSpaceReflectionModel.cs", "UserLutModel.cs", "VignetteModel.cs"
+    ]}
+  ],
+  "exclude": [
+    "SteamManager.cs",
+    "MyGame/InputPadXInput.cs"
+  ]
+}

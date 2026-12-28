@@ -1,0 +1,154 @@
+--- a/pl_mpeg.h (upstream)
++++ b/pl_mpeg.h (vendored)
+@@ -1756,6 +1756,17 @@
+ 	return current;
+ }
+ 
++// rocknreroll: bit index of the next byte-aligned start code already in the
++// buffer, or SIZE_MAX when none is loaded (no bound).
++size_t plm_buffer_next_start_code_bit(plm_buffer_t *self) {
++	for (size_t i = (self->bit_index + 7) >> 3; i + 3 <= self->length; i++) {
++		if (self->bytes[i] == 0x00 && self->bytes[i + 1] == 0x00 && self->bytes[i + 2] == 0x01) {
++			return i << 3;
++		}
++	}
++	return (size_t)-1;
++}
++
+ int plm_buffer_peek_non_zero(plm_buffer_t *self, int bit_count) {
+ 	if (!plm_buffer_has(self, bit_count)) {
+ 		return FALSE;
+@@ -2547,7 +2558,10 @@
+ 	{       0,    5}, {  6 << 1,    0},  //   5: 111x
+ 	{       0,    6}, {  7 << 1,    0},  //   6: 1111x
+ 	{       0,    7}, {  8 << 1,    0},  //   7: 1111 1x
+-	{       0,    8}, {      -1,    0},  //   8: 1111 11x
++	{       0,    8}, {  9 << 1,    0},  //   8: 1111 11x
++	// rocknreroll: MPEG-2's extended DC sizes (TMPGEnc 11-bit DC streams)
++	{       0,    9}, { 10 << 1,    0},  //   9: 1111 111x
++	{       0,   10}, {       0,   11},  //  10: 1111 1111x
+ };
+ 
+ static const plm_vlc_t PLM_VIDEO_DCT_SIZE_CHROMINANCE[] = {
+@@ -2559,7 +2573,10 @@
+ 	{       0,    5}, {  6 << 1,    0},  //   5: 1111x
+ 	{       0,    6}, {  7 << 1,    0},  //   6: 1111 1x
+ 	{       0,    7}, {  8 << 1,    0},  //   7: 1111 11x
+-	{       0,    8}, {      -1,    0},  //   8: 1111 111x
++	{       0,    8}, {  9 << 1,    0},  //   8: 1111 111x
++	// rocknreroll: MPEG-2's extended DC sizes (TMPGEnc 11-bit DC streams)
++	{       0,    9}, { 10 << 1,    0},  //   9: 1111 1111x
++	{       0,   10}, {       0,   11},  //  10: 1111 1111 1x
+ };
+ 
+ static const plm_vlc_t *PLM_VIDEO_DCT_SIZE[] = {
+@@ -2734,6 +2751,7 @@
+ 	int macroblock_intra;
+ 
+ 	int dc_predictor[3];
++	int intra_dc_precision; // rocknreroll: 0 (MPEG-1) or 3 (TMPGEXS)
+ 
+ 	plm_buffer_t *buffer;
+ 	int destroy_buffer_when_done;
+@@ -2852,6 +2870,12 @@
+ 	return plm_buffer_has_ended(self->buffer);
+ }
+ 
++// rocknreroll: TMPGEnc's "\0TMPGEXS\0" user data marks 11-bit intra DC
++// precision in an MPEG-1 stream (ffmpeg's mpeg12dec does the same).
++void plm_video_set_intra_dc_precision(plm_video_t *self, int precision) {
++	self->intra_dc_precision = precision;
++}
++
+ plm_frame_t *plm_video_decode(plm_video_t *self) {
+ 	if (!plm_video_has_header(self)) {
+ 		return NULL;
+@@ -2865,13 +2889,12 @@
+ 			if (self->start_code == -1) {
+ 				// If we reached the end of the file and the previously decoded
+ 				// frame was a reference frame, we still have to return it.
++				// rocknreroll: the held reference is still pending when the
++				// stream ends on B-pictures too.
+ 				if (
+ 					self->has_reference_frame &&
+ 					!self->assume_no_b_frames &&
+-					plm_buffer_has_ended(self->buffer) && (
+-						self->picture_type == PLM_VIDEO_PICTURE_TYPE_INTRA ||
+-						self->picture_type == PLM_VIDEO_PICTURE_TYPE_PREDICTIVE
+-					)
++					plm_buffer_has_ended(self->buffer)
+ 				) {
+ 					self->has_reference_frame = FALSE;
+ 					frame = &self->frame_backward;
+@@ -3115,9 +3138,9 @@
+ 	// Reset motion vectors and DC predictors
+ 	self->motion_backward.h = self->motion_forward.h = 0;
+ 	self->motion_backward.v = self->motion_forward.v = 0;
+-	self->dc_predictor[0] = 128;
+-	self->dc_predictor[1] = 128;
+-	self->dc_predictor[2] = 128;
++	self->dc_predictor[0] = 128 << self->intra_dc_precision;
++	self->dc_predictor[1] = 128 << self->intra_dc_precision;
++	self->dc_predictor[2] = 128 << self->intra_dc_precision;
+ 
+ 	self->quantizer_scale = plm_buffer_read(self->buffer, 5);
+ 
+@@ -3126,12 +3149,22 @@
+ 		plm_buffer_skip(self->buffer, 8);
+ 	}
+ 
++	// rocknreroll: bound the slice at the next start code, as ffmpeg does.
++	// CRI's encoder leaves trailing macroblocks of some B-pictures uncoded;
++	// without a bound the macroblock loop reads on through the following
++	// sequence header and swallows the next picture.
++	size_t slice_end = plm_buffer_next_start_code_bit(self->buffer);
+ 	do {
+ 		plm_video_decode_macroblock(self);
+ 	} while (
+ 		self->macroblock_address < self->mb_size - 1 &&
+-		plm_buffer_peek_non_zero(self->buffer, 23)
++		self->buffer->bit_index < slice_end &&
++		plm_buffer_peek_non_zero(self->buffer,
++			slice_end - self->buffer->bit_index < 23 ? (int)(slice_end - self->buffer->bit_index) : 23)
+ 	);
++	if (self->buffer->bit_index > slice_end) {
++		self->buffer->bit_index = slice_end;
++	}
+ }
+ 
+ void plm_video_decode_macroblock(plm_video_t *self) {
+@@ -3163,9 +3196,9 @@
+ 		}
+ 		if (increment > 1) {
+ 			// Skipped macroblocks reset DC predictors
+-			self->dc_predictor[0] = 128;
+-			self->dc_predictor[1] = 128;
+-			self->dc_predictor[2] = 128;
++			self->dc_predictor[0] = 128 << self->intra_dc_precision;
++			self->dc_predictor[1] = 128 << self->intra_dc_precision;
++			self->dc_predictor[2] = 128 << self->intra_dc_precision;
+ 
+ 			// Skipped macroblocks in P-pictures reset motion vectors
+ 			if (self->picture_type == PLM_VIDEO_PICTURE_TYPE_PREDICTIVE) {
+@@ -3213,9 +3246,9 @@
+ 	}
+ 	else {
+ 		// Non-intra macroblocks reset DC predictors
+-		self->dc_predictor[0] = 128;
+-		self->dc_predictor[1] = 128;
+-		self->dc_predictor[2] = 128;
++		self->dc_predictor[0] = 128 << self->intra_dc_precision;
++		self->dc_predictor[1] = 128 << self->intra_dc_precision;
++		self->dc_predictor[2] = 128 << self->intra_dc_precision;
+ 
+ 		plm_video_decode_motion_vectors(self);
+ 		plm_video_predict_macroblock(self);
+@@ -3414,7 +3447,7 @@
+ 		self->dc_predictor[plane_index] = self->block_data[0];
+ 
+ 		// Dequantize + premultiply
+-		self->block_data[0] <<= (3 + 5);
++		self->block_data[0] <<= (3 - self->intra_dc_precision + 5);
+ 
+ 		quant_matrix = self->intra_quant_matrix;
+ 		n = 1;

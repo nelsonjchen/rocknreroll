@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+; SPDX-License-Identifier: MIT
+
+[ext_resource type="Script" path="res://Host/Render/ParticleBoxContract.cs" id="1"]
+
+[node name="ParticleBoxContract" type="Node"]
+script = ExtResource("1")

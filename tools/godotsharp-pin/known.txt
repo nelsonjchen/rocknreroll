@@ -1,0 +1,4 @@
+# GodotSharp.dll builds this tool may correct: name, SHA-256 before, SHA-256 after.
+# A new engine version needs new lines: docs/godotsharp-pin.md.
+4.8.0-package ba7312b7b365cf94c90637726985ea275b6fc1cb3826273bf941efc85c96baaa 8e0b9b0687f85215e376a94c4705329ca6195a5d912b94ab09973d451f893e35
+4.8-editor-debug 6bc78363346f982b26f70a678193e067299779627a12a6d393d2f2b1b23ba617 176c7d0e8da40999cdedc51178e943cd27df3a6b49f4cd61dd8a09b36184550a

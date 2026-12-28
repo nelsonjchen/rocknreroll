@@ -1,0 +1,1096 @@
+# Names-only Recovered reference (tools/recovered-stub). Generated; do not edit.
+# 173 of 513 types, 1009 of 5112 members of kept types.
+class AssetBundleSimulator : System.Object
+  property AssetBundleSimulator AssetBundleSimulator::Instance()
+  method UnityEngine.AssetBundle AssetBundleSimulator::GetAssetBundle(System.String)
+class AttachableProp : UnityEngine.MonoBehaviour
+  field UnityEngine.Animator anim
+  field System.Boolean isDisp
+  field System.Boolean isHoleMode
+  field System.Boolean isMultiMesh
+  field System.Boolean isReserve
+  field System.Boolean isSetup
+  field System.Boolean mIsAttachedToKatamari
+  field UnityEngine.MeshCollider[] mMeshColliders
+  field UnityEngine.MeshRenderer[] mRenderers
+  field System.Int32 monoControlIndex
+  field UnityEngine.Mesh[] monoMesh
+  field AttachableProp parentProp
+  field System.Int32 parentPropID
+  field System.Int16 s16MonoMoveTypeNo
+  field System.Single s32KataCatchDiameter
+  field System.Int16 s8MonoCommentNo
+  field UnityEngine.SkinnedMeshRenderer[] smRenderers
+  field System.UInt16 u16MonoNameIdx
+  property System.Boolean AttachableProp::IsAttachedToKatamari()
+  method System.Void AttachableProp::UpdateMono(System.Boolean,System.Boolean,System.Single,System.Int32)
+class BackgroundHole : UnityEngine.MonoBehaviour
+  field System.Boolean isHoleMode
+class CameraAspectFixed : UnityEngine.MonoBehaviour
+  field System.Single AspectX
+  field System.Single AspectY
+class CameraKatamari : UnityEngine.MonoBehaviour
+  method UnityEngine.RenderTexture CameraKatamari::GetTexture()
+class CameraShooter : UnityEngine.MonoBehaviour
+  method System.Void CameraShooter::Setup()
+  method UnityEngine.RenderTexture CameraShooter::GetTexture()
+class CollisionHelper : UnityEngine.MonoBehaviour
+  method System.Void CollisionHelper::GetImpactPoint(System.Int32,System.Single&,System.Single&,System.Single&)
+class CoroCoroController : UnityEngine.MonoBehaviour
+  method System.Boolean CoroCoroController::MovingSideway()
+  method System.Void CoroCoroController::PortStartAt(System.Int32)
+class Crypt : System.Object
+  method System.String Crypt::Encrypt(System.String)
+class Cursor : UnityEngine.MonoBehaviour
+  method System.Boolean Cursor::PortArrive()
+enum DefineEnum.GAMEINFO_CLEAR : System.Enum
+  field DefineEnum.GAMEINFO_CLEAR GAMEINFO_CLEAR_FAILURE = 2
+  field DefineEnum.GAMEINFO_CLEAR GAMEINFO_CLEAR_PLAY = 0
+  field DefineEnum.GAMEINFO_CLEAR GAMEINFO_CLEAR_SUCCESS = 1
+  field System.Int32 value__
+enum DefineEnum.GAMEINFO_MIS : System.Enum
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_00 = 0
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_01 = 1
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_02 = 2
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_03 = 3
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_04 = 4
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_05 = 5
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_06 = 6
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_07 = 7
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_08 = 8
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_09 = 9
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_10 = 10
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_11 = 11
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_12 = 12
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_13 = 13
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_14 = 14
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_15 = 15
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_16 = 16
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_17 = 17
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_18 = 18
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_19 = 19
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_1P_MAX = 28
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_20 = 20
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_21 = 21
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_22 = 22
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_23 = 23
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_24 = 24
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_26 = 26
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_27 = 27
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_ENDING = 29
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_GAMESHOW = 39
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_LOAD = 30
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_MAX = 44
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_SHOPDEMO = 25
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_MIS_TUTORIAL = 28
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_TEST_00 = 40
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_TEST_01 = 41
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_TEST_02 = 42
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_TEST_03 = 43
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_00 = 31
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_01 = 32
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_02 = 33
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_03 = 34
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_04 = 35
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_05 = 36
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_06 = 37
+  field DefineEnum.GAMEINFO_MIS GAMEINFO_VS_07 = 38
+  field System.Int32 value__
+enum DefineEnum.GAMEINFO_MODE : System.Enum
+  field DefineEnum.GAMEINFO_MODE GAMEINFO_MODE_1P = 0
+  field DefineEnum.GAMEINFO_MODE GAMEINFO_MODE_VS = 1
+  field System.Int32 value__
+enum DefineEnum.GAMEINFO_STATE : System.Enum
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_1P_EXIT = 7
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_DEMO = 4
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_EXIT = 8
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_GAMECLEAR = 2
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_GAMEOVER = 1
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_MAX = 10
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_PLAY = 0
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_PLAYDEMO = 5
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_TUTO_TITLE = 9
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_VS_EXIT = 6
+  field DefineEnum.GAMEINFO_STATE GAMEINFO_STATE_VS_RESULT = 3
+  field System.Int32 value__
+enum DefineEnum.GI_CLEVEL : System.Enum
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_A = 2
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_B = 3
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_C = 4
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_D = 5
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_DUST = 1
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_E = 6
+  field DefineEnum.GI_CLEVEL GI_CLEVEL_FAIL = 0
+  field System.Int32 value__
+enum DefineEnum.GI_DEST : System.Enum
+  field DefineEnum.GI_DEST GI_DEST_EARTH = 5
+  field DefineEnum.GI_DEST GI_DEST_ENDING = 9
+  field DefineEnum.GI_DEST GI_DEST_GAME = 10
+  field DefineEnum.GI_DEST GI_DEST_HOSHIZORA = 3
+  field DefineEnum.GI_DEST GI_DEST_KINOKO = 7
+  field DefineEnum.GI_DEST GI_DEST_OPENING_MOVIE = 11
+  field DefineEnum.GI_DEST GI_DEST_OUJI = 6
+  field DefineEnum.GI_DEST GI_DEST_PHOTOCHECK = 4
+  field DefineEnum.GI_DEST GI_DEST_TAIKIKEN = 1
+  field DefineEnum.GI_DEST GI_DEST_TAIKIKEN_ENDING = 2
+  field DefineEnum.GI_DEST GI_DEST_TITLE = 0
+  field DefineEnum.GI_DEST GI_DEST_TUTORIAL_C = 8
+  field System.Int32 value__
+enum DefineEnum.GI_GAMETYPE : System.Enum
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_A = 1
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_B = 2
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_C = 3
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_D = 4
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_E = 5
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_F = 6
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_N = 0
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_S = 7
+  field DefineEnum.GI_GAMETYPE GI_GAMETYPE_X = 8
+  field System.Int32 value__
+enum DefineEnum.GI_GMODE : System.Enum
+  field DefineEnum.GI_GMODE GI_GMODE_ENDING = 3
+  field DefineEnum.GI_GMODE GI_GMODE_LOAD = 4
+  field DefineEnum.GI_GMODE GI_GMODE_NORMAL = 0
+  field DefineEnum.GI_GMODE GI_GMODE_TUTORIAL = 1
+  field DefineEnum.GI_GMODE GI_GMODE_TUTORIAL_B = 2
+  field System.Int32 value__
+enum DefineEnum.IDX_DLL : System.Enum
+  field DefineEnum.IDX_DLL IDX_DLL_05 = 5
+  field DefineEnum.IDX_DLL IDX_DLL_06 = 6
+  field DefineEnum.IDX_DLL IDX_DLL_07 = 7
+  field DefineEnum.IDX_DLL IDX_DLL_ENDING = 3
+  field DefineEnum.IDX_DLL IDX_DLL_GAME = 0
+  field DefineEnum.IDX_DLL IDX_DLL_OPENING = 2
+  field DefineEnum.IDX_DLL IDX_DLL_RESULT = 4
+  field DefineEnum.IDX_DLL IDX_DLL_SELECT = 1
+  field System.Int32 value__
+enum DefineEnum.LANGUAGE : System.Enum
+  field DefineEnum.LANGUAGE ENGLISH = 1
+  field DefineEnum.LANGUAGE FRENCH = 2
+  field DefineEnum.LANGUAGE GERMAN = 3
+  field DefineEnum.LANGUAGE ITALIAN = 4
+  field DefineEnum.LANGUAGE JAPANESE = 0
+  field DefineEnum.LANGUAGE MAX = 7
+  field DefineEnum.LANGUAGE SPANISH = 5
+  field DefineEnum.LANGUAGE TAIWAN = 6
+  field System.Int32 value__
+class EarchObject : UnityEngine.MonoBehaviour
+  field DefineEnum.GAMEINFO_MIS missionNo
+  field System.String textID
+class EarchRotator : UnityEngine.MonoBehaviour
+  property EarchObject EarchRotator::PortSelected()
+  property GoToMoonAnimator EarchRotator::PortMoonAnimator()
+  property System.Boolean EarchRotator::PortCanSelect()
+  property System.Boolean EarchRotator::PortCanSelectMission()
+  property System.Boolean EarchRotator::PortWalking()
+  property UICommon EarchRotator::PortUi()
+  property UnityEngine.Animator EarchRotator::PortPrince()
+  property UnityEngine.GameObject EarchRotator::PortEndingSpot()
+  property UnityEngine.GameObject[] EarchRotator::PortMissionSpots()
+  property UnityEngine.Transform EarchRotator::PortCharacter()
+  property UnityEngine.Transform EarchRotator::PortSphere()
+  method System.Collections.Generic.List`1<System.ValueTuple`2<System.Collections.Generic.List`1<DefineEnum.GAMEINFO_MIS>,System.Collections.Generic.List`1<DefineEnum.GAMEINFO_MIS>>> EarchRotator::PortMissionTable()
+  method System.Collections.IEnumerator EarchRotator::PortSelectScene()
+  method System.Void EarchRotator::PortGoMoon()
+  method System.Void EarchRotator::PortStill()
+  method System.Void EarchRotator::Start()
+  method System.Void EarchRotator::TriggerExit(EarchObject)
+class EndingController : UnityEngine.MonoBehaviour
+  field System.Boolean skipMovieMode
+class Entity_aoignore : UnityEngine.ScriptableObject
+class Entity_king_text : UnityEngine.ScriptableObject
+  field System.Collections.Generic.List`1<Entity_king_text/Param> list
+  method System.String Entity_king_text::GetLocaliseText(System.String,System.Int32)
+class Entity_king_text/Param : System.Object
+  field System.String AUDIO_FILENAME
+  field System.String SPEAKER
+  field System.Collections.Generic.List`1<System.String> TEXT_DATA
+  field System.String TEXT_ID
+  method System.Void Entity_king_text/Param::.ctor()
+class Entity_mission : UnityEngine.ScriptableObject
+  field System.Collections.Generic.List`1<Entity_mission/Param> list
+  method Entity_mission/Param Entity_mission::GetMissionParam(System.Int32)
+class Entity_mission/Param : System.Object
+  field System.String AREA_ID
+  field System.String AREA_NUM
+  field System.String CLEAR_CHECK
+  field System.String CLEAR_DIAMETER
+  field System.String CLEAR_TYPE
+  field System.String COMBINE_NAME
+  field System.String GAME_TIME
+  field System.String ITEM
+  field System.String MAX_DIAMETER
+  field System.String METEOR
+  field System.String MISSION_ID
+  field System.Single[] RATING_DIAMETER
+  field System.String STAGE_ID
+  field System.String START_DIAMETER
+  field System.String START_STAGE
+  field System.Single[] WARP_POS
+  method System.Void Entity_mission/Param::.ctor()
+class Entity_mononame : UnityEngine.ScriptableObject
+class Entity_stage : UnityEngine.ScriptableObject
+class Entity_subtitle : UnityEngine.ScriptableObject
+class Entity_subtitle/Param : System.Object
+  field System.String MOVIE_ID
+  field System.String TEXT_ID
+  field System.Single timeEnd
+class Fade2D : UnityEngine.MonoBehaviour
+  method System.Boolean Fade2D::IsEnd()
+class FeedbackEffect : UnityEngine.MonoBehaviour
+  field System.Single _scale
+  field System.Single blend
+  field UnityEngine.Vector4 center
+class FileManager : System.Object
+  property FileManager FileManager::Instance()
+  property System.String FileManager::SaveTemporaryPath()
+  method System.Boolean FileManager::Write(System.String,System.String,System.Byte[],System.Int32,System.Int32,System.Int32)
+  method System.Byte[] FileManager::Read(System.String,System.String,System.Int32,System.Int32)
+class GameManager : UnityEngine.MonoBehaviour
+  field MsgSys sMsgSys
+  field System.Int32 sScrBlurSw
+  field System.Int32 u8VSWinner
+  method System.Void GameManager::gNp_DllExit()
+  method System.Void GameManager::gNp_DllRequest(DefineEnum.IDX_DLL)
+class GameOverManager : UnityEngine.MonoBehaviour
+class GlobalManager : SingletonMonoBehaviour`1<GlobalManager>
+  field System.Int32 MAX_STAR_DUST
+  field System.Single _CAM_Y = 5f
+  field System.Single _CAM_Z = 19f
+  field System.Single mPropRotationPerSecond = 120f
+  field UnityEngine.GameObject objFade
+  field UnityEngine.Shader shaderKatamariTransparent
+  field UnityEngine.Shader shaderOujiTransparent
+  method System.Boolean GlobalManager::IsAllClear(GlobalWork)
+  method System.Boolean GlobalManager::IsEternal(GlobalWork,DefineEnum.GAMEINFO_MIS)
+  method System.Collections.Generic.List`1<GlobalManager/RankingData> GlobalManager::GetRanking(System.Collections.Generic.List`1<GlobalManager/RankingData>)
+  method System.Collections.IEnumerator GlobalManager::LoadSinglePlayerGame(System.Boolean)
+  method System.Int32 GlobalManager::gYm_AreaChangeCheck()
+  method System.Int32 GlobalManager::gYm_KataCheckArrive(System.Int32)
+  method System.String GlobalManager::GetDisplayTime(System.Int32)
+  method System.Void GlobalManager::SetActiveStageObject()
+  method System.Void GlobalManager::gYm_FadeStop()
+  method System.Void GlobalManager::gYm_Game2dInit()
+  method System.Void GlobalManager::gYm_GameClearUpdate(System.Boolean)
+  method System.Void GlobalManager::gYm_SpecialReqE()
+class GlobalManager/RankingData : System.Object
+class GlobalWork : SingletonMonoBehaviour`1<GlobalWork>
+  field System.Boolean[] activeProp
+  field Entity_aoignore aoignoreData
+  field System.Int32 areaNum
+  field UnityEngine.AssetBundle assetPatchMono
+  field System.Single bgmVolume
+  field UnityEngine.Camera[] camGame
+  field System.Single[] changeArea
+  field System.Collections.Generic.List`1<System.Collections.Generic.Dictionary`2<System.Int32,System.Int32>> dicCollectedProps
+  field System.Collections.Generic.Dictionary`2<System.String,UnityEngine.Material> dicPropMaterial
+  field System.Single f32ClearDiameter
+  field FeedbackEffect feedBackEffect
+  field System.Boolean isGetClearMono
+  field System.Boolean isInitGameState
+  field System.Boolean isOujiCameraShowing
+  field System.Boolean isStereo
+  field System.Boolean[] isVibration
+  field System.Single[] katamariDiameter
+  field System.Int32[] katamariDiameterInt
+  field UnityEngine.Vector3 katamariPosition
+  field DefineEnum.LANGUAGE language
+  field AttachableProp[] listProp
+  field DefineEnum.GAMEINFO_MIS loadMission
+  field Entity_king_text localKingText
+  field GameManager manGame
+  field HUDManager manHUD
+  field Entity_mission/Param mission
+  field Entity_mission missionData
+  field System.String[] missionPropSceneName
+  field AttachableProp[] monoCtrlIndex
+  field System.Byte[][] monoData
+  field System.Collections.Generic.List`1<System.Int32> monoIDs
+  field Entity_mononame monoName
+  field System.Int32[] moveType
+  field System.Int32 numHoleProps
+  field UnityEngine.GameObject[] objItoko
+  field UnityEngine.GameObject objMessage
+  field UnityEngine.GameObject[] objMono
+  field UnityEngine.GameObject[] objStage
+  field System.Int32 otStrID
+  field System.Int32 otStrID_meteor
+  field System.Int32[] oujiViewMode
+  field System.Int32 playArea
+  field DefineEnum.GAMEINFO_MIS playMission
+  field Player[] player
+  field UnityEngine.RenderTexture[] renderTexture
+  field System.Int32 s32RemainTime
+  field System.Int32 s8GetItemId
+  field System.Int32 saveSlotIndex
+  field System.Char[] saveTime
+  field System.Char[] saveYMD
+  field System.Single seVolume
+  field UnityEngine.Shader shaderNiceCollectionMonoTransparent
+  field SI_GAME siGame
+  field SI_MISSION[] siMission
+  field SI_TUTORIAL siTutorial
+  field Entity_stage stageData
+  field System.String stageID
+  field System.Int32 startAreaNo
+  field System.Int32 su16CompareIdx
+  field System.Int32 su8Retry
+  field UnityEngine.RenderTexture texCapture
+  field UnityEngine.RenderTexture texRender
+  field System.Int32 u16CatchCountB
+  field System.Int32[] u16GetCount
+  field System.Int32 u32CurrentArriveTime
+  field System.Int32 u32KataMaxSize
+  field System.Int32 u32MoonMaxSize
+  field DefineEnum.GI_CLEVEL u8CurrentClearLevel
+  field DefineEnum.GI_DEST u8Destination
+  field DefineEnum.GAMEINFO_MODE u8GameInfoMode
+  field DefineEnum.GI_GMODE u8GameMode
+  field DefineEnum.GI_GAMETYPE u8GameType
+  field System.Int32 u8Pause
+  field System.Int32 u8PauseEntryPlayer
+  field DefineEnum.GAMEINFO_STATE u8State
+  field System.Int32 u8Sw1stKuzure
+  field System.Int32 u8Sw1stMakikomi
+  field System.Int32 u8Sw1stMvMonoFailure
+  field System.Int32 u8Sw1stMvMonoSuccess
+  field System.Int32 u8Sw1stPhoto
+  field System.Int32 u8Sw1stRest
+  field System.Int32 u8Sw1stWater
+  field System.Int32 u8SwClearSize
+  field System.Int32 u8SwFallenStar
+  field System.Int32 u8SwFreeze
+  field System.Int32 u8SwMapChange
+  field System.Int32 u8SwPauseDisable
+  field System.Int32[] u8SwPersonalMsgComplete
+  field System.Int32 u8SwPlayDemo
+  field System.Int32 u8SwSubTaskClr
+  method System.Void GlobalWork::.ctor()
+  method System.Void GlobalWork::LoadMissionData()
+enum GlobalWork/eMoveType : System.Enum
+  field GlobalWork/eMoveType Easy = 1
+  field GlobalWork/eMoveType Motion = 2
+  field GlobalWork/eMoveType Normal = 0
+  field System.Int32 value__
+class GoToMoonAnimator : UnityEngine.MonoBehaviour
+  method System.Void GoToMoonAnimator::SetRot(System.Single)
+class HUDManager : UnityEngine.MonoBehaviour
+  field UnityEngine.GameObject objVSMask
+  field UnityEngine.GameObject objVSPause
+  field UnityEngine.GameObject[] objVSPausePrinceOff
+  field UnityEngine.GameObject[] objVSPausePrinceOn
+class IPoint : UnityEngine.MonoBehaviour
+class ISelectable : UnityEngine.MonoBehaviour
+class KatamariPauseController : UnityEngine.MonoBehaviour
+class KeyImage : UnityEngine.MonoBehaviour
+  method UnityEngine.Texture2D KeyImage::GetPadTexture(MyGame.InputStatus.IconType,MyGame.InputStatus.KeyMap,MyGame.InputStatus.PadType,System.Boolean)
+class KeyImageCheck : UnityEngine.MonoBehaviour
+  property MyGame.InputStatus.KeyMap KeyImageCheck::IconKey()
+  property MyGame.InputStatus.KeyMap KeyImageCheck::KeyMap()
+class King : UnityEngine.MonoBehaviour
+  method System.Void King::sKingDisp_Big()
+class KingText : UnityEngine.ScriptableObject
+  field System.Collections.Generic.List`1<KingText/kingTextData> data
+  method System.String KingText::GetTextData(System.String)
+class KingText/kingTextData : System.Object
+  field System.String data
+  field System.String id
+  method System.Void KingText/kingTextData::.ctor()
+class KinokoRotator : UnityEngine.MonoBehaviour
+  method System.Void KinokoRotator::CloneItoko()
+class MatrixHelper : UnityEngine.MonoBehaviour
+  method UnityEngine.Quaternion MatrixHelper::ExtractRotationFromMatrix(UnityEngine.Matrix4x4)
+class MemoryPoint : IPoint
+class MemoryScene : UnityEngine.MonoBehaviour
+class MeteorMaker : UnityEngine.MonoBehaviour
+class MoonMovieSelector : UnityEngine.MonoBehaviour
+class MoonSelectable : ISelectable
+  field System.String fileName
+  field System.Boolean isClear
+class MsgSys : UnityEngine.MonoBehaviour
+  field System.Int32 MSG_MODE_DISKIP_KINGAPPEAR = 1
+  field System.Int32 _DELAY = 120
+  field System.Single _FADE_TIME = 30f
+  field System.Single _FONT_ALPHA = 1f
+  field System.Int32 _MAX_REQ = 4
+  field MsgSys/_MSGUNIT[] sMsgUnit
+  field System.Int32 u8ReqCount
+  method System.Boolean MsgSys::_KEY_SKIP()
+  method System.Int32 MsgSys::gYm_FontGetWidth(System.String)
+  method System.Int32 MsgSys::gYm_GameMsg_CatchMonoLocal(System.Int32)
+  method System.Int32 MsgSys::gYm_MessageCheckDisable()
+  method System.Int32 MsgSys::gYm_MessageCheckJob()
+  method System.Int32 MsgSys::gYm_MessageCheckTermKey()
+  method System.Void MsgSys::gYm_MessageForceEnd()
+  method System.Void MsgSys::gYm_MessageRequest(System.String)
+  method System.Void MsgSys::gYm_SeCommonReq_MsgPage()
+  method System.Void MsgSys::sCreateData()
+  method System.Void MsgSys::sEnd()
+  method System.Void MsgSys::sRequestInit(System.String)
+class MsgSys/_ANIMKEY : System.Object
+class MsgSys/_MSGUNIT : System.Object
+  field MsgSys/_ANIMKEY[] pAnim
+  field System.String u16Code
+  field System.Int32 u8KingFace
+class MyGame.InputController : SingletonMonoBehaviour`1<MyGame.InputController>
+  field KeyImage keyImage
+  property DefineEnum.LANGUAGE MyGame.InputController::Language()
+  property MyGame.InputController/eKeyboradInputType MyGame.InputController::KeyboradInputType()
+  method MyGame.InputPadBase MyGame.InputController::Pad(System.Int32)
+  method System.Boolean MyGame.InputController::IsChancelDown(System.Int32,System.Boolean)
+  method System.Boolean MyGame.InputController::IsSelectDown(System.Int32,System.Boolean)
+  method System.Boolean MyGame.InputController::LoadSetting()
+  method System.Boolean MyGame.InputController::SaveSetting()
+  method System.Int32 MyGame.InputController::CheckKeyboardMap(System.Int32,UnityEngine.KeyCode)
+  method System.String MyGame.InputController::Decrypt(System.String)
+  method System.String MyGame.InputController::Encrypt(System.String)
+  method System.UInt32 MyGame.InputController::GetKeyboardInput()
+  method System.Void MyGame.InputController::.ctor()
+  method System.Void MyGame.InputController::DefaultKeyboardMap()
+  method System.Void MyGame.InputController::KeyboardInitialize()
+  method System.Void MyGame.InputController::Refresh()
+  method System.Void MyGame.InputController::SetKeyboardMap(System.Int32,UnityEngine.KeyCode)
+  method System.Void MyGame.InputController::VibrationStopAll()
+  method UnityEngine.KeyCode MyGame.InputController::GetKeyboardMap(MyGame.InputStatus.KeyMap)
+  method UnityEngine.Texture2D MyGame.InputController::GetIconTexture(System.Int32,MyGame.InputStatus.KeyMap,System.Boolean,System.Boolean,MyGame.InputController/eKeyboradInputType)
+enum MyGame.InputController/eKeyboardLayout : System.Enum
+  field MyGame.InputController/eKeyboardLayout AZERTY = 2
+  field MyGame.InputController/eKeyboardLayout QWERTY = 0
+  field MyGame.InputController/eKeyboardLayout QWERTZ = 1
+  field System.Int32 value__
+enum MyGame.InputController/eKeyboradInputType : System.Enum
+  field MyGame.InputController/eKeyboradInputType Default = 0
+  field MyGame.InputController/eKeyboradInputType Game = 1
+  field System.Int32 value__
+class MyGame.InputPadBase : UnityEngine.MonoBehaviour
+  property MyGame.InputStatus.IconType MyGame.InputPadBase::IconType()
+  property MyGame.InputStatus.PadMode MyGame.InputPadBase::PadMode()
+  property MyGame.InputStatus.PadType MyGame.InputPadBase::PadType()
+  property System.Boolean MyGame.InputPadBase::Enabled()
+  property System.Boolean MyGame.InputPadBase::IsConnectPad()
+  property System.Boolean MyGame.InputPadBase::IsKeybord()
+  property System.Boolean MyGame.InputPadBase::IsSharedQuickTurnDownPF()
+  property System.Boolean MyGame.InputPadBase::IsVibration()
+  property System.Boolean MyGame.InputPadBase::PlayVibration()
+  property System.Boolean MyGame.InputPadBase::SwitchRumble()
+  property System.Int32 MyGame.InputPadBase::ConnectCount()
+  property System.Int32 MyGame.InputPadBase::ID()
+  property System.Int32 MyGame.InputPadBase::MotorStrengthL()
+  property System.Int32 MyGame.InputPadBase::MotorStrengthS()
+  method System.Boolean MyGame.InputPadBase::IsDown(MyGame.InputStatus.KeyMap)
+  method System.Boolean MyGame.InputPadBase::IsDownPF(MyGame.InputStatus.KeyMap)
+  method System.Boolean MyGame.InputPadBase::IsPush(MyGame.InputStatus.KeyMap)
+  method System.Void MyGame.InputPadBase::.ctor()
+  method System.Void MyGame.InputPadBase::LightColor(System.Int32,System.Int32,System.Int32)
+  method System.Void MyGame.InputPadBase::PushButton(System.UInt32)
+  method System.Void MyGame.InputPadBase::Refresh()
+  method System.Void MyGame.InputPadBase::RequestClear()
+  method System.Void MyGame.InputPadBase::ResetLightColor()
+  method System.Void MyGame.InputPadBase::StopVibration()
+  method System.Void MyGame.InputPadBase::SwitchClip(System.Int32)
+  method System.Void MyGame.InputPadBase::Tick()
+  method System.Void MyGame.InputPadBase::Vibration(MyGame.VibrationData)
+  method System.Void MyGame.InputPadBase::Vibration(System.Single)
+  method UnityEngine.Vector2 MyGame.InputPadBase::GetAxis(MyGame.InputStatus.StickMap)
+class MyGame.InputPadRewired : MyGame.InputPadBase
+  property Rewired.Player MyGame.InputPadRewired::PortPlayer()
+  property System.Boolean MyGame.InputPadRewired::PortKeyboardActive()
+  property System.Collections.Generic.List`1<Rewired.Joystick> MyGame.InputPadRewired::PortShaken()
+  property System.Collections.IEnumerator MyGame.InputPadRewired::PortClip()
+enum MyGame.InputStatus.IconType : System.Enum
+  field MyGame.InputStatus.IconType End = 4
+  field MyGame.InputStatus.IconType Keybord = 3
+  field MyGame.InputStatus.IconType PC = 0
+  field MyGame.InputStatus.IconType PS4 = 1
+  field MyGame.InputStatus.IconType Switch = 2
+  field System.Int32 value__
+enum MyGame.InputStatus.KeyMap : System.Enum
+  field MyGame.InputStatus.KeyMap A = 0
+  field MyGame.InputStatus.KeyMap B = 1
+  field MyGame.InputStatus.KeyMap Back = 6
+  field MyGame.InputStatus.KeyMap Cancel = 32
+  field MyGame.InputStatus.KeyMap Down = 20
+  field MyGame.InputStatus.KeyMap END = 30
+  field MyGame.InputStatus.KeyMap Enter = 31
+  field MyGame.InputStatus.KeyMap Home = 12
+  field MyGame.InputStatus.KeyMap L1 = 4
+  field MyGame.InputStatus.KeyMap L2 = 10
+  field MyGame.InputStatus.KeyMap L3 = 8
+  field MyGame.InputStatus.KeyMap Left = 17
+  field MyGame.InputStatus.KeyMap LeftSL = 13
+  field MyGame.InputStatus.KeyMap LeftSR = 14
+  field MyGame.InputStatus.KeyMap R1 = 5
+  field MyGame.InputStatus.KeyMap R2 = 11
+  field MyGame.InputStatus.KeyMap R3 = 9
+  field MyGame.InputStatus.KeyMap Right = 18
+  field MyGame.InputStatus.KeyMap RightSL = 15
+  field MyGame.InputStatus.KeyMap RightSR = 16
+  field MyGame.InputStatus.KeyMap Start = 7
+  field MyGame.InputStatus.KeyMap StickLeftDown = 24
+  field MyGame.InputStatus.KeyMap StickLeftLeft = 21
+  field MyGame.InputStatus.KeyMap StickLeftRight = 22
+  field MyGame.InputStatus.KeyMap StickLeftUp = 23
+  field MyGame.InputStatus.KeyMap StickRightDown = 28
+  field MyGame.InputStatus.KeyMap StickRightLeft = 25
+  field MyGame.InputStatus.KeyMap StickRightRight = 26
+  field MyGame.InputStatus.KeyMap StickRightUp = 27
+  field MyGame.InputStatus.KeyMap Trackpad = 29
+  field MyGame.InputStatus.KeyMap Up = 19
+  field MyGame.InputStatus.KeyMap X = 2
+  field MyGame.InputStatus.KeyMap Y = 3
+  field System.Int32 value__
+enum MyGame.InputStatus.PadMode : System.Enum
+  field MyGame.InputStatus.PadMode Dual = 1
+  field MyGame.InputStatus.PadMode Half = 2
+  field MyGame.InputStatus.PadMode Single = 0
+  field System.Int32 value__
+enum MyGame.InputStatus.PadType : System.Enum
+  field MyGame.InputStatus.PadType End = 9
+  field MyGame.InputStatus.PadType PS4 = 3
+  field MyGame.InputStatus.PadType Steam = 1
+  field MyGame.InputStatus.PadType Switch = 2
+  field MyGame.InputStatus.PadType SwitchJoyHandheld = 8
+  field MyGame.InputStatus.PadType SwitchJoyLeft = 6
+  field MyGame.InputStatus.PadType SwitchJoyRight = 7
+  field MyGame.InputStatus.PadType SwitchProcon = 5
+  field MyGame.InputStatus.PadType XInput = 0
+  field MyGame.InputStatus.PadType Xbox = 4
+  field System.Int32 value__
+enum MyGame.InputStatus.StickMap : System.Enum
+  field MyGame.InputStatus.StickMap StickLeft = 0
+  field MyGame.InputStatus.StickMap StickRight = 1
+  field System.Int32 value__
+class MyGame.MyUtility : System.Object
+  method System.UInt32 MyGame.MyUtility::Crc32(System.Byte[],System.Int32,System.Int32)
+class MyGame.UguiFocus : UnityEngine.MonoBehaviour
+  property MyGame.UguiFocus MyGame.UguiFocus::DownKeyMove()
+  property MyGame.UguiFocus MyGame.UguiFocus::UpKeyMove()
+class MyGame.UguiUtility : UnityEngine.MonoBehaviour
+  property MyGame.UguiUtility/ButtonClickCallback MyGame.UguiUtility::OnButtonClick()
+  property MyGame.UguiUtility/ChancelCallback MyGame.UguiUtility::OnChancel()
+  property MyGame.UguiUtility/FocusCallback MyGame.UguiUtility::OnFocusChange()
+  property System.Boolean MyGame.UguiUtility::BlocksRaycast()
+  method System.Void MyGame.UguiUtility::SetFocus(System.Int32)
+  method System.Void MyGame.UguiUtility::SetText(System.String,System.String)
+  method UnityEngine.GameObject MyGame.UguiUtility::UIObjectGet(System.String)
+delegate MyGame.UguiUtility/ButtonClickCallback : System.MulticastDelegate
+  method System.IAsyncResult MyGame.UguiUtility/ButtonClickCallback::BeginInvoke(System.Int32,UnityEngine.GameObject,System.Boolean,System.AsyncCallback,System.Object)
+  method System.Void MyGame.UguiUtility/ButtonClickCallback::.ctor(System.Object,System.IntPtr)
+  method System.Void MyGame.UguiUtility/ButtonClickCallback::EndInvoke(System.IAsyncResult)
+  method System.Void MyGame.UguiUtility/ButtonClickCallback::Invoke(System.Int32,UnityEngine.GameObject,System.Boolean)
+delegate MyGame.UguiUtility/ChancelCallback : System.MulticastDelegate
+  method System.IAsyncResult MyGame.UguiUtility/ChancelCallback::BeginInvoke(System.Int32,System.AsyncCallback,System.Object)
+  method System.Void MyGame.UguiUtility/ChancelCallback::.ctor(System.Object,System.IntPtr)
+  method System.Void MyGame.UguiUtility/ChancelCallback::EndInvoke(System.IAsyncResult)
+  method System.Void MyGame.UguiUtility/ChancelCallback::Invoke(System.Int32)
+delegate MyGame.UguiUtility/FocusCallback : System.MulticastDelegate
+  method System.IAsyncResult MyGame.UguiUtility/FocusCallback::BeginInvoke(System.Int32,System.Int32,UnityEngine.GameObject,System.AsyncCallback,System.Object)
+  method System.Void MyGame.UguiUtility/FocusCallback::.ctor(System.Object,System.IntPtr)
+  method System.Void MyGame.UguiUtility/FocusCallback::EndInvoke(System.IAsyncResult)
+  method System.Void MyGame.UguiUtility/FocusCallback::Invoke(System.Int32,System.Int32,UnityEngine.GameObject)
+class MyGame.VibrationData : System.Object
+  property System.Byte[] MyGame.VibrationData::Bytes()
+class OujiStarCharacter : UnityEngine.MonoBehaviour
+  property System.Boolean OujiStarCharacter::PortMenuReady()
+  method System.Nullable`1<OujiStarRotator/OBJECT_TYPE> OujiStarCharacter::GetSelectedObjectType()
+  method System.Void OujiStarCharacter::UpdateBirdAnimator()
+class OujiStarObject : UnityEngine.MonoBehaviour
+  field OujiStarRotator/OBJECT_TYPE type
+class OujiStarRotator : UnityEngine.MonoBehaviour
+  property System.Boolean OujiStarRotator::PortWalking()
+  property UnityEngine.Animator OujiStarRotator::PortPrince()
+  property UnityEngine.Transform OujiStarRotator::PortCharacter()
+  property UnityEngine.Transform OujiStarRotator::PortSphere()
+  method System.Void OujiStarRotator::PortStill()
+  method System.Void OujiStarRotator::StopWalk()
+enum OujiStarRotator/OBJECT_TYPE : System.Enum
+  field OujiStarRotator/OBJECT_TYPE BIRD = 4
+  field OujiStarRotator/OBJECT_TYPE HOME = 2
+  field OujiStarRotator/OBJECT_TYPE LEFT_RIGHT = 6
+  field OujiStarRotator/OBJECT_TYPE PRESENT = 5
+  field OujiStarRotator/OBJECT_TYPE SOUND = 0
+  field OujiStarRotator/OBJECT_TYPE STAR = 1
+  field OujiStarRotator/OBJECT_TYPE TREE = 3
+  field System.Int32 value__
+class PS2KatamariSimulation : UnityEngine.MonoBehaviour
+  method System.Boolean PS2KatamariSimulation::IsAttachedToKatamari(System.Int32)
+  method System.Int32 PS2KatamariSimulation::GetPropAnimationNo(System.Int32)
+  method System.Void PS2KatamariSimulation::GetPropMatrixFromSimulation(System.Int32,UnityEngine.Matrix4x4&)
+struct ParticlPair : System.ValueType
+  field System.String HUDVisualFXName
+  field System.Boolean Play
+  field UnityEngine.GameObject VisualFXPrefab
+class ParticleManager : UnityEngine.MonoBehaviour
+  field ParticlPair[] VisualFXMapping
+  field UnityEngine.GameObject monoTrailObject
+  method UnityEngine.GameObject ParticleManager::GetVisualFX(System.Int32)
+class PauseMenu : UnityEngine.MonoBehaviour
+  field UnityEngine.Transform canvas
+  field System.Boolean isActiveDialogReturn
+class Player : UnityEngine.MonoBehaviour
+  field UnityEngine.Transform KatamariTransform
+  field UnityEngine.Transform ShadowTransform
+  field System.Single controllerLeftStickX
+  field System.Single controllerLeftStickY
+  field System.Single controllerRightStickX
+  field System.Single controllerRightStickY
+  field UnityEngine.GameObject katamari
+  field System.Byte[] oujiState
+  field System.Int32 playerNo
+  field System.Int32 u8SwChange
+  property GlobalWork/eMoveType Player::PortMoveType()
+  method Player/eCameraMode Player::GetCameraMode()
+  method Player/eCameraState Player::GetCameraState()
+  method System.Boolean Player::gYm_GameClearCheckApplyE()
+enum Player/eCameraMode : System.Enum
+  field Player/eCameraMode END = 13
+  field Player/eCameraMode GAMECAM_MODE_AREACHANGE = 10
+  field Player/eCameraMode GAMECAM_MODE_CLEAR = 4
+  field Player/eCameraMode GAMECAM_MODE_CLEAR_A = 11
+  field Player/eCameraMode GAMECAM_MODE_ENDING_1 = 7
+  field Player/eCameraMode GAMECAM_MODE_ENDING_2 = 8
+  field Player/eCameraMode GAMECAM_MODE_ENDING_3 = 9
+  field Player/eCameraMode GAMECAM_MODE_JUMP = 1
+  field Player/eCameraMode GAMECAM_MODE_MVMONO = 3
+  field Player/eCameraMode GAMECAM_MODE_NORMAL = 0
+  field Player/eCameraMode GAMECAM_MODE_SHOOT = 5
+  field Player/eCameraMode GAMECAM_MODE_SHOOTRET = 6
+  field Player/eCameraMode GAMECAM_MODE_UP = 2
+  field Player/eCameraMode GAMECAM_MODE_VS_RESULT = 12
+  field System.Int32 value__
+enum Player/eCameraState : System.Enum
+  field Player/eCameraState END = 3
+  field Player/eCameraState GC_JUMPSTAT_DOWN = 2
+  field Player/eCameraState GC_JUMPSTAT_STAY = 1
+  field Player/eCameraState GC_JUMPSTAT_UP = 0
+  field System.Int32 value__
+class PlayerOnOff : UnityEngine.MonoBehaviour
+  method System.Void PlayerOnOff::Setup(System.Int32)
+class PropMaterialController : UnityEngine.MonoBehaviour
+  field System.Int32 areaNo
+  field UnityEngine.Material[] atlasMaterial
+class QualityManager : UnityEngine.MonoBehaviour
+class QualitySetting : System.Object
+  property QualitySetting QualitySetting::Instance()
+  property System.Boolean QualitySetting::IsDOF()
+  property System.Boolean QualitySetting::IsSsao()
+  property System.Boolean QualitySetting::IsVignette()
+  property System.Int32 QualitySetting::AntialiasingNo()
+class RandomPlacement : UnityEngine.MonoBehaviour
+class ResultController : UnityEngine.MonoBehaviour
+  field System.Boolean choseToCreateAStarDust
+  field UnityEngine.UI.Image image_newRecordIconClearTimeBig
+  field UnityEngine.UI.Image image_newRecordIconClearTimeSmall
+class SI_GAME : System.Object
+  field System.Int32 canLoadSaveData
+  field System.Int32 explainedEternal
+  field System.Int32 firstOujiStar
+  field System.Byte[][] memoryPhoto
+  field System.Char[][] memoryPhotoDate
+  field System.Int32[] memoryPhotoSize
+  field System.Byte[][] newPhoto
+  field System.Char[][] newPhotoDate
+  field System.Int32[] newPhotoSize
+  field System.Int32[] oujiArray
+  field System.Int32 trialVersion
+  field System.Int32 u16StarDustCount
+  field System.Int32 u8EquipItem
+  field System.Int32[] u8ItemList
+  field System.Int32 u8SwAllClear
+  field System.Int32 u8SwAppearNewConstellation
+  field System.Int32[] u8SwItem
+  field System.Int32[] u8SwMonoCatch
+  field System.Int32[] u8SwMovie
+  field System.Int32[] u8SwNameMonoCatch
+  method System.Void SI_GAME::.ctor()
+class SI_MISSION : System.Object
+  field System.Int32 u16CatchCount_B
+  field System.Int32 u16ClearCount
+  field System.Int32[] u32CatchRanking
+  field System.Int32 u32ClearCatchCount
+  field System.Int32 u32ClearSize
+  field System.Int32 u32ClearTime
+  field System.Int32 u32FallenStarTime
+  field System.Int32[] u8CatchRankCategory
+  field System.Int32[] u8CatchRankName
+  field System.Int32 u8FallenStarCount
+  field System.Int32 u8FallenStarName
+  field System.Int32 u8Name_A
+  field System.Int32 u8Rating
+  field System.Int32 u8SwAppear
+  field System.Int32 u8SwPresent
+  method System.Void SI_MISSION::.ctor()
+class SI_TUTORIAL : System.Object
+  field System.Int32 u8Step
+class SaveManager2 : System.Object
+  field System.Int64 SAVE_DATA_SIZE
+  method System.Boolean SaveManager2::ExistFile(SaveManager2/Slot)
+  method System.Boolean SaveManager2::ExistSystemData()
+  method System.Boolean SaveManager2::FileSizeCheck(SaveManager2/Slot)
+  method System.Boolean SaveManager2::Load(SaveManager2/SaveData&,SaveManager2/Slot)
+  method System.Boolean SaveManager2::LoadBytes(System.Byte[]&,SaveManager2/Slot)
+  method System.Boolean SaveManager2::SystemLoad(SystemSaveData&)
+  method System.Void SaveManager2::Save(GlobalWork,SaveManager2/Slot,System.Boolean)
+  method System.Void SaveManager2::SetSaveData(SaveManager2/SaveData&,GlobalWork)
+  method System.Void SaveManager2::SwitchInit()
+  method System.Void SaveManager2::SystemSave(SystemSaveData&)
+struct SaveManager2/SaveData : System.ValueType
+  field System.Single bgmVolume
+  field System.Boolean isStereo
+  field System.Boolean[] isVibration
+  field System.Int32[] s32MoveType
+  field System.Int32 saveSlotIndex
+  field System.Char[] saveTime
+  field System.Char[] saveYMD
+  field System.Single seVolume
+  field SI_GAME siGame
+  field SI_MISSION[] siMission
+  field System.Int32 u32KataMaxSize
+  field System.Int32 u32MoonMaxSize
+  field System.Int32 u8Sw1stKuzure
+  field System.Int32 u8Sw1stMakikomi
+  field System.Int32 u8Sw1stMvMonoFailure
+  field System.Int32 u8Sw1stMvMonoSuccess
+  field System.Int32 u8Sw1stPhoto
+  field System.Int32 u8Sw1stRest
+  field System.Int32 u8Sw1stWater
+  method System.Void SaveManager2/SaveData::Init()
+enum SaveManager2/Slot : System.Enum
+  field SaveManager2/Slot MAX = 3
+  field SaveManager2/Slot ONE = 0
+  field SaveManager2/Slot THREE = 2
+  field SaveManager2/Slot TWO = 1
+  field System.Int32 value__
+class SelectManager : UnityEngine.MonoBehaviour
+  field System.Int32 END_FADE_FRAME = 100
+  field System.Single FADE_OUT_RATIO = 0.033333335f
+  field System.Int32 FADE_OUT_TIME = 30
+  field System.Int32 START_FADE_FRAME = 40
+  method SelectManager/BearData SelectManager::GetBearData(GlobalWork)
+  method SelectManager/BearData SelectManager::GetBearData(System.Int32)
+  method SelectManager/CowData SelectManager::GetCowData(GlobalWork)
+  method SelectManager/CowData SelectManager::GetCowData(System.Int32)
+  method System.Int32 SelectManager::GetBearMonoIndex(GlobalWork)
+  method System.Int32 SelectManager::GetCowMonoIndex(GlobalWork)
+class SelectManager/BearData : System.Object
+  field System.String monoID
+class SelectManager/CowData : System.Object
+  field System.String monoID
+class Selector : UnityEngine.MonoBehaviour
+class SetCanvasScaler : UnityEngine.MonoBehaviour
+class SetupRenderTexture : UnityEngine.MonoBehaviour
+class SimulationNativeMethods : UnityEngine.MonoBehaviour
+  method System.Single SimulationNativeMethods::GetKatamariRadius(System.Int32)
+  method System.Void SimulationNativeMethods::AddKatamariRadius(System.Int32,System.Single)
+  method System.Void SimulationNativeMethods::Init(System.Int32,System.Single,System.Int32)
+  method System.Void SimulationNativeMethods::MonoInitUnityPlacements(System.Int32)
+  method System.Void SimulationNativeMethods::MonoInitWithUnityPlacements(System.IntPtr,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)
+  method System.Void SimulationNativeMethods::SetDrawCollisionMesh(System.Boolean)
+  method System.Void SimulationNativeMethods::SetGravity(System.Single,System.Single,System.Single)
+  method System.Void SimulationNativeMethods::TakesCallbackDrawDebugLine(SimulationNativeMethods/myCallbackDrawDebugLineDelegate,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32)
+  method System.Void SimulationNativeMethods::TakesCallbackDrawDebugSphere(SimulationNativeMethods/myCallbackDrawDebugSphereDelegate,System.Single,System.Single,System.Single,System.Single)
+  method System.Void SimulationNativeMethods::TakesCallbackPrint(SimulationNativeMethods/myCallbackPrintDelegate,System.String)
+  method System.Void SimulationNativeMethods::Tick(System.Single)
+delegate SimulationNativeMethods/myCallbackDoHitDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackDoHitDelegate::BeginInvoke(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32,System.Int32,System.Int32,System.AsyncCallback,System.Object)
+  method System.Int32 SimulationNativeMethods/myCallbackDoHitDelegate::EndInvoke(System.IAsyncResult)
+  method System.Int32 SimulationNativeMethods/myCallbackDoHitDelegate::Invoke(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32,System.Int32,System.Int32)
+  method System.Void SimulationNativeMethods/myCallbackDoHitDelegate::.ctor(System.Object,System.IntPtr)
+delegate SimulationNativeMethods/myCallbackDrawDebugLineDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackDrawDebugLineDelegate::BeginInvoke(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackDrawDebugLineDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackDrawDebugLineDelegate::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackDrawDebugLineDelegate::Invoke(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32)
+delegate SimulationNativeMethods/myCallbackDrawDebugSphereDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackDrawDebugSphereDelegate::BeginInvoke(System.Single,System.Single,System.Single,System.Single,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackDrawDebugSphereDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackDrawDebugSphereDelegate::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackDrawDebugSphereDelegate::Invoke(System.Single,System.Single,System.Single,System.Single)
+delegate SimulationNativeMethods/myCallbackGetCallbackLogPropCollected : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetCallbackLogPropCollected::BeginInvoke(System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackLogPropCollected::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackLogPropCollected::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackLogPropCollected::Invoke(System.Int32)
+delegate SimulationNativeMethods/myCallbackGetCallbackPlayAnimation : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetCallbackPlayAnimation::BeginInvoke(System.Int32,System.Int32,System.Single,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlayAnimation::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlayAnimation::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlayAnimation::Invoke(System.Int32,System.Int32,System.Single,System.Int32)
+delegate SimulationNativeMethods/myCallbackGetCallbackPlaySoundFX : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetCallbackPlaySoundFX::BeginInvoke(System.Int32,System.Single,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlaySoundFX::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlaySoundFX::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlaySoundFX::Invoke(System.Int32,System.Single,System.Int32)
+delegate SimulationNativeMethods/myCallbackGetCallbackPlayVisualFX : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetCallbackPlayVisualFX::BeginInvoke(System.Int32,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlayVisualFX::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlayVisualFX::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackPlayVisualFX::Invoke(System.Int32,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Int32,System.Int32)
+delegate SimulationNativeMethods/myCallbackGetCallbackSetCamera : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetCallbackSetCamera::BeginInvoke(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackSetCamera::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackSetCamera::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackSetCamera::Invoke(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)
+delegate SimulationNativeMethods/myCallbackGetCallbackVibration : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetCallbackVibration::BeginInvoke(System.Int32,System.Single,System.Single,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackVibration::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackVibration::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetCallbackVibration::Invoke(System.Int32,System.Single,System.Single,System.Int32)
+delegate SimulationNativeMethods/myCallbackGetHitAttributeDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetHitAttributeDelegate::BeginInvoke(System.Int32,System.Int32&,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetHitAttributeDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetHitAttributeDelegate::EndInvoke(System.Int32&,System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetHitAttributeDelegate::Invoke(System.Int32,System.Int32&)
+delegate SimulationNativeMethods/myCallbackGetHitCountDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetHitCountDelegate::BeginInvoke(System.AsyncCallback,System.Object)
+  method System.Int32 SimulationNativeMethods/myCallbackGetHitCountDelegate::EndInvoke(System.IAsyncResult)
+  method System.Int32 SimulationNativeMethods/myCallbackGetHitCountDelegate::Invoke()
+  method System.Void SimulationNativeMethods/myCallbackGetHitCountDelegate::.ctor(System.Object,System.IntPtr)
+delegate SimulationNativeMethods/myCallbackGetImpactNormalDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetImpactNormalDelegate::BeginInvoke(System.Int32,System.Single&,System.Single&,System.Single&,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetImpactNormalDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetImpactNormalDelegate::EndInvoke(System.Single&,System.Single&,System.Single&,System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetImpactNormalDelegate::Invoke(System.Int32,System.Single&,System.Single&,System.Single&)
+delegate SimulationNativeMethods/myCallbackGetImpactPointDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackGetImpactPointDelegate::BeginInvoke(System.Int32,System.Single&,System.Single&,System.Single&,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackGetImpactPointDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackGetImpactPointDelegate::EndInvoke(System.Single&,System.Single&,System.Single&,System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackGetImpactPointDelegate::Invoke(System.Int32,System.Single&,System.Single&,System.Single&)
+delegate SimulationNativeMethods/myCallbackMessageRequestDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackMessageRequestDelegate::BeginInvoke(System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackMessageRequestDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackMessageRequestDelegate::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackMessageRequestDelegate::Invoke(System.Int32)
+delegate SimulationNativeMethods/myCallbackMonoGenerateDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackMonoGenerateDelegate::BeginInvoke(System.Int32,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackMonoGenerateDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackMonoGenerateDelegate::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackMonoGenerateDelegate::Invoke(System.Int32,System.Int32)
+delegate SimulationNativeMethods/myCallbackMotionEndDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackMotionEndDelegate::BeginInvoke(System.Int32,System.AsyncCallback,System.Object)
+  method System.Int32 SimulationNativeMethods/myCallbackMotionEndDelegate::EndInvoke(System.IAsyncResult)
+  method System.Int32 SimulationNativeMethods/myCallbackMotionEndDelegate::Invoke(System.Int32)
+  method System.Void SimulationNativeMethods/myCallbackMotionEndDelegate::.ctor(System.Object,System.IntPtr)
+delegate SimulationNativeMethods/myCallbackPrintDelegate : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackPrintDelegate::BeginInvoke(System.String,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackPrintDelegate::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackPrintDelegate::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackPrintDelegate::Invoke(System.String)
+delegate SimulationNativeMethods/myCallbackVsVolumeDiff : System.MulticastDelegate
+  method System.IAsyncResult SimulationNativeMethods/myCallbackVsVolumeDiff::BeginInvoke(System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Int32,System.AsyncCallback,System.Object)
+  method System.Void SimulationNativeMethods/myCallbackVsVolumeDiff::.ctor(System.Object,System.IntPtr)
+  method System.Void SimulationNativeMethods/myCallbackVsVolumeDiff::EndInvoke(System.IAsyncResult)
+  method System.Void SimulationNativeMethods/myCallbackVsVolumeDiff::Invoke(System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Int32)
+class SingletonMonoBehaviour`1 : UnityEngine.MonoBehaviour
+  property T SingletonMonoBehaviour`1::Instance()
+  method System.Boolean SingletonMonoBehaviour`1::IsGenerated()
+class SoundController : SingletonMonoBehaviour`1<SoundController>
+  method System.Boolean SoundController::Play(SoundController/eChannel,SoundData/eClipGroup,System.Int32,System.Boolean,System.Single,System.Single,System.Single,System.UInt64)
+  method System.Void SoundController::SetVolume(SoundController/eAudioMixerGroup,System.Single)
+  method System.Void SoundController::Stop(SoundController/eChannel,System.Single,System.Boolean)
+enum SoundController/eAudioMixerGroup : System.Enum
+  field SoundController/eAudioMixerGroup BGM = 1
+  field SoundController/eAudioMixerGroup MAX = 5
+  field SoundController/eAudioMixerGroup MOVIE = 4
+  field SoundController/eAudioMixerGroup Master = 0
+  field SoundController/eAudioMixerGroup SE = 2
+  field SoundController/eAudioMixerGroup VOICE = 3
+  field System.Int32 value__
+enum SoundController/eChannel : System.Enum
+  field SoundController/eChannel BGM = 0
+  field SoundController/eChannel MAX = 3
+  field SoundController/eChannel SE = 1
+  field SoundController/eChannel VOICE1 = 2
+  field System.Int32 value__
+class SoundData : UnityEngine.MonoBehaviour
+  method UnityEngine.AudioClip SoundData::GetClip(SoundData/eClipGroup,System.Int32)
+enum SoundData/eClipGroup : System.Enum
+  field SoundData/eClipGroup BGM = 5
+  field SoundData/eClipGroup CommonBank = 0
+  field SoundData/eClipGroup EtcBank = 1
+  field SoundData/eClipGroup GameBank = 2
+  field SoundData/eClipGroup GameOverBank = 3
+  field SoundData/eClipGroup MultiPlayer = 4
+  field SoundData/eClipGroup SELECT = 6
+  field System.Int32 value__
+class StarSky : UnityEngine.MonoBehaviour
+  field System.Boolean endingMode
+class StartsMover : UnityEngine.MonoBehaviour
+  field UnityEngine.Camera _cameraMain
+  field StartsMover/STAR_KIND firstStarKind
+  property EarchRotator StartsMover::PortEarth()
+  property OujiStarCharacter StartsMover::PortOujiStar()
+  property OujiStarRotator StartsMover::PortOujiStarRotator()
+  property StartsMover/STAR_KIND StartsMover::PortStarKind()
+  property System.Boolean StartsMover::PortCanTravel()
+  method System.Void StartsMover::PortSetRoute(MyGame.InputStatus.KeyMap,StartsMover/STAR_KIND,StartsMover/STAR_KIND)
+  method System.Void StartsMover::PortSetSpeed(System.Boolean,System.Single)
+  method System.Void StartsMover::PortUpdatePlayList()
+  method System.Void StartsMover::SetCameraFieldOfView()
+enum StartsMover/STAR_KIND : System.Enum
+  field StartsMover/STAR_KIND EARCH = 1
+  field StartsMover/STAR_KIND KINOKO = 3
+  field StartsMover/STAR_KIND MAX = 4
+  field StartsMover/STAR_KIND MIN = 0
+  field StartsMover/STAR_KIND OUJI_STAR = 2
+  field System.Int32 value__
+class StringHelper : UnityEngine.MonoBehaviour
+  method System.Collections.Generic.Dictionary`2<System.String,System.Int32> StringHelper::GetDiplayKatariSizeUnit(System.Int32)
+  method System.String StringHelper::ConvertSizeToStringNoSize(System.Collections.Generic.Dictionary`2<System.String,System.Int32>)
+  method System.String StringHelper::ConvertSizeToStringResult(System.Collections.Generic.Dictionary`2<System.String,System.Int32>,System.String)
+class SystemSaveData : System.Object
+  property System.Boolean SystemSaveData::IsEula()
+  method System.Boolean SystemSaveData::SetBytes(System.Byte[])
+  method System.Byte[] SystemSaveData::GetBytes()
+  method System.String SystemSaveData::GetData(System.String)
+  method System.Void SystemSaveData::.ctor()
+  method System.Void SystemSaveData::SetData(System.String,System.String)
+class Title2Manager : UnityEngine.MonoBehaviour
+  method System.Void Title2Manager::PortShowSaves()
+class Title2Selector : UnityEngine.MonoBehaviour
+  property System.Boolean Title2Selector::PortRolling()
+  method System.Void Title2Selector::PortForward()
+  method System.Void Title2Selector::ResetForwardLoop()
+class TutorialJoypad : UnityEngine.MonoBehaviour
+class TutorialJoypad/Status : System.Object
+  field UnityEngine.UI.Image imgController1
+  field UnityEngine.UI.Image imgController2
+  field UnityEngine.UI.Image imgL1ButtonOff
+  field UnityEngine.UI.Image imgL1ButtonOn
+  field UnityEngine.UI.Image imgL2ButtonOff
+  field UnityEngine.UI.Image imgL2ButtonOn
+  field UnityEngine.UI.Image imgLStick
+  field UnityEngine.UI.Image imgR1ButtonOff
+  field UnityEngine.UI.Image imgR1ButtonOn
+  field UnityEngine.UI.Image imgR2ButtonOff
+  field UnityEngine.UI.Image imgR2ButtonOn
+  field UnityEngine.UI.Image imgRStick
+  field UnityEngine.UI.Image objArrowL
+  field UnityEngine.UI.Image objArrowR
+  field UnityEngine.Transform objLight1
+  field UnityEngine.Transform objLight2
+  method System.Void TutorialJoypad/Status::.ctor()
+  method System.Void TutorialJoypad/Status::Init()
+class TutorialPadKeyboardCheck : UnityEngine.MonoBehaviour
+class UICommon : UnityEngine.MonoBehaviour
+  method System.Void UICommon::Clear()
+class UIDialogOne : UnityEngine.MonoBehaviour
+  field UnityEngine.Events.UnityEvent _eventCancel
+  field UnityEngine.Events.UnityEvent _eventYes
+  field TMPro.TextMeshProUGUI textMP_description
+class UIDialogYesNo : UnityEngine.MonoBehaviour
+  field System.Boolean selectedYes
+  field TMPro.TextMeshProUGUI textMP_description
+class UIFontSetter : UnityEngine.MonoBehaviour
+class UIKinoko : UnityEngine.MonoBehaviour
+class UIMoviePlayer : UnityEngine.MonoBehaviour
+class UIOujiStar : UnityEngine.MonoBehaviour
+class UIOujiStarSave : UnityEngine.MonoBehaviour
+  method System.Void UIOujiStarSave::Hide()
+  method System.Void UIOujiStarSave::ShowDialog(System.String,UnityEngine.Events.UnityAction,UnityEngine.Events.UnityAction)
+class UIOujiStarSound : UnityEngine.MonoBehaviour
+  method System.Boolean UIOujiStarSound::Showing()
+class UITextLocalizer : UnityEngine.MonoBehaviour
+class UVScroller : UnityEngine.MonoBehaviour
+class UnityEngine.PostProcessing.AmbientOcclusionModel : UnityEngine.PostProcessing.PostProcessingModel
+  property UnityEngine.PostProcessing.AmbientOcclusionModel/Settings UnityEngine.PostProcessing.AmbientOcclusionModel::settings()
+enum UnityEngine.PostProcessing.AmbientOcclusionModel/SampleCount : System.Enum
+  field UnityEngine.PostProcessing.AmbientOcclusionModel/SampleCount High = 16
+  field UnityEngine.PostProcessing.AmbientOcclusionModel/SampleCount Low = 6
+  field UnityEngine.PostProcessing.AmbientOcclusionModel/SampleCount Lowest = 3
+  field UnityEngine.PostProcessing.AmbientOcclusionModel/SampleCount Medium = 10
+  field System.Int32 value__
+struct UnityEngine.PostProcessing.AmbientOcclusionModel/Settings : System.ValueType
+  field System.Boolean ambientOnly
+  field System.Boolean downsampling
+  field System.Boolean forceForwardCompatibility
+  field System.Boolean highPrecision
+  field System.Single intensity
+  field System.Single radius
+  field UnityEngine.PostProcessing.AmbientOcclusionModel/SampleCount sampleCount
+class UnityEngine.PostProcessing.ColorGradingCurve : System.Object
+class UnityEngine.PostProcessing.ColorGradingModel : UnityEngine.PostProcessing.PostProcessingModel
+  property UnityEngine.PostProcessing.ColorGradingModel/Settings UnityEngine.PostProcessing.ColorGradingModel::settings()
+struct UnityEngine.PostProcessing.ColorGradingModel/BasicSettings : System.ValueType
+  field System.Single contrast
+  field System.Single hueShift
+  field System.Single postExposure
+  field System.Single saturation
+  field System.Single temperature
+  field System.Single tint
+struct UnityEngine.PostProcessing.ColorGradingModel/ChannelMixerSettings : System.ValueType
+  field UnityEngine.Vector3 blue
+  field System.Int32 currentEditingChannel
+  field UnityEngine.Vector3 green
+  field UnityEngine.Vector3 red
+enum UnityEngine.PostProcessing.ColorGradingModel/ColorWheelMode : System.Enum
+  field UnityEngine.PostProcessing.ColorGradingModel/ColorWheelMode Linear = 0
+  field UnityEngine.PostProcessing.ColorGradingModel/ColorWheelMode Log = 1
+  field System.Int32 value__
+struct UnityEngine.PostProcessing.ColorGradingModel/ColorWheelsSettings : System.ValueType
+  field UnityEngine.PostProcessing.ColorGradingModel/LinearWheelsSettings linear
+  field UnityEngine.PostProcessing.ColorGradingModel/LogWheelsSettings log
+  field UnityEngine.PostProcessing.ColorGradingModel/ColorWheelMode mode
+struct UnityEngine.PostProcessing.ColorGradingModel/CurvesSettings : System.ValueType
+  field UnityEngine.PostProcessing.ColorGradingCurve blue
+  field System.Int32 e_CurrentEditingCurve
+  field System.Boolean e_CurveB
+  field System.Boolean e_CurveG
+  field System.Boolean e_CurveR
+  field System.Boolean e_CurveY
+  field UnityEngine.PostProcessing.ColorGradingCurve green
+  field UnityEngine.PostProcessing.ColorGradingCurve hueVShue
+  field UnityEngine.PostProcessing.ColorGradingCurve hueVSsat
+  field UnityEngine.PostProcessing.ColorGradingCurve lumVSsat
+  field UnityEngine.PostProcessing.ColorGradingCurve master
+  field UnityEngine.PostProcessing.ColorGradingCurve red
+  field UnityEngine.PostProcessing.ColorGradingCurve satVSsat
+struct UnityEngine.PostProcessing.ColorGradingModel/LinearWheelsSettings : System.ValueType
+  field UnityEngine.Color gain
+  field UnityEngine.Color gamma
+  field UnityEngine.Color lift
+struct UnityEngine.PostProcessing.ColorGradingModel/LogWheelsSettings : System.ValueType
+  field UnityEngine.Color offset
+  field UnityEngine.Color power
+  field UnityEngine.Color slope
+struct UnityEngine.PostProcessing.ColorGradingModel/Settings : System.ValueType
+  field UnityEngine.PostProcessing.ColorGradingModel/BasicSettings basic
+  field UnityEngine.PostProcessing.ColorGradingModel/ChannelMixerSettings channelMixer
+  field UnityEngine.PostProcessing.ColorGradingModel/ColorWheelsSettings colorWheels
+  field UnityEngine.PostProcessing.ColorGradingModel/CurvesSettings curves
+  field UnityEngine.PostProcessing.ColorGradingModel/TonemappingSettings tonemapping
+enum UnityEngine.PostProcessing.ColorGradingModel/Tonemapper : System.Enum
+  field UnityEngine.PostProcessing.ColorGradingModel/Tonemapper ACES = 1
+  field UnityEngine.PostProcessing.ColorGradingModel/Tonemapper Neutral = 2
+  field UnityEngine.PostProcessing.ColorGradingModel/Tonemapper None = 0
+  field System.Int32 value__
+struct UnityEngine.PostProcessing.ColorGradingModel/TonemappingSettings : System.ValueType
+  field System.Single neutralBlackIn
+  field System.Single neutralBlackOut
+  field System.Single neutralWhiteClip
+  field System.Single neutralWhiteIn
+  field System.Single neutralWhiteLevel
+  field System.Single neutralWhiteOut
+  field UnityEngine.PostProcessing.ColorGradingModel/Tonemapper tonemapper
+class UnityEngine.PostProcessing.PostProcessingModel : System.Object
+  property System.Boolean UnityEngine.PostProcessing.PostProcessingModel::enabled()
+class UnityEngine.PostProcessing.PostProcessingProfile : UnityEngine.ScriptableObject
+  field UnityEngine.PostProcessing.AmbientOcclusionModel ambientOcclusion
+  field UnityEngine.PostProcessing.ColorGradingModel colorGrading
+  field UnityEngine.PostProcessing.VignetteModel vignette
+class UnityEngine.PostProcessing.VignetteModel : UnityEngine.PostProcessing.PostProcessingModel
+  property UnityEngine.PostProcessing.VignetteModel/Settings UnityEngine.PostProcessing.VignetteModel::settings()
+enum UnityEngine.PostProcessing.VignetteModel/Mode : System.Enum
+  field UnityEngine.PostProcessing.VignetteModel/Mode Classic = 0
+  field UnityEngine.PostProcessing.VignetteModel/Mode Masked = 1
+  field System.Int32 value__
+struct UnityEngine.PostProcessing.VignetteModel/Settings : System.ValueType
+  field UnityEngine.Vector2 center
+  field UnityEngine.Color color
+  field System.Single intensity
+  field UnityEngine.Texture mask
+  field UnityEngine.PostProcessing.VignetteModel/Mode mode
+  field System.Single opacity
+  field System.Boolean rounded
+  field System.Single roundness
+  field System.Single smoothness

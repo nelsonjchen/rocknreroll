@@ -1,0 +1,59 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="Rock and Reroll for Katamari Damacy"
+; Settings -> About and the log show it. Keep it the same as the macOS and Windows versions in export_presets.cfg.
+config/version="0.1.0"
+config/quit_on_go_back=false
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Rock and Reroll"
+config/icon="res://Art/Icon/icon-1024.png"
+config/macos_native_icon="res://Art/Icon/AppIcon.icns"
+; The first picture while the engine starts: our icon and Godot's logo on black (tools/splash).
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/image="res://Art/Splash/splash.png"
+run/main_scene="res://Host/Setup/launch.tscn"
+; Without this an export writes its log file only when it quits, so a crash leaves it empty.
+run/flush_stdout_on_print=true
+config/features=PackedStringArray("4.8", "C#", "Forward Plus")
+
+[audio]
+driver/enable_input=false
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+; Godot 4.8's own full-screen keys (Alt+Enter, Control-Command-F) go past the game's Window Type setting.
+window/size/enable_toggle_fullscreen_shortcut=false
+window/stretch/mode="canvas_items"
+window/handheld/orientation=0
+
+[dotnet]
+project/assembly_name="KatamariReroll"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/quest_manifest/plugin.cfg")
+
+[physics]
+common/physics_ticks_per_second=30
+
+[rendering]
+
+; The game uses no lamps, spots, decals or probes. Each 3D camera keeps light lists sized for this many
+; of each (default 512): 29 MB a camera in a 5120x2880 window, 316 MB in a mission.
+limits/cluster_builder/max_clustered_elements=32
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+rendering_device/driver.macos="metal"
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+limits/global_shader_variables/buffer_size=262144
+
+[xr]
+
+openxr/enabled.quest=true
+openxr/reference_space.quest=0
+shaders/enabled.quest=true
+openxr/extensions/meta/application_space_warp.quest=true

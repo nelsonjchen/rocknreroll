@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+# Your REROLL copy, imports, the decompile and the toolchain (docs/build-from-source.md).
+/local/
+/build/
+/game/.godot/
+csgame/.godot/
+csgame/bin/
+csgame/obj/
+*.csproj.user
+tools/*/bin/
+tools/*/obj/
