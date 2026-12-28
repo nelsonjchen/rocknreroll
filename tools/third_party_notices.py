@@ -124,7 +124,7 @@ def source_texts(other):
     if other:
         code = f"The complete source code of this version is free to download at\n{other}."
         return code, code + "\nThe source of the Cleanroll used here is there too."
-    code = f"The complete source code of this version is free to download at\n{SOURCE}, tag v0.1.0."
+    code = f"The complete source code of this version is free to download at\n{SOURCE}, tag v0.1.1."
     return code, code + """
 Cleanroll is that repository's "cleanroll" folder: a Git submodule, which names
 the exact version used here, of https://github.com/nelsonjchen/cleanroll."""
@@ -487,7 +487,7 @@ def main():
     if args.check:
         print("notices up to date")
     elif not args.source:
-        print(f"They say that the source is at {SOURCE}, tag v0.1.0. For an app with your own changes, give yours with --source.")
+        print(f"They say that the source is at {SOURCE}, tag v0.1.1. For an app with your own changes, give yours with --source.")
 
 
 if __name__ == "__main__":

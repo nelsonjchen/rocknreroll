@@ -2227,7 +2227,7 @@ public sealed class SetupScreen
                     "(Anthropic's Claude and OpenAI's GPT models), directed and checked by one person.");
                 Muted("Copyright (C) 2026 Nelson Chen. Rock and Reroll is licensed under the GNU GPL, version 3 only (GPL-3.0-only), and Cleanroll under the GNU LGPL, version 3 only (LGPL-3.0-only). " +
                     "Two folders of the source code, csgame/Shim and csgame/Host/Render, are under the MIT license, except for files that name another one.");
-                Muted("Source code of this version: github.com/nelsonjchen/rocknreroll, tag v0.1.0.");
+                Muted("Source code of this version: github.com/nelsonjchen/rocknreroll, tag v0.1.1.");
                 Muted("Fan project. Not affiliated with or endorsed by Bandai Namco. Plays from your own copy of Katamari Damacy REROLL from Steam.");
                 LicenseRow("godot", "Made with Godot Engine (.NET build)", "MIT");
                 LicenseRow("others", ".NET, Cleanroll, Roslyn, ILSpy's decompiler, Mono.Cecil, AssetsTools.NET, NVorbis, ZstdSharp, pl_mpeg, MoltenVK, UnityPy, AssetStudio, SciPy, NumPy, Pillow, Python, FFmpeg, Rust crates, Unity's shaders, KinoObscurance and ACES");

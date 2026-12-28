@@ -43,8 +43,9 @@ def build_android(sdk: Path) -> Path:
 
 
 # The oldest macOS the app runs on (application/min_macos_version_arm64 in csgame/export_presets.cfg).
-# Without it the library asks for the macOS it was built on.
-MACOS = "27.0"
+# Without it the library asks for the macOS it was built on. 15 is the oldest that both .NET 10 and
+# libcleanroll.dylib are made for.
+MACOS = "15.0"
 
 
 def build_macos() -> Path:

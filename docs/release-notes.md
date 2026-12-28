@@ -6,6 +6,17 @@ Bandai Namco. Most of the code was written by AI coding agents (Anthropic's
 Claude and OpenAI's GPT models) under one person's direction. It is checked by
 testing, not by line-by-line human review. More in the [README](../README.md).
 
+## 0.1.1 (alpha), December 2026
+
+The game is the same as in 0.1.0.
+
+- **The Mac app now allows macOS 15 and 26 too.** 0.1.0 asked for macOS 27, because that is
+  the version we test on. We have not tried older ones yet: if it works or fails on yours,
+  [tell us](https://github.com/nelsonjchen/rocknreroll/issues).
+- Your saves, settings and converted game data stay as they are.
+- The license has an additional permission for two of Microsoft's .NET files in the
+  Windows app. The [README](../README.md#license) has the words.
+
 ## 0.1.0 (alpha), December 2026
 
 The first release. [Download it here](https://github.com/nelsonjchen/rocknreroll/releases).
@@ -119,7 +130,7 @@ Chef's choice:
 ### Source code and licenses
 
 - The complete source of this version, for its GPL and LGPL parts, is at
-  <https://github.com/nelsonjchen/rocknreroll/tree/v0.1.0>. Its `cleanroll`
+  <https://github.com/nelsonjchen/rocknreroll/tree/v0.1.1>. Its `cleanroll`
   submodule names the exact version of Cleanroll.
 - Rock and Reroll is GPL-3.0-only and Cleanroll LGPL-3.0-only. The stand-in for Unity's
   C# interface (`csgame/Shim`) and the drawing code (`csgame/Host/Render`) are under MIT,
@@ -138,7 +149,7 @@ Chef's choice:
 
 ### Mac
 
-- For Apple silicon Macs with macOS 27 or later.
+- For Apple silicon Macs with macOS 15 or later (0.1.0: macOS 27). We test on macOS 27 only.
 - First-run setup looks for REROLL where Mac Steam puts it. You can also choose or drop a copied REROLL game folder.
 - Setup rebuilds the game from your copy. Keep that copy: the game reads its art, sound and films from it.
 - Sound is on from the first start. To turn it off: Settings (⌘,) → Play → Sound.

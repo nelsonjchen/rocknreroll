@@ -6,7 +6,7 @@ Windows x64). It runs on Godot 4 with C# and on
 [Cleanroll](https://github.com/nelsonjchen/cleanroll), a separate rewrite of
 REROLL's simulation library.
 
-**Download:** [version 0.1.0 on the releases page](https://github.com/nelsonjchen/rocknreroll/releases).
+**Download:** [version 0.1.1 on the releases page](https://github.com/nelsonjchen/rocknreroll/releases).
 
 **Requires your own copy of REROLL from Steam.**
 [Buy Katamari Damacy REROLL on Steam](https://store.steampowered.com/app/848350/).
@@ -27,7 +27,7 @@ It is not affiliated with or endorsed by Bandai Namco.
 
 ## State
 
-Version 0.1.0, an alpha, released in December 2026.
+Version 0.1.1, an alpha, released in December 2026.
 
 - The single-player game is the focus. Test runs have gone through all the Make a
   Star levels, some of the constellations, the Moon, an ending and the credits.
@@ -92,7 +92,7 @@ Sound is on from the first start:
 
 ## Requirements
 
-- An Apple silicon Mac with macOS 27 or later. Intel Macs are not supported.
+- An Apple silicon Mac with macOS 15 or later. We test on macOS 27 only. Intel Macs are not supported.
 - Or, best effort, Windows 10 or 11 on x64.
 - REROLL for Windows from Steam (Steam app 848350).
 - Optionally, the US PS2 disc of Katamari Damacy (SLUS-21008) as an `.iso`
@@ -131,7 +131,9 @@ v1 and KinoObscurance (all MIT), and the Academy's ACES (its own license).
 Some of the import code follows UnityPy and AssetStudio's Texture2DDecoder (MIT), Pillow (MIT-CMU), SciPy (with upfirdn and Cephes) and NumPy (BSD)
 and Python's difflib (PSF license), and in one function FFmpeg (LGPL 2.1 or later).
 In the Windows app, two files of Microsoft's .NET runtime are under Microsoft's
-own terms, which the notices name.
+own terms, which the notices name. As an additional permission under section 7 of the
+GNU GPL, version 3, you may combine the GPL-3.0-only code here with those two files,
+`coreclr.dll` and `Microsoft.DiaSymReader.Native.amd64.dll`, and pass on the result.
 Third-party notices are in `csgame/Licenses/THIRD-PARTY-NOTICES.txt`, those of the
 drawing code also in `csgame/Host/Render/THIRD-PARTY-NOTICES.md`; the fonts'
 licenses are beside the fonts. REROLL's code and content are not
@@ -158,5 +160,5 @@ Privacy & Security and choose **Open Anyway**
 ([Apple's help page](https://support.apple.com/en-us/102445)).
 
 The complete source of the released app, for its GPL and LGPL parts, is this
-repository at tag `v0.1.0`: <https://github.com/nelsonjchen/rocknreroll/tree/v0.1.0>.
+repository at tag `v0.1.1`: <https://github.com/nelsonjchen/rocknreroll/tree/v0.1.1>.
 Its `cleanroll` submodule names the exact Cleanroll version.

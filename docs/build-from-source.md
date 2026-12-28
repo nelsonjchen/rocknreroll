@@ -21,14 +21,13 @@ port was tested with. If that folder is empty, or after you update the clone, ru
 `git submodule update --init`.
 
 That gets the newest source. For the source of a release, add its tag, such as
-`--branch v0.1.0`, after `clone`.
+`--branch v0.1.1`, after `clone`.
 
 A source ZIP is not enough: it lacks Cleanroll, and step 4 needs the Git checkout.
 
 ## What you need
 
-- An Apple silicon Mac with macOS 27 or later. The app is made for that version
-  and does not support older ones.
+- An Apple silicon Mac with macOS 15 or later. We build and test on macOS 27 only.
 - [uv](https://docs.astral.sh/uv/) for the Python tools. They need Python 3.11 or later; uv downloads one
   if your Mac has only an older Python.
 - The .NET 10 SDK and Godot 4.8 .NET, in this checkout's ignored `local/tools`:
@@ -93,7 +92,7 @@ A source ZIP is not enough: it lacks Cleanroll, and step 4 needs the Git checkou
    (`csgame/Licenses/THIRD-PARTY-NOTICES.txt`) without checking them. If you change a
    library and pass your app on, write them again with
    `uv run tools/third_party_notices.py --source "ADDRESS"`, where the address is that of your
-   own source: without it they send people to this project's v0.1.0, which lacks your changes. Do the same
+   own source: without it they send people to this project's v0.1.1, which lacks your changes. Do the same
    for the address on the About page (`csgame/Host/Setup/SetupScreen.cs`).
    It reads the `cleanroll` folder too, or the one `KATAMARI_SIM_DIR` names, and
    says which crate source it misses: `cargo fetch --locked` in that folder gets them all.

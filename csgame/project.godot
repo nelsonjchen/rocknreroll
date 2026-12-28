@@ -4,7 +4,7 @@ config_version=5
 [application]
 config/name="Rock and Reroll for Katamari Damacy"
 ; Settings -> About and the log show it. Keep it the same as the macOS and Windows versions in export_presets.cfg.
-config/version="0.1.0"
+config/version="0.1.1"
 config/quit_on_go_back=false
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Rock and Reroll"
