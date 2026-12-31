@@ -6,6 +6,8 @@ Windows x64). It runs on Godot 4 with C# and on
 [Cleanroll](https://github.com/nelsonjchen/cleanroll), a separate rewrite of
 REROLL's simulation library.
 
+**Website:** [rocknreroll.mindflakes.com](https://rocknreroll.mindflakes.com/)
+
 **Download:** [version 0.1.1 on the releases page](https://github.com/nelsonjchen/rocknreroll/releases).
 
 **Requires your own copy of REROLL from Steam.**
